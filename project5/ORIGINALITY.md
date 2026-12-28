@@ -14,7 +14,7 @@
 | 线索 | 实际对应文献或结果 | 与本项目的关系 |
 |---|---|---|
 | 原题、合作者、编号 | [Dugan–Park–Selover v1](https://arxiv.org/abs/2612.29788v1)，zbMATH 903306363，OpenAlex W7253787063 | 第 17–18 页式 (25) 为冻结目标。第 2、10 页从正长度开始。初查时 Semantic Scholar 对这篇文章的 citations 字段为空。复查时用 OpenAlex 的 cites 过滤加 Rajchgot index 关键词未返回论文，这项过滤会漏掉不含关键词的引文。 |
-| 统计量的等价来源 | [Pechenik–Speyer–Weigandt，FPSAC 2022](https://www.mat.univie.ac.at/~slc/wpapers/FPSAC2022/47.pdf)，[Selecta Math. 2024](https://doi.org/10.1007/s00029-024-00959-x)，[预印本](https://arxiv.org/abs/2111.10681v1) | 第一个差有矩阵 Schubert 簇正则度的解释，零层与 dominant、fireworks 有关。原点逐项不等式见预印本引理 3.1、3.4。这些不等式、几何解释及零层归原作者。 |
+| 统计量的等价来源 | [Pechenik–Speyer–Weigandt，FPSAC 2022](https://www.mat.univie.ac.at/~slc/wpapers/FPSAC2022/47.pdf)，[Selecta Math. 2024](https://doi.org/10.1007/s00029-024-00959-x)，[预印本](https://arxiv.org/abs/2111.10681v1) | 第一个差有矩阵 Schubert 簇正则度的解释，零层与 dominant、fireworks 有关。各位置的逐项不等式见预印本引理 3.1、3.4。这些不等式、几何解释及零层归原作者。 |
 | 正则度和更广泛的几何解释 | [Woo–Yong 综述](https://arxiv.org/abs/2303.01436v1) §7，特别是问题 7.54 前的回顾 | 讨论正则度公式及推广，未发现固定两个差时随长度的计数。 |
 | fireworks、inverse fireworks、Rajchgot code | [Chou–Yu](https://arxiv.org/abs/2403.12186v2)，[Chou–Setiabrata](https://arxiv.org/abs/2508.09107v3)，[Mészáros–Setiabrata–St. Dizier](https://arxiv.org/abs/2201.09452v1)，[Han–Ma–Sun](https://arxiv.org/abs/2612.30690v1) | 主题包括 Grothendieck 多项式的最高次部分、支撑和系数。对某个排列的多项式作陈述与计算固定两差的排列数不同。未见可以推出所需一般分母的陈述。 |
 | 插入编码、正则语言及有理生成函数 | [Vatter](https://arxiv.org/abs/0911.2683v1)，[Bean–Nadeau–Pantone–Ulfarsson](https://arxiv.org/abs/2312.07716v1) | 已有一般方法用于满足相应模式条件的排列类。固定正差的非空集合不向下封闭，因为取单元素子模式得到零差。即使得到有理性，仍需证明指定因子和极点阶数。未发现直接适用的一般定理给出这些指数。 |

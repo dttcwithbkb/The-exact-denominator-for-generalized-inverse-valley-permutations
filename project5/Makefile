@@ -12,6 +12,8 @@ check-python:
 	cmp data/functions.json tmp/verify/functions.json
 	$(PYTHON) code/check.py > tmp/verify/direct.json
 	cmp data/direct.json tmp/verify/direct.json
+	$(PYTHON) code/state_collision.py > tmp/verify/state_collision.txt
+	cmp data/state_collision.txt tmp/verify/state_collision.txt
 
 check-bounded:
 	mkdir -p tmp/verify
