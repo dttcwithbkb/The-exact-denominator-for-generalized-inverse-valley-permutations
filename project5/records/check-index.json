@@ -1,0 +1,388 @@
+[
+ {
+  "tag": "ax_u1",
+  "http": "200",
+  "bytes": 18110,
+  "url": "https://arxiv.org/search/?searchtype=all&query=%22inverse+valley+permutations%22",
+  "index_page": [
+   [
+    "2612.29788",
+    "A note on enumerating permutations by their Rajchgot index"
+   ]
+  ]
+ },
+ {
+  "tag": "dc_u1",
+  "http": "200",
+  "bytes": 165,
+  "url": "https://api.datacite.org/dois?page%5Bsize%5D=50&query=%22generalized+inverse+valley%22",
+  "index_page": []
+ },
+ {
+  "tag": "dc_u2",
+  "http": "200",
+  "bytes": 3033,
+  "url": "https://api.datacite.org/dois?page%5Bsize%5D=50&query=%22Rajchgot%22+AND+%22generating+functions%22",
+  "index_page": [
+   [
+    "10.48550/arxiv.2612.29788",
+    "A note on enumerating permutations by their Rajchgot index"
+   ]
+  ]
+ },
+ {
+  "tag": "ax_u2",
+  "http": "200",
+  "bytes": 15225,
+  "url": "https://arxiv.org/search/?searchtype=all&query=%22almost-fireworks%22",
+  "index_page": []
+ },
+ {
+  "tag": "cr_u1",
+  "http": "200",
+  "bytes": 1873,
+  "url": "https://api.crossref.org/works?rows=15&select=title,DOI,published&query.title=Rajchgot+index+generating+functions",
+  "index_page": [
+   [
+    "10.1093/comjnl/47.2.245",
+    "On Generating Set Index Functions for Randomized Caches"
+   ],
+   [
+    "10.1007/978-3-319-77977-5_3",
+    "Generating Functions"
+   ],
+   [
+    "10.1090/clrm/074/10",
+    "Generating functions"
+   ],
+   [
+    "10.1007/978-3-0348-0597-1_6",
+    "Generating Functions"
+   ],
+   [
+    "10.1016/b978-0-12-361801-6.50008-3",
+    "Generating Functions"
+   ],
+   [
+    "10.1007/978-1-4684-0089-2_8",
+    "Generating Functions"
+   ],
+   [
+    "10.1007/978-1-4419-7023-7_19",
+    "Generating Functions"
+   ],
+   [
+    "10.1080/07468342.1987.11973033",
+    "Generating Functions"
+   ],
+   [
+    "10.1017/cbo9781139167239.006",
+    "Generating functions"
+   ],
+   [
+    "10.1007/978-1-4471-5361-0_3",
+    "Generating Functions"
+   ],
+   [
+    "10.1201/b15900-14",
+    "Generating Functions"
+   ],
+   [
+    "10.1007/978-3-642-59101-3_6",
+    "Generating Functions"
+   ],
+   [
+    "10.1007/978-1-4612-1096-2_8",
+    "Generating Functions"
+   ],
+   [
+    "10.1017/9781108568708.011",
+    "Generating Functions"
+   ],
+   [
+    "10.1093/oso/9780198511779.003.0013",
+    "Generating Functions"
+   ]
+  ]
+ },
+ {
+  "tag": "ss_u1",
+  "http": "429",
+  "bytes": 174,
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?fields=title,year,externalIds&query=%22Rajchgot+index%22"
+ },
+ {
+  "tag": "ax_u3",
+  "http": "200",
+  "bytes": 18765,
+  "url": "https://arxiv.org/search/?searchtype=all&query=%22Rajchgot%22+%22major+index%22",
+  "index_page": [
+   [
+    "2111.10681",
+    "Castelnuovo-Mumford regularity of matrix Schubert varieties"
+   ]
+  ]
+ },
+ {
+  "tag": "dc_u3",
+  "http": "200",
+  "bytes": 155,
+  "url": "https://api.datacite.org/dois?page%5Bsize%5D=50&query=%22almost-fireworks%22",
+  "index_page": []
+ },
+ {
+  "tag": "zb_u1",
+  "http": "200",
+  "bytes": 78260,
+  "url": "https://api.zbmath.org/v1/document/_search?search_string=%22Rajchgot%22+%22permutations%22",
+  "index_page": [
+   [
+    7422114,
+    "Geometric vertex decomposition and liaison"
+   ],
+   [
+    7811232,
+    "Gröbner bases, symmetric matrices, and type C Kazhdan-Lusztig varieties"
+   ],
+   [
+    903260943,
+    "Presentations of the cohomology ring of Hessenberg varieties for the minimal nilpotent orbit in type A"
+   ],
+   [
+    8291596,
+    "Every type \\(A\\) quiver locus is a Kazhdan-Lusztig variety"
+   ],
+   [
+    7777641,
+    "Diagonal degenerations of matrix Schubert varieties"
+   ],
+   [
+    8213341,
+    "Vexillary Grothendieck polynomials via bumpless pipe dreams"
+   ],
+   [
+    903306363,
+    "A note on enumerating permutations by their Rajchgot index"
+   ]
+  ]
+ },
+ {
+  "tag": "mx_u2",
+  "http": "200",
+  "bytes": 2076,
+  "url": "https://api.crossref.org/works?rows=15&select=title,DOI,published&query.bibliographic=%22Rajchgot%22+%22major+index%22+permutation",
+  "index_page": [
+   [
+    "10.1016/j.aam.2016.06.011",
+    "Major index distribution over permutation classes"
+   ],
+   [
+    "10.37236/13941",
+    "Descents and Flag Major Index on Conjugacy Classes of Colored Permutation Groups Without Short Cycles"
+   ],
+   [
+    "10.1016/b978-0-12-749650-4.50012-6",
+    "Author Index"
+   ],
+   [
+    "10.1016/j.schres.2009.02.014",
+    "Decreased tooth size in schizophrenia"
+   ],
+   [
+    "10.1016/b978-0-12-749650-4.50014-x",
+    "Subject Index"
+   ],
+   [
+    "10.1017/9781139194006.016",
+    "Index"
+   ],
+   [
+    "10.1145/321941.321949",
+    "Array Permutation by Index-Digit Permutation"
+   ],
+   [
+    "10.1201/b19673-12",
+    "Index"
+   ],
+   [
+    "10.1016/j.disc.2007.05.027",
+    "Descents, inversions, and major indices in permutation groups"
+   ],
+   [
+    "10.19184/ijc.2022.6.2.2",
+    "Index graphs of finite permutation groups"
+   ],
+   [
+    "10.1016/s0196-8858(02)00561-4",
+    "Major and descent statistics for the even-signed permutation group"
+   ],
+   [
+    "10.2307/jj.17072603.16",
+    "INDEX"
+   ],
+   [
+    "10.1007/s00029-025-01109-7",
+    "Combinatorial proofs of the type A quiver component formulas"
+   ],
+   [
+    "10.1002/9781119198161.index",
+    "Index"
+   ],
+   [
+    "10.1216/jca-2015-7-2-265",
+    "Type A quiver loci and Schubert varieties"
+   ]
+  ]
+ },
+ {
+  "tag": "op_u1",
+  "http": "200",
+  "bytes": 441,
+  "url": "https://api.openaire.eu/search/publications?format=json&title=Rajchgot+index",
+  "index_page": []
+ },
+ {
+  "tag": "zb_u2",
+  "http": "404",
+  "bytes": 319,
+  "url": "https://api.zbmath.org/v1/document/_search?search_string=%22permutation%22+%22Rajchgot+code%22"
+ },
+ {
+  "tag": "ax_u4",
+  "http": "200",
+  "bytes": 60514,
+  "url": "https://arxiv.org/search/?searchtype=all&query=%22matrix+Schubert+varieties%22+%22regularity%22",
+  "index_page": [
+   [
+    "2612.29788",
+    "A note on enumerating permutations by their Rajchgot index"
+   ],
+   [
+    "2609.24957",
+    "Castelnuovo-Mumford regularity of skew-symmetric matrix Schubert varieties"
+   ],
+   [
+    "2512.03480",
+    "On stationary real matrix Schubert varieties"
+   ],
+   [
+    "2502.19266",
+    "Algebra and geometry of ASM weak order"
+   ],
+   [
+    "2405.17645",
+    "Degrees of P-Grothendieck polynomials and regularity of Pfaffian varieties"
+   ],
+   [
+    "2306.03006",
+    "Matrix Schubert varieties, binomial ideals, and reduced Gröbner bases"
+   ],
+   [
+    "2202.06362",
+    "Castelnuovo-Mumford regularity and Schubert geometry"
+   ],
+   [
+    "2111.10681",
+    "Castelnuovo-Mumford regularity of matrix Schubert varieties"
+   ],
+   [
+    "2008.08270",
+    "On the collapsing of homogeneous bundles in arbitrary characteristic"
+   ],
+   [
+    "1508.03445",
+    "Toric matrix Schubert varieties and their polytopes"
+   ],
+   [
+    "1310.6473",
+    "On the F-rationality and cohomological properties of matrix Schubert varieties"
+   ]
+  ]
+ },
+ {
+  "tag": "sx_u2",
+  "http": "429",
+  "bytes": 174,
+  "url": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.29788?fields=title,citations.title,citations.externalIds,references.title"
+ },
+ {
+  "tag": "dc_u4",
+  "http": "200",
+  "bytes": 3032,
+  "url": "https://api.datacite.org/dois?page%5Bsize%5D=50&query=%22Dugan%22+AND+%22Park%22+AND+%22Selover%22",
+  "index_page": [
+   [
+    "10.48550/arxiv.2612.29788",
+    "A note on enumerating permutations by their Rajchgot index"
+   ]
+  ]
+ },
+ {
+  "tag": "cr_u3",
+  "http": "200",
+  "bytes": 2331,
+  "url": "https://api.crossref.org/works?rows=15&select=title,DOI,published&query.title=Castelnuovo+Mumford+regularity+matrix+Schubert+varieties",
+  "index_page": [
+   [
+    "10.1007/s00029-024-00959-x",
+    "Castelnuovo–Mumford regularity of matrix Schubert varieties"
+   ],
+   [
+    "10.1090/pspum/110/02010",
+    "Castelnuovo-Mumford regularity and Schubert geometry"
+   ],
+   [
+    "10.1016/j.jalgebra.2022.11.001",
+    "Castelnuovo-Mumford regularity of ladder determinantal varieties and patches of Grassmannian Schubert varieties"
+   ],
+   [
+    "10.1016/j.jalgebra.2016.06.005",
+    "Castelnuovo–Mumford regularity of projected Roth varieties"
+   ],
+   [
+    "10.1007/0-387-26456-6_4",
+    "Castelnuovo-Mumford Regularity"
+   ],
+   [
+    "10.1090/ulect/081/03",
+    "Castelnuovo-Mumford regularity"
+   ],
+   [
+    "10.1007/978-3-031-05480-8_8",
+    "Castelnuovo–Mumford Regularity"
+   ],
+   [
+    "10.1145/347127.347148",
+    "On Castelnuovo-Mumford regularity of codimension two monomial varieties"
+   ],
+   [
+    "10.1515/crll.2004.040",
+    "Multigraded Castelnuovo-Mumford regularity"
+   ],
+   [
+    "10.70675/7b6832b1z212dz4940zb868z3526b82cfb3e",
+    "Resolutions and Castelnuovo-Mumford Regularity"
+   ],
+   [
+    "10.1016/j.jalgebra.2005.05.020",
+    "Saturation and Castelnuovo–Mumford regularity"
+   ],
+   [
+    "10.1007/s00493-017-3450-1",
+    "Castelnuovo-Mumford Regularity of Graphs"
+   ],
+   [
+    "10.1016/j.jsc.2006.06.006",
+    "Castelnuovo–Mumford regularity of projective monomial varieties of codimension two"
+   ],
+   [
+    "10.1016/s0022-4049(99)00126-7",
+    "Bounding Castelnuovo–Mumford regularity for varieties with good general projections"
+   ],
+   [
+    "10.1017/s0305004198002862",
+    "Non-commutative Castelnuovo–Mumford regularity"
+   ]
+  ]
+ }
+]
