@@ -83,7 +83,7 @@ For all integers $i,j\ge0$ we have
  N_{i,j}\in\mathbb Z[x],\qquad
  \deg N_{i,j}\le 3i+\max(1,3j).
 \]
-The denominator is reduced over $\mathbb Q$. In particular, the polynomial
+The displayed fraction is in lowest terms over $\mathbb Q$. In particular, the polynomial
 in \cite[Conjecture 5.11, (25)]{DPS} can be taken to be
 $h_{i,j}=(-1)^{i+j+1}N_{i,j}$.
 \end{theorem}
@@ -433,3 +433,199 @@ $[x^n](1-\lambda x)^{-s}=\lambda^n\binom{n+s-1}{s-1}$ for $s\ge1$.
 The polynomial part vanishes in degrees above $3i+\max(1,3j)$.
 The two leading terms follow from Proposition~\ref{prop:poles}.
 \end{proof}
+
+\section{A partition formula for the term at one}\label{sec:partition}
+
+We give a second description of $C_{i,j}$ which does not require
+enumerating the reduced prefixes. Set
+\[
+ f_m(z)=\sum_{\substack{v\in S_m\\J(v)=0}}z^{I(v)},\qquad
+ D_m(z)=\prod_{d=1}^m(1-z^d),\qquad f_0=D_0=1.
+\]
+In the next formula $D_\infty$ is the coefficientwise limit of $D_m$.
+
+\begin{theorem}\label{thm:part}
+For $j\ge1$ there is a formal series identity
+\begin{equation}\label{eq:part}
+ \sum_{i\ge0} C_{i,j} z^i
+ =\frac{1}{D_\infty(z)^{j-1}}\,
+   \sum_{m\ge0}\frac{z^m f_m(z)}{D_m(z)} .
+\end{equation}
+\end{theorem}
+\begin{proof}
+Consider a reduced prefix counted by $C_{i,j}$. By
+Lemma~\ref{lem:mark} there must be exactly $j$ nonrecord ascents
+after the maximum. Each has cost $(0,1)$, hence is a $\UU_1$,
+and none occurs before the maximum. Let $v$ be the standardized word
+of length $m$ preceding the maximum. It has $J(v)=0$.
+
+In each of the $j$ blocks from Lemma~\ref{lem:mark}, paid descents
+come first, since after an $\LL$ only rank one can give a descent.
+Their cost list is a partition $\lambda^{(h)}$ in weakly decreasing
+order, possibly empty, since $\DD_d$ leaves last rank $d+1$.
+It is followed by a positive number $l_h$ of $\LL$ steps (the block
+has a mark), and then by $\UU_1$. Thus the data obtained by forgetting
+the $l_h$ satisfy
+\[
+ I(v)+\sum_{h=1}^j|\lambda^{(h)}|=i.
+\]
+
+If $m=0$ the first partition must be empty. For $m>0$, its largest
+part must be $m$. Indeed the initial maximum step after $v$ leaves
+rank $m+1$. If the next descent has rank at most $m$, then the largest
+letter of $v$ exceeds all the following descents up to the first
+$\UU_1$. Its only longer continuation before that ascent uses the
+maximum, so its best subsequence cannot grow there. This contradicts
+$e=0$. Conversely a first paid descent of cost $m$ places the new
+letter directly below the maximum in value. Any longest subsequence
+from a letter of $v$ that used the maximum can now end at this new
+letter instead. Descent steps do not increase old optimum lengths.
+Thus every nonmaximum origin has a longest subsequence avoiding the
+maximum, a property also automatic when $m=0$. It persists under
+all further descents and $\UU_1$ steps, since each $\UU_1$ extends
+every such subsequence. In particular these ascents have $e=0$.
+
+We verify that forgetting the lengths gives a bijection to the stated
+data. Given $v$ and the partitions satisfying these conditions,
+take every $l_h\ge i+1$. Begin with $v$ followed by the new maximum,
+or with the singleton when $m=0$. The first partition is legal by the
+largest-part rule. Each later partition is legal because the preceding
+$\UU_1$ leaves rank at least $i+1$, and the parts weakly decrease.
+Every $\UU_1$ follows a minimum and has at least two preceding letters.
+In each block the first $\LL$ is marked. In fact, by the end of its
+string its rank is at least $i+1$, so every subsequent paid descent
+of rank at most $i+1$ lies below it. All subsequent minima lie below
+it as well. The subsequent $\UU_1$ letters lie above it and increase.
+Apply Lemma~\ref{lem:zero}.
+
+Contraction now gives a prefix with $j$ isolated marks. Expanding
+a mark increases only its block's $l_h$ in the recorded history.
+Earlier steps are unchanged, later descent ranks are unchanged because
+those letters lie below the mark, and later tops retain corank one.
+This also holds in reverse for contraction. Two reduced prefixes with
+the same data can therefore be expanded to the same sufficiently large
+lengths in all blocks. The resulting histories coincide, so uniqueness
+of contraction identifies the reduced prefixes.
+
+Finally, partitions with largest part $m>0$ have series $z^m/D_m(z)$
+by removing one part $m$. The same expression gives one for $m=0$.
+Every remaining partition contributes $1/D_\infty(z)$ by independently
+choosing part multiplicities. This proves \eqref{eq:part}.
+\end{proof}
+
+\clearpage
+\section{Small cases and computation}\label{sec:small}
+
+Equations \eqref{eq:prefix}, \eqref{eq:stable}, \eqref{eq:short} and
+\eqref{eq:assembly} give a finite algorithm for every $i,j$. For $j>0$,
+enumerate all prefixes with $I=a\le i$ and $J=j$ up to length $2i+3j$.
+Keep the reduced ones for \eqref{eq:prefix} and, separately, \emph{all}
+prefixes of length at most $i-a+j$ for the correction. The singleton
+convention suffices when $j=0$. Pruning by the two costs is valid by
+Lemma~\ref{lem:steps}. The accompanying code also prunes records after
+position $i+j$ in the prefix search, since all positions through the
+maximum contribute at least one to $I+J$. No experimental input is
+needed to determine a numerator.
+
+\subsection*{Checks by hand}
+For $j=0$ we have $V_{i,0}=xT_{1,1,i}$. Thus
+$V_{0,0}=x/A$ and $V_{1,0}=x^3/A^2$. The latter follows since a paid
+descent of cost one needs a preceding nonempty free word ending in
+$\RR$. In particular $[x^n]V_{1,0}=(n-2)2^{n-3}$ for $n\ge3$.
+This agrees with \cite[Theorem 5.7, (18)]{DPS} and differs from the
+coefficient printed in \cite[Corollary 5.8, (23)]{DPS}. At $n=3$ the
+only permutation in this class is $132$.
+
+We detail two further specializations using a different decomposition.
+By \eqref{eq:def}, $I=0$ holds precisely when the larger letters after
+each position are increasing, equivalently when the permutation avoids
+$132$. Decompose such a word as $u\,M\,v$ at its maximum. Every letter
+of $u$ exceeds every letter of $v$, since a violation would give a
+$132$ with $M$. Conversely any two avoiding words give exactly one such
+permutation under this rule after imposing the ranks. With $t=|u|+1$
+and $h(v)$ the number of ascents of $v$, we have
+\begin{equation}\label{eq:max}
+ J(u\,M\,v)=J(u)+J(v)+t h(v).
+\end{equation}
+Here a subword is evaluated after standardization and empty words
+have zero statistics. Appending the maximum does not change $J(u)$,
+and no letter of the left part through $M$ can use any letter of $v$
+in an increasing continuation. Each gains $h(v)$ later tops.
+
+Let $W_{h,r}$ count nonempty avoiding words ending in an ascent, with
+$h\ge1$ ascents and $J=r$. We suppress the variable $x$. For fixed $j>0$,
+\begin{equation}\label{eq:W}
+ P_{0,j}=\sum_{t=1}^j x^t
+ \sum_{\substack{u\in S_{t-1}\\I(u)=0}}
+ \sum_{\substack{h\ge1\\th+J(u)\le j}}
+ W_{h,j-J(u)-th}.
+\end{equation}
+Indeed a prefix here has nonempty right part $v$ ending in an ascent.
+For the $W_{h,r}$ themselves there are two possibilities.
+If the maximum is final, the contribution for $h>1$ is
+$xW_{h-1,r}/B$, since every trailing descent of the preceding word
+must append a minimum by Lemma~\ref{lem:steps}. For $h=1$ the contribution
+is $x^2/B$ if $r=0$, zero otherwise. If the maximum is earlier, use
+the right side of \eqref{eq:W} with $j=r$, restricting the inner ascent
+count $h'$ to $h-h(u)-\1_{t>1}\ge1$. This decreases $r$ strictly.
+
+For clarity, the needed entries of this recurrence are
+\[
+\begin{array}{ll}
+ W_{1,r}=x^{r+2}/B &(0\le r\le3),\\
+ W_{h,0}=x^{h+1}/B^h &(1\le h\le4),\\
+ W_{h,1}=x^{h+2}/B^h &(h=2,3),\\
+ W_{2,2}=xW_{1,2}/B+xW_{2,0}+x^2W_{1,0}=2x^4/B^2 .
+\end{array}
+\]
+For the first row, the word before the last ascent is decreasing, and
+the last rank excludes exactly $r$ larger letters. Each length at least
+$r+2$ gives one such word, since the last rank must exceed one. For the next two rows,
+when $h>1$ and $r\le1$ an earlier maximum is impossible by \eqref{eq:max}.
+For $j\le4$ in \eqref{eq:W}, every contributing $u$ has $J(u)=0$.
+Indeed, for $t\le3$ the word has length at most two, and for $t=4$
+the term $th$ uses all of $j$. There are $1,1,2,4$ choices of $u$ for
+$t=1,2,3,4$ respectively, from the empty word and the free steps.
+Substitution gives
+\[
+ \begin{aligned}
+ P_{0,3}&=x^5(4/B+1/B^2+1/B^3),\\
+ P_{0,4}&=8x^6/B+3x^5/B^2+x^6/B^3+x^6/B^4 .
+ \end{aligned}
+\]
+Since $V_{0,j}=P_{0,j}/A$, this yields
+\[
+ V_{0,3}=\frac{x^5(4x^2-9x+6)}{(2x-1)(x-1)^3},\qquad
+ V_{0,4}=\frac{x^5(2x-3)(4x^3-6x^2+2x+1)}{(2x-1)(x-1)^4}.
+\]
+The corresponding entries of Table 1 in \cite{DPS} as printed in v1
+lack the factor $x^5$. The same table includes a constant term for
+$(0,0)$, whereas the series in the text starts at $n=1$.
+These differences leave Conjecture 5.11 unchanged.
+
+\subsection*{Reproducibility and scope}
+The accompanying Python scripts compute exact numerators and compare
+their coefficients for $0\le i,j\le4$ with independent evaluation of
+the three statistics on all $409{,}113$ nonempty permutations of lengths
+at most nine. A separate search tries every next rank, recomputes
+all three statistics from their definitions, and discards a branch only if
+$I$ or $J$ exceeds three. Monotonicity in Lemma~\ref{lem:steps} justifies
+the pruning. It agrees with all $16\cdot4^2$ coefficients for
+$1\le n\le16$ and $0\le i,j\le3$. These checks supplement the proof. This manuscript was
+prepared by OpenAI Codex in an autonomous research session. It has not
+undergone independent peer review or proof-assistant verification.
+
+\begin{thebibliography}{9}
+\bibitem{DPS}
+W.~T. Dugan, G. Park, and J. Selover,
+\emph{A note on enumerating permutations by their Rajchgot index},
+\href{https://arxiv.org/abs/2612.29788v1}{arXiv:2612.29788v1} (2026).
+
+\bibitem{PSW}
+O. Pechenik, D.~E. Speyer, and A. Weigandt,
+\emph{Castelnuovo--Mumford regularity of matrix Schubert varieties},
+Selecta Math. (N.S.) \textbf{30} (2024), article 66.
+\href{https://doi.org/10.1007/s00029-024-00959-x}{doi:10.1007/s00029-024-00959-x}.
+See also \href{https://arxiv.org/abs/2111.10681v1}{arXiv:2111.10681v1}.
+\end{thebibliography}
+\end{document}

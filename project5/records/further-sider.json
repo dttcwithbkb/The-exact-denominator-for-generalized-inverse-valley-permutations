@@ -1,0 +1,254 @@
+[
+ {
+  "id": "k1",
+  "key": "scholar_search",
+  "params": {
+   "query": "\"Rajchgot\" \"inverse valley\" \"enumerating\"",
+   "scholar_title": "\"Rajchgot\" \"inverse valley\" \"enumerating\"",
+   "count": 30
+  },
+  "papers": []
+ },
+ {
+  "id": "k2",
+  "key": "scholar_search",
+  "params": {
+   "query": "\"fireworks permutations\" \"inversions\" q-Bell",
+   "scholar_title": "\"fireworks permutations\" \"inversions\" q-Bell",
+   "count": 25
+  },
+  "papers": []
+ },
+ {
+  "id": "k3",
+  "key": "search_open_access_works",
+  "params": {
+   "query": "Rajchgot permutations denominators",
+   "scholar_title": "Rajchgot permutations denominators",
+   "per_page": 40,
+   "filters": {}
+  },
+  "papers": [
+   {
+    "title": "The unbounded denominators conjecture for the noncongruence subgroups of index 7",
+    "pdf_url": "https://arxiv.org/pdf/2007.01336"
+   },
+   {
+    "title": "Asymptotic enumeration of lonesum matrices",
+    "pdf_url": "https://arxiv.org/pdf/1912.08850"
+   },
+   {
+    "title": "Gröbner geometry for regular nilpotent Hessenberg Schubert cells",
+    "pdf_url": "https://arxiv.org/pdf/2305.19335"
+   },
+   {
+    "title": "Geometric Vertex Decomposition, Gröbner Bases, and Frobenius Splittings for Regular Nilpotent Hessenberg Varieties",
+    "pdf_url": "https://arxiv.org/pdf/2207.08573"
+   },
+   {
+    "title": "Presentations of the cohomology ring of Hessenberg varieties for the minimal nilpotent orbit in type A",
+    "pdf_url": "https://arxiv.org/pdf/2611.26246"
+   },
+   {
+    "title": "Castelnuovo-Mumford regularity of skew-symmetric matrix Schubert varieties",
+    "pdf_url": "https://arxiv.org/pdf/2609.24957"
+   },
+   {
+    "title": "A combinatorial rule for $GL$-multiplicities of $A_n$-quiver loci",
+    "pdf_url": "https://arxiv.org/pdf/2608.06664"
+   },
+   {
+    "title": "The Distribution of the Length of the Longest Path in Random Acyclic Orientations of a Complete Bipartite Graph",
+    "pdf_url": "https://arxiv.org/pdf/2408.12716"
+   },
+   {
+    "title": "Nested covariance determinants and restricted trek separation in Gaussian graphical models",
+    "pdf_url": "https://projecteuclid.org/journals/bernoulli/volume-26/issue-4/Nested-covariance-determinants-and-restricted-trek-separation-in-Gaussian-graphical/10.3150/19-BEJ1179.pdf"
+   },
+   {
+    "title": "Three combinatorial formulas for type A quiver polynomials and K-polynomials",
+    "pdf_url": "https://arxiv.org/pdf/1503.05880"
+   },
+   {
+    "title": "Algebraic problems in structural equation modeling",
+    "pdf_url": "https://projecteuclid.org/ebooks/advanced-studies-in-pure-mathematics/The-50th-Anniversary-of-Gr%c3%b6bner-Bases/chapter/Algebraic-problems-in-structural-equation-modeling/10.2969/aspm/07710035.pdf"
+   },
+   {
+    "title": "Algebraic Problems in Structural Equation Modeling",
+    "pdf_url": "https://arxiv.org/pdf/1612.05994"
+   },
+   {
+    "title": "Factoriality and class groups of cluster algebras",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0001870819304748/pdf"
+   },
+   {
+    "title": "Gröbner crystal structures: a combinatorial approach to equivariant homological invariants",
+    "pdf_url": "https://www.ideals.illinois.edu/items/141096/bitstreams/453933/data.pdf"
+   },
+   {
+    "title": "Divergence functions of higher-dimensional Thompson’s groups",
+    "pdf_url": "https://msp.org/pjm/2024/333-2/pjm-v333-n2-p05-s.pdf"
+   },
+   {
+    "title": "The B-model connection and mirror symmetry for Grassmannians",
+    "pdf_url": "https://eprints.whiterose.ac.uk/156656/1/GrassAdvancesRevised.pdf"
+   },
+   {
+    "title": "Theta Functions and Intrinsic Mirrors of Laurent Phenomenon Algebras",
+    "pdf_url": "https://arxiv.org/pdf/2611.32571"
+   }
+  ]
+ },
+ {
+  "id": "k4",
+  "key": "search_open_access_works",
+  "params": {
+   "query": "Rajchgot rationality permutations",
+   "scholar_title": "Rajchgot rationality permutations",
+   "per_page": 35,
+   "filters": {}
+  },
+  "papers": [
+   {
+    "title": "A note on enumerating permutations by their Rajchgot index",
+    "pdf_url": "https://arxiv.org/pdf/2612.29788"
+   },
+   {
+    "title": "Diagonal degenerations of matrix Schubert varieties",
+    "pdf_url": "https://alco.centre-mersenne.org/item/10.5802/alco.296.pdf"
+   },
+   {
+    "title": "Castelnuovo–Mumford regularity of matrix Schubert varieties",
+    "pdf_url": "https://arxiv.org/pdf/2111.10681"
+   },
+   {
+    "title": "Torus Actions on Matrix Schubert and Kazhdan-Lusztig Varieties, and their Links to Statistical Models",
+    "pdf_url": "https://arxiv.org/pdf/2510.00250"
+   },
+   {
+    "title": "K-polynomials of type A quiver orbit closures and lacing diagrams",
+    "pdf_url": "https://arxiv.org/pdf/1706.02333"
+   },
+   {
+    "title": "Every Type A Quiver Locus Is a Kazhdan-Lusztig Variety",
+    "pdf_url": "https://arxiv.org/pdf/2304.10798"
+   },
+   {
+    "title": "Degrees of P -Grothendieck polynomials and regularity of Pfaffian varieties",
+    "pdf_url": "https://alco.centre-mersenne.org/item/10.5802/alco.431.pdf"
+   },
+   {
+    "title": "Degrees of P -Grothendieck polynomials and regularity of Pfaffian varieties",
+    "pdf_url": "https://uwspace.uwaterloo.ca/bitstreams/d197fe05-2c92-4a6a-a151-b4718745f564/download"
+   },
+   {
+    "title": "Equivariant Schubert calculus and applications",
+    "pdf_url": "https://www.ideals.illinois.edu/items/125277/bitstreams/411320/data.pdf"
+   },
+   {
+    "title": "Castelnuovo-Mumford regularity of ladder determinantal varieties and patches of Grassmannian Schubert varieties",
+    "pdf_url": "https://www.sciencedirect.com/science/article/am/pii/S0021869322005063"
+   },
+   {
+    "title": "Gröbner geometry for regular nilpotent Hessenberg Schubert cells",
+    "pdf_url": "https://arxiv.org/pdf/2305.19335"
+   },
+   {
+    "title": "Asymptotic enumeration of lonesum matrices",
+    "pdf_url": "https://arxiv.org/pdf/1912.08850"
+   },
+   {
+    "title": "Algebraic problems in structural equation modeling",
+    "pdf_url": "https://projecteuclid.org/ebooks/advanced-studies-in-pure-mathematics/The-50th-Anniversary-of-Gr%c3%b6bner-Bases/chapter/Algebraic-problems-in-structural-equation-modeling/10.2969/aspm/07710035.pdf"
+   },
+   {
+    "title": "Geometric Vertex Decomposition, Gröbner Bases, and Frobenius Splittings for Regular Nilpotent Hessenberg Varieties",
+    "pdf_url": "https://arxiv.org/pdf/2207.08573"
+   },
+   {
+    "title": "Type A quiver loci and Schubert varieties",
+    "pdf_url": "https://projecteuclid.org/journals/journal-of-commutative-algebra/volume-7/issue-2/Type-A-quiver-loci-and-Schubert-varieties/10.1216/JCA-2015-7-2-265.pdf"
+   },
+   {
+    "title": "MINIMAL EQUATIONS FOR MATRIX SCHUBERT VARIETIES",
+    "pdf_url": "https://arxiv.org/pdf/2201.06522"
+   },
+   {
+    "title": "Schubert geometry and combinatorics",
+    "pdf_url": "https://arxiv.org/pdf/2303.01436"
+   },
+   {
+    "title": "The MatrixSchubert package for Macaulay2",
+    "pdf_url": "https://msp.org/jsag/2025/15-1/jsag-v15-n1-p04-s.pdf"
+   },
+   {
+    "title": "Bumpless pipe dreams encode Gröbner geometry of Schubert polynomials",
+    "pdf_url": "https://arxiv.org/pdf/2108.08370"
+   },
+   {
+    "title": "A combinatorial rule for $GL$-multiplicities of $A_n$-quiver loci",
+    "pdf_url": "https://arxiv.org/pdf/2608.06664"
+   },
+   {
+    "title": "Schubert determinantal ideals are Hilbertian",
+    "pdf_url": "https://arxiv.org/pdf/2305.12558"
+   },
+   {
+    "title": "Free resolutions of orbit closures of Dynkin quivers",
+    "pdf_url": "https://arxiv.org/pdf/1801.00193"
+   },
+   {
+    "title": "Algebraic Problems in Structural Equation Modeling",
+    "pdf_url": "https://arxiv.org/pdf/1612.05994"
+   },
+   {
+    "title": "Geometric vertex decomposition and liaison",
+    "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/BE42803BAE4B90845BA3D80331253F79/S2050509421000530a.pdf/div-class-title-geometric-vertex-decomposition-and-liaison-div.pdf"
+   },
+   {
+    "title": "Some algebraic properties of ASM varieties",
+    "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/47B6375B2EEA9B5F1AB69CFD92ECDA22/S0017089525100840a.pdf/div-class-title-some-algebraic-properties-of-asm-varieties-div.pdf"
+   },
+   {
+    "title": "Equivariant geometry of symmetric quiver orbit closures",
+    "pdf_url": "https://arxiv.org/pdf/2410.06929"
+   },
+   {
+    "title": "ON BASIC DOUBLE G-LINKS OF SQUAREFREE MONOMIAL IDEALS",
+    "pdf_url": "https://arxiv.org/pdf/2209.00119"
+   },
+   {
+    "title": "Singularities of locally acyclic cluster algebras",
+    "pdf_url": "https://msp.org/ant/2015/9-4/ant-v9-n4-p05-s.pdf"
+   },
+   {
+    "title": "Nested covariance determinants and restricted trek separation in Gaussian graphical models",
+    "pdf_url": "https://projecteuclid.org/journals/bernoulli/volume-26/issue-4/Nested-covariance-determinants-and-restricted-trek-separation-in-Gaussian-graphical/10.3150/19-BEJ1179.pdf"
+   },
+   {
+    "title": "Fermat’s last theorem over some small real quadratic fields",
+    "pdf_url": "https://msp.org/ant/2015/9-4/ant-v9-n4-p03-s.pdf"
+   },
+   {
+    "title": "Classification of singularities of cluster algebras of finite type: the case of trivial coefficients",
+    "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CE916C74775FB8EAB2D048160998F672/S0017089522000209a.pdf/div-class-title-classification-of-singularities-of-cluster-algebras-of-finite-type-the-case-of-trivial-coefficients-div.pdf"
+   },
+   {
+    "title": "Three combinatorial formulas for type A quiver polynomials and K-polynomials",
+    "pdf_url": "https://arxiv.org/pdf/1503.05880"
+   },
+   {
+    "title": "Minimal free resolutions of ideals of minors associated to pairs of matrices",
+    "pdf_url": "https://arxiv.org/pdf/2001.08709"
+   },
+   {
+    "title": "Uniform Symbolic Topologies in Non-Regular Rings",
+    "pdf_url": "https://deepblue.lib.umich.edu/bitstreams/84041785-fcb7-4247-9eac-0083c66bd35b/download"
+   },
+   {
+    "title": "Which Schubert Varieties are Hessenberg Varieties?",
+    "pdf_url": "https://arxiv.org/pdf/2107.07929"
+   }
+  ]
+ }
+]

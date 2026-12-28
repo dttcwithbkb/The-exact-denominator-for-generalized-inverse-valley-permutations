@@ -680,5 +680,211 @@
     "A note on enumerating permutations by their Rajchgot index"
    ]
   ]
+ },
+ {
+  "tag": "dc_k1",
+  "http": "200",
+  "bytes": 3084,
+  "url": "https://api.datacite.org/dois?page%5Bsize%5D=50&query=%22Rajchgot%22+AND+%28%22insertion%22+OR+%22denominators%22+OR+%22fireworks%22+OR+%22Dugan%22%29",
+  "index_page": [
+   [
+    "10.48550/arxiv.2612.29788",
+    "A note on enumerating permutations by their Rajchgot index"
+   ]
+  ]
+ },
+ {
+  "tag": "dc_k2",
+  "http": "200",
+  "bytes": 3021,
+  "url": "https://api.datacite.org/dois?page%5Bsize%5D=50&query=%22inverse+valley+permutations%22",
+  "index_page": [
+   [
+    "10.48550/arxiv.2612.29788",
+    "A note on enumerating permutations by their Rajchgot index"
+   ]
+  ]
+ },
+ {
+  "tag": "cr_k1",
+  "http": "200",
+  "bytes": 2456,
+  "url": "https://api.crossref.org/works?rows=15&select=title,DOI,published&query.title=%22fireworks+permutations%22+generating+functions+inversion+number",
+  "index_page": [
+   [
+    "10.37236/6545",
+    "Inversion Generating Functions for Signed Pattern Avoiding Permutations"
+   ],
+   [
+    "10.37236/193",
+    "Generating Functions for the Number of Permutations with Limited Displacement"
+   ],
+   [
+    "10.1016/j.jcta.2007.06.007",
+    "Simple permutations and algebraic generating functions"
+   ],
+   [
+    "10.1002/mana.19780830111",
+    "Major Index and Inversion Number of Permutations"
+   ],
+   [
+    "10.1016/0097-3165(75)90038-2",
+    "Generating functions for certain types of permutations"
+   ],
+   [
+    "10.1007/s00026-010-0049-2",
+    "Generating Functions for Permutations Avoiding a Consecutive Pattern"
+   ],
+   [
+    "10.46298/dmtcs.3036",
+    "Consecutive patterns in permutations: clusters and generating functions"
+   ],
+   [
+    "10.2307/2040242",
+    "Generating Functions for a Special Class of Permutations"
+   ],
+   [
+    "10.32614/cran.package.permute",
+    "permute: Functions for Generating Restricted Permutations of Data"
+   ],
+   [
+    "10.1090/s0002-9939-1975-0349406-5",
+    "Generating functions for a special class of permutations"
+   ],
+   [
+    "10.1016/j.ejc.2025.104158",
+    "Grothendieck polynomials of inverse fireworks permutations"
+   ],
+   [
+    "10.21136/cpm.1967.117610",
+    "The inverse relations to some generating functions of permutations"
+   ],
+   [
+    "10.1016/j.jcta.2023.105752",
+    "Symmetric generating functions and Euler–Stirling statistics on permutations"
+   ],
+   [
+    "10.1016/0167-6377(92)90050-d",
+    "Numerical inversion of probability generating functions"
+   ],
+   [
+    "10.1016/s0012-365x(00)00359-9",
+    "Some permutations with forbidden subsequences and their inversion number"
+   ]
+  ]
+ },
+ {
+  "tag": "mx_k2",
+  "http": "200",
+  "bytes": 2288,
+  "url": "https://api.crossref.org/works?rows=15&select=title,DOI,published&query.bibliographic=Dugan+Selover+%22Rajchgot%22+partition+regularity+major+index",
+  "index_page": [
+   [
+    "10.1016/j.jalgebra.2022.11.001",
+    "Castelnuovo-Mumford regularity of ladder determinantal varieties and patches of Grassmannian Schubert varieties"
+   ],
+   [
+    "10.1090/proc/15294",
+    "Degrees of symmetric Grothendieck polynomials and Castelnuovo-Mumford regularity"
+   ],
+   [
+    "10.20944/preprints202404.1227.v1",
+    "Partition Entropy as a Measure of Regularity of Music Scales"
+   ],
+   [
+    "10.1515/9783110809220.296",
+    "15 Partition Regularity of Matrices"
+   ],
+   [
+    "10.1515/9783110258356.364",
+    "Chapter 15. Partition Regularity of Matrices"
+   ],
+   [
+    "10.1007/s00493-017-3654-4",
+    "Partition Regularity of Generalised Fermat Equations"
+   ],
+   [
+    "10.4064/aa190421-11-3",
+    "Partition regularity and multiplicatively syndetic sets"
+   ],
+   [
+    "10.3390/math12111658",
+    "Partition Entropy as a Measure of Regularity of Music Scales"
+   ],
+   [
+    "10.1016/j.disc.2008.09.023",
+    "Image partition regularity near zero"
+   ],
+   [
+    "10.1016/j.crma.2012.04.011",
+    "Partition regularity and the primes"
+   ],
+   [
+    "10.1142/9789812702142_0012",
+    "A REGULARITY THEORY FOR OPTIMAL PARTITION PROBLEMS"
+   ],
+   [
+    "10.4310/joc.2013.v4.n3.a1",
+    "Partition regularity with congruence conditions"
+   ],
+   [
+    "10.37236/7972",
+    "Inhomogeneous Partition Regularity"
+   ],
+   [
+    "10.1016/j.schres.2009.02.014",
+    "Decreased tooth size in schizophrenia"
+   ],
+   [
+    "10.37236/865",
+    "Universally Image Partition Regularity"
+   ]
+  ]
+ },
+ {
+  "tag": "zb_k1",
+  "http": "200",
+  "bytes": 19854,
+  "url": "https://api.zbmath.org/v1/document/_search?search_string=%22Rajchgot%22+%22major+index%22",
+  "index_page": [
+   [
+    7882867,
+    "Castelnuovo-Mumford regularity of matrix Schubert varieties"
+   ],
+   [
+    7692138,
+    "Regularity of matrix Schubert varieties"
+   ]
+  ]
+ },
+ {
+  "tag": "ax_k1",
+  "http": "429",
+  "bytes": 0,
+  "url": "https://arxiv.org/search/?searchtype=all&query=%22major+index%22+%22132%22+%22inversions%22"
+ },
+ {
+  "tag": "ax_k2",
+  "http": "429",
+  "bytes": 0,
+  "url": "https://arxiv.org/search/?searchtype=all&query=%22inversion+number%22+%22major+index%22+%22rational%22"
+ },
+ {
+  "tag": "ax_k3",
+  "http": "429",
+  "bytes": 0,
+  "url": "https://arxiv.org/search/?searchtype=all&query=%22Rajchgot%22+%22Dugan%22"
+ },
+ {
+  "tag": "ss_k1",
+  "http": "429",
+  "bytes": 174,
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?fields=title,year,externalIds&query=%22Rajchgot%22+%22permutations%22"
+ },
+ {
+  "tag": "sx_k2",
+  "http": "429",
+  "bytes": 174,
+  "url": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.29788?fields=title,citations.title"
  }
 ]
