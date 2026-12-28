@@ -26,7 +26,7 @@ $$
 
 ## 版本与复现
 
-目标冻结提交为 `5450360c4d13f480d6301e07a449d82a5078d480`。目标文件和筛选报告从此未改。全部研究提交在本地 `work` 分支上，未推送、投稿或联系作者。若使用随项目压缩包提供的 Git bundle，可在包所在目录执行 `git clone -b work project5.bundle research-copy` 取回完整提交历史。
+目标冻结提交为 `5450360c4d13f480d6301e07a449d82a5078d480`。目标文件和筛选报告从此未改。本仓库保留从选题冻结到完成证明稿的全部研究提交。论文尚未投稿，也未联系原作者。若使用初次交付的离线备份，可在备份所在目录执行 `git clone -b work project5.bundle research-copy` 取回当时的研究版本。
 
 在此目录执行 `make -j2 check` 复核四份数据，执行 `make pdf` 重建论文。两者不需要网络。第三方原始 PDF 已缓存在当前工作区 `source/papers/`，未放入 Git 或压缩包。其他检出可用 `make sources` 从 arXiv 获取并校验。
 
