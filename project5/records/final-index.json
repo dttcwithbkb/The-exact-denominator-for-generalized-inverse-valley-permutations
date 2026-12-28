@@ -1,0 +1,88 @@
+[
+ {
+  "tag": "ax_last",
+  "http": "200",
+  "bytes": 22559,
+  "url": "https://arxiv.org/search/?searchtype=all&query=%22Rajchgot+index%22",
+  "index_page": [
+   [
+    "2612.29788",
+    "A note on enumerating permutations by their Rajchgot index"
+   ],
+   [
+    "2111.10681",
+    "Castelnuovo-Mumford regularity of matrix Schubert varieties"
+   ]
+  ]
+ },
+ {
+  "tag": "sx_last",
+  "http": "429",
+  "bytes": 174,
+  "url": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.29788?fields=title,citations.title,citations.externalIds"
+ },
+ {
+  "tag": "ar_last",
+  "http": "200",
+  "bytes": 38563,
+  "url": "https://arxiv.org/abs/2612.29788"
+ },
+ {
+  "tag": "ss_last",
+  "http": "429",
+  "bytes": 174,
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?fields=title,year,externalIds&query=%22Rajchgot+index%22"
+ },
+ {
+  "tag": "dc_last",
+  "http": "200",
+  "bytes": 44062,
+  "url": "https://api.datacite.org/dois?page%5Bsize%5D=50&query=%22Rajchgot%22+AND+%28%22permutations%22+OR+%22conjecture%22%29",
+  "index_page": [
+   [
+    "10.48550/arxiv.2612.29788",
+    "A note on enumerating permutations by their Rajchgot index"
+   ],
+   [
+    "10.5281/zenodo.24979870",
+    "Square-free lexicographic initial ideals and geometric vertex decomposability for odd cycles attached at an edge or a triangle in an augmented bipartite core"
+   ],
+   [
+    "10.5281/zenodo.24979871",
+    "Square-free lexicographic initial ideals and geometric vertex decomposability for odd cycles attached at an edge or a triangle in an augmented bipartite core"
+   ],
+   [
+    "10.48550/arxiv.2611.26246",
+    "Presentations of the cohomology ring of Hessenberg varieties for the minimal nilpotent orbit in type A"
+   ],
+   [
+    "10.71548/13350",
+    "Gröbner Geometry for Hessenberg Varieties"
+   ],
+   [
+    "10.48550/arxiv.2207.06391",
+    "Geometric vertex decomposition and liaison for toric ideals of graphs"
+   ],
+   [
+    "10.48550/arxiv.1912.04477",
+    "Degrees of symmetric Grothendieck polynomials and Castelnuovo-Mumford regularity"
+   ],
+   [
+    "10.48550/arxiv.2304.10798",
+    "Every type A quiver locus is a Kazhdan-Lusztig variety"
+   ],
+   [
+    "10.48550/arxiv.2008.01717",
+    "Diagonal degenerations of matrix Schubert varieties"
+   ],
+   [
+    "10.48550/arxiv.2202.03995",
+    "Castelnuovo-Mumford regularity of ladder determinantal varieties and patches of Grassmannian Schubert varieties"
+   ],
+   [
+    "10.48550/arxiv.2201.12432",
+    "Vexillary Grothendieck Polynomials via Bumpless Pipe Dreams"
+   ]
+  ]
+ }
+]

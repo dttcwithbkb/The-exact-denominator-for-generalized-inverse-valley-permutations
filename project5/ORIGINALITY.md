@@ -38,3 +38,7 @@
 ## 限制
 
 目标版本于 12 月 17 日提交，检索时距提交仅 11 天。引文及题录滞后是主要限制。复检时 Semantic Scholar 和部分 arXiv 搜索报 HTTP 429，zbMATH 的某次查询为 404。插件空列表与真正无命中不能严格区分。初筛的直接 OpenAlex 预算、Consensus 额度及网页访问限制详见筛选报告。未获得完整付费数据库、未索引文章、尚未公开的同行通信或所有版本全文。没有对外联系作者、提交论文或公开发布。
+
+## 交付前复检
+
+同日 11:13 UTC 重新查询了 arXiv 原文、精确短语、DataCite 组合词和 Semantic Scholar 引文。原条目仍只列 v1，arXiv 精确短语仍返回 DPS 和 PSW 两篇。DataCite 当页有 11 条，含原文及同姓作者等无关结果，未见所选问题的其他解答。Semantic Scholar 两次请求均返回 429，不据此判断引文情况。见[最后一次查询快照](records/final-index.json)。
