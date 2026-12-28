@@ -1,0 +1,102 @@
+[
+ {
+  "doi": "10.5281/zenodo.25313217",
+  "titles": [
+   {
+    "title": "Equality cases in the path bounds for tree transmissions"
+   }
+  ],
+  "created": "2026-12-17T03:04:24.000Z",
+  "creators": [
+   {
+    "name": "Schubr, Scott",
+    "nameType": "Personal",
+    "givenName": "Scott",
+    "familyName": "Schubr",
+    "affiliation": [
+     "Luminary Oddities"
+    ],
+    "nameIdentifiers": [
+     {
+      "nameIdentifier": "0009-0009-7357-4439",
+      "nameIdentifierScheme": "ORCID"
+     }
+    ]
+   }
+  ],
+  "dates": [
+   {
+    "date": "2026-12-16",
+    "dateType": "Issued"
+   }
+  ],
+  "descriptions": [
+   {
+    "description": "The transmission of a vertex in a tree is the sum of its distances to all other vertices. For a tree on n vertices and 1 ≤ k ≤ n/2, let D_k be the sum of the k largest transmissions minus the sum of the k smallest. Tamura, Palacios and Petojević conjectured that the path maximizes D_k for every k, and Xie, TrureTuring and He have each proved this inequality. We determine all trees that attain the maximum, for each single value of k. For k ≥ 2 the path is the only one, apart from two additional trees on six vertices when k = 3. For k = 1 the maximizers are the trees that end in a path of a prescribed length, about half the order, and they correspond to the rooted trees on ⌊n/2⌋ + 1 vertices. As a consequence we find all maximizers of every weighted sum, with nonincreasing nonnegative weights, of the differences between the ith largest and the ith smallest transmission. The known uniqueness of the path for total transmission irregularity and for the hitting time index is a special case. The proof includes its own derivation of the inequality. It marks the two extreme groups of vertices, replaces each branch at a vertex of minimum transmission by a path with the same marks, and records exactly when joining two branches loses nothing.",
+    "descriptionType": "Abstract"
+   }
+  ]
+ },
+ {
+  "doi": "10.5281/zenodo.24566746",
+  "titles": [
+   {
+    "title": "Dilworth Multiplicity Bounds for the Signless Laplacian and Distance Signless Laplacian of C-Graphs and Threshold Graphs"
+   }
+  ],
+  "created": "2026-11-26T17:04:11Z",
+  "creators": [
+   {
+    "nameType": "Personal",
+    "givenName": "Henry",
+    "familyName": "Gao",
+    "name": "Gao, Henry",
+    "nameIdentifiers": [],
+    "affiliation": []
+   }
+  ],
+  "dates": [
+   {
+    "date": "2026-11-26",
+    "dateType": "Issued"
+   }
+  ],
+  "descriptions": [
+   {
+    "descriptionType": "Abstract",
+    "description": "The second manuscript version extends the repaired multiplicity bound to all connected C-graphs. It identifies the unique smallest counterexample to the Mandal–Manna conjecture and reports exact computations on all 404 connected cographs of orders two through eight."
+   }
+  ]
+ },
+ {
+  "doi": "10.5281/zenodo.24566434",
+  "titles": [
+   {
+    "title": "Disproof of the Dilworth Multiplicity Conjecture for the Distance Signless Laplacian of C-Graphs and a Sharp Bound for Threshold Graphs"
+   }
+  ],
+  "created": "2026-11-26T16:48:42Z",
+  "creators": [
+   {
+    "nameType": "Personal",
+    "givenName": "Henry",
+    "familyName": "Gao",
+    "name": "Gao, Henry",
+    "nameIdentifiers": [],
+    "affiliation": []
+   }
+  ],
+  "dates": [
+   {
+    "date": "2026-11-26",
+    "dateType": "Issued"
+   }
+  ],
+  "descriptions": [
+   {
+    "descriptionType": "Abstract",
+    "description": "An infinite family of counterexamples to the Mandal–Manna conjecture and a sharp multiplicity bound for connected threshold graphs. First manuscript version, including the PDF and LaTeX source."
+   }
+  ]
+ }
+]

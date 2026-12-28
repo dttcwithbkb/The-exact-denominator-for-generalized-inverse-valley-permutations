@@ -1,0 +1,347 @@
+[
+ {
+  "id": "s4",
+  "key": "scholar_search",
+  "params": {
+   "query": "\"total transmission irregularity\" path tree",
+   "scholar_title": "\"total transmission irregularity\" path tree",
+   "count": 20,
+   "year_start": 2021
+  },
+  "papers": []
+ },
+ {
+  "id": "s5",
+  "key": "search_open_access_works",
+  "params": {
+   "query": "distance signless Laplacian cographs",
+   "scholar_title": "distance signless Laplacian cographs",
+   "per_page": 25,
+   "filters": {
+    "from_publication_date": "2021-01-01"
+   }
+  },
+  "papers": [
+   {
+    "title": "The Distance Laplacian and Distance Signless Laplacian Spectra of $\\mathcal{C}$-Graphs",
+    "pdf_url": "https://arxiv.org/pdf/2610.08599"
+   },
+   {
+    "title": "The Spectral Theory of Cographs: A Survey, Organized by Graph Matrix",
+    "pdf_url": "https://arxiv.org/pdf/2611.06981"
+   },
+   {
+    "title": "Distance (Signless) Laplacian Eigenvalues of $k$-uniform Hypergraphs",
+    "pdf_url": "https://projecteuclid.org/journals/taiwanese-journal-of-mathematics/volume-26/issue-6/Distance-Signless-Laplacian-Eigenvalues-of-k-uniform-Hypergraphs/10.11650/tjm/220604.pdf"
+   },
+   {
+    "title": "On Distribution of Laplacian Eigenvalues of Graphs",
+    "pdf_url": "https://arxiv.org/pdf/2107.09161"
+   },
+   {
+    "title": "Graphs with distinct reciprocal distance Laplacian eigenvalues",
+    "pdf_url": "https://files.ele-math.com/articles/oam-20-13.pdf"
+   },
+   {
+    "title": "Explicit bounds for the signless Brouwer conjecture at all k: realisability, a k-free certificate, and the anatomy of the obstruction",
+    "pdf_url": "https://zenodo.org/records/21964672/files/paper_kgeneral.pdf"
+   },
+   {
+    "title": "On graphs with a few distinct reciprocal distance Laplacian eigenvalues",
+    "pdf_url": "https://www.aimspress.com/aimspress-data/math/2023/12/PDF/math-08-12-1485.pdf"
+   },
+   {
+    "title": "Nordhaus-Gaddum type inequalities for Laplacian eigenvalues of connected graphs and its complement",
+    "pdf_url": "https://arxiv.org/pdf/2611.40927"
+   },
+   {
+    "title": "The Spectral Theory of Threshold Graphs: A Survey",
+    "pdf_url": "https://arxiv.org/pdf/2610.22838"
+   },
+   {
+    "title": "Relating centralities in graphs and the principal eigenvector of its distance matrix",
+    "pdf_url": "https://www.revistaproyecciones.cl/index.php/proyecciones/article/download/4178/3670"
+   },
+   {
+    "title": "An existence theorem of perfect matching on $k$-partite $k$-uniform hypergraphs via distance spectral radius",
+    "pdf_url": "https://toc.ui.ac.ir/article_27945_1541186ba65820112fd9979a333aaf05.pdf"
+   },
+   {
+    "title": "Sum of the k largest eigenvalues of symmetric matrices: Theory and applications",
+    "pdf_url": "https://arxiv.org/pdf/2605.26707"
+   },
+   {
+    "title": "An AI-Assisted Systematic Literature Review of Power, Coprime, Non-Coprime, and Non-Braid Graphs of Finite Groups",
+    "pdf_url": "https://www.atlantis-press.com/article/126030527.pdf"
+   },
+   {
+    "title": "Locating Eigenvalues of Symmetric Matrices - A Survey",
+    "pdf_url": "https://journals.uwyo.edu/index.php/ela/article/download/7979/6515"
+   },
+   {
+    "title": "Spectral properties of k -uniform threshold hypergraphs",
+    "pdf_url": "https://arxiv.org/pdf/2602.21382"
+   },
+   {
+    "title": "On the General Position Number of Complementary Prisms",
+    "pdf_url": "https://arxiv.org/pdf/2001.02189"
+   },
+   {
+    "title": "Spectral results on hypergraphs",
+    "pdf_url": "https://app.uff.br/riuff/bitstream/1/30957/1/TESE%20LUCAS%20PORTUGAL%20%28Ver%20Final%20Corrigida%29.pdf"
+   },
+   {
+    "title": "Graphs Defined on Rings: A Review",
+    "pdf_url": "https://www.mdpi.com/2227-7390/11/17/3643/pdf?version=1692796910"
+   },
+   {
+    "title": "Efficient diagonalization of symmetric matrices associated with graphs of small treewidth",
+    "pdf_url": "https://arxiv.org/pdf/2109.02515"
+   }
+  ]
+ },
+ {
+  "id": "s6",
+  "key": "scholar_search",
+  "params": {
+   "query": "\"we conjecture\" \"extremal\" \"trees\" \"index\" graph",
+   "scholar_title": "\"we conjecture\" \"extremal\" \"trees\" \"index\" graph",
+   "count": 30,
+   "year_start": 2024
+  },
+  "papers": [
+   {
+    "title": "Analytic Combinatorics of Graphs Habilitation à Diriger des Recherches",
+    "pdf_url": "https://edepanaf.github.io/hdr_main.pdf"
+   },
+   {
+    "title": "Turán numbers of Berge trees",
+    "pdf_url": "https://www.academia.edu/download/92546875/1904.06728v3.pdf"
+   },
+   {
+    "title": "Very Well-Covered Graphs with the Erd\\\" os-Ko-Rado Property",
+    "pdf_url": "https://www.academia.edu/download/85639872/2106.09067v1.pdf"
+   },
+   {
+    "title": "Sequential Elimination Graphs⋆",
+    "pdf_url": "https://www.academia.edu/download/66501176/Sequential_Elimination_Graphs20210421-700-5q35rc.pdf"
+   },
+   {
+    "title": "Two algorithms parameterized by terminal-free treewidth",
+    "pdf_url": "https://pure.tue.nl/ws/files/377613592/Master_s_thesis_Lukas_Dobbelsteen.pdf"
+   },
+   {
+    "title": "Counting the Number of Independent Coalition Partitions",
+    "pdf_url": "https://www.researchgate.net/profile/Saeid-Alikhani-3/publication/406982240_Counting_the_Number_of_Independent_Coalition_Partitions/links/6a2bd16c8ab2ac2a70972238/Counting-the-Number-of-Independent-Coalition-Partitions.pdf"
+   },
+   {
+    "title": "Nibble methods in graph theory",
+    "pdf_url": "https://tomkelly.math.gatech.edu/notes/nibble-chapter-expanded.pdf"
+   },
+   {
+    "title": "Inducibility of 4-vertex tournaments",
+    "pdf_url": "https://www.academia.edu/download/90471370/2103.07047v1.pdf"
+   },
+   {
+    "title": "On Hadwiger numbers of direct products of convex bodies",
+    "pdf_url": "https://www.academia.edu/download/80928576/28talata.pdf"
+   },
+   {
+    "title": "VU Research Portal",
+    "pdf_url": "https://research.vu.nl/ws/portalfiles/portal/398409961/thesisfabioub%20-%2067b4724390697.pdf"
+   },
+   {
+    "title": "On the complete graph K22, Gauss-Heegner and m-Catalan numbers.",
+    "pdf_url": "https://www.researchgate.net/profile/Roberto-Alfano-4/publication/406805616_On_the_complete_graph_K_22_Gauss-Heegner_and_m-Catalan_numbers/links/6a2a9798d551e312d71fcf5d/On-the-complete-graph-K-22-Gauss-Heegner-and-m-Catalan-numbers.pdf"
+   },
+   {
+    "title": "A second look at Braverman et al.'s Theorem.",
+    "pdf_url": "https://www.researchgate.net/profile/Roberto-Alfano-4/publication/408154859_A_Second_Look_at_Braverman_et_al's_Theorem/links/6a3f952f3a0dbb76335dcaf3/A-Second-Look-at-Braverman-et-als-Theorem.pdf"
+   },
+   {
+    "title": "Deletion-Star Ceilings and a 1. 28249... Lower Bound for Cost-Preserving Single-Source Unsplittable Flows",
+    "pdf_url": "https://cms.sergeynikolenko.ru/uploads/zenodo_21716713_Lower_Bound_1_28249_SSUF_Deletion_Star_Nikolenko_6c433c14b5.pdf"
+   },
+   {
+    "title": "On the relative complexities of some geometric problems",
+    "pdf_url": "https://www.academia.edu/download/50012378/On_the_Relative_Complexities_of_Some_Geo20161031-24738-dkpf98.pdf"
+   },
+   {
+    "title": "Efficient quantum processing of three-manifold topological invariants",
+    "pdf_url": "https://www.academia.edu/download/66539913/b155191a54429a396bfa1052bc925e352bbd.pdf"
+   },
+   {
+    "title": "Mathematics in the Supply Chain",
+    "pdf_url": "https://www.academia.edu/download/71095392/OWR_2004_19.pdf"
+   },
+   {
+    "title": "Proceedings of the XI international conference stochastic and analytic methods in mathematical physics",
+    "pdf_url": "https://www.academia.edu/download/82236946/lpam6.pdf"
+   },
+   {
+    "title": "Space-Efficient TCAM-Based Classification Using Gray Coding",
+    "pdf_url": "https://www.academia.edu/download/39790109/Space-Efficient_TCAM-Based_Classificatio20151107-6137-1cg9h5q.pdf"
+   },
+   {
+    "title": "Résumé des Travaux en Statistique et Applications des Statistiques",
+    "pdf_url": "https://www.academia.edu/download/121298455/DraftHDR.pdf"
+   }
+  ]
+ },
+ {
+  "id": "r1",
+  "key": "search_open_access_works",
+  "params": {
+   "query": "Rajchgot index permutations",
+   "scholar_title": "Rajchgot index permutations",
+   "per_page": 30,
+   "filters": {
+    "from_publication_date": "2021-01-01"
+   }
+  },
+  "papers": [
+   {
+    "title": "A note on enumerating permutations by their Rajchgot index",
+    "pdf_url": "https://arxiv.org/pdf/2612.29788"
+   },
+   {
+    "title": "Castelnuovo–Mumford regularity of matrix Schubert varieties",
+    "pdf_url": "https://arxiv.org/pdf/2111.10681"
+   },
+   {
+    "title": "Equivariant Schubert Calculus for Inverse Grassmannian Permutations",
+    "pdf_url": "https://arxiv.org/pdf/2607.16797"
+   },
+   {
+    "title": "Grothendieck polynomials of inverse fireworks permutations",
+    "pdf_url": "https://arxiv.org/pdf/2403.12186"
+   },
+   {
+    "title": "Diagonal degenerations of matrix Schubert varieties",
+    "pdf_url": "https://alco.centre-mersenne.org/item/10.5802/alco.296.pdf"
+   },
+   {
+    "title": "The unbounded denominators conjecture for the noncongruence subgroups of index 7",
+    "pdf_url": "https://arxiv.org/pdf/2007.01336"
+   },
+   {
+    "title": "Vexillary Grothendieck polynomials via bumpless pipe dreams",
+    "pdf_url": "https://arxiv.org/pdf/2201.12432"
+   },
+   {
+    "title": "Castelnuovo-Mumford regularity and Schubert geometry",
+    "pdf_url": "https://arxiv.org/pdf/2202.06362"
+   },
+   {
+    "title": "Four formulas for CSM classes of open quiver loci in arbitrary orientation",
+    "pdf_url": "https://arxiv.org/pdf/2612.03952"
+   },
+   {
+    "title": "Every Type A Quiver Locus Is a Kazhdan-Lusztig Variety",
+    "pdf_url": "https://arxiv.org/pdf/2304.10798"
+   },
+   {
+    "title": "Degrees of P -Grothendieck polynomials and regularity of Pfaffian varieties",
+    "pdf_url": "https://alco.centre-mersenne.org/item/10.5802/alco.431.pdf"
+   },
+   {
+    "title": "Degrees of P -Grothendieck polynomials and regularity of Pfaffian varieties",
+    "pdf_url": "https://uwspace.uwaterloo.ca/bitstreams/d197fe05-2c92-4a6a-a151-b4718745f564/download"
+   },
+   {
+    "title": "Gröbner bases, symmetric matrices, and type C Kazhdan–Lusztig varieties",
+    "pdf_url": "https://arxiv.org/pdf/2104.09589"
+   },
+   {
+    "title": "Castelnuovo-Mumford regularity of ladder determinantal varieties and patches of Grassmannian Schubert varieties",
+    "pdf_url": "https://www.sciencedirect.com/science/article/am/pii/S0021869322005063"
+   },
+   {
+    "title": "Constructing Maximal Bumpless Pipedreams for Double Grothendieck Polynomials",
+    "pdf_url": "https://arxiv.org/pdf/2605.24511"
+   },
+   {
+    "title": "Supports of Castelnuovo-Mumford polynomials",
+    "pdf_url": "https://arxiv.org/pdf/2602.02448"
+   },
+   {
+    "title": "Equivariant Schubert calculus and applications",
+    "pdf_url": "https://www.ideals.illinois.edu/items/125277/bitstreams/411320/data.pdf"
+   },
+   {
+    "title": "Bumpless pipe dreams encode Gröbner geometry of Schubert polynomials",
+    "pdf_url": "https://arxiv.org/pdf/2108.08370"
+   },
+   {
+    "title": "On singularity and normality of regular nilpotent Hessenberg varieties",
+    "pdf_url": "https://arxiv.org/pdf/2212.13817"
+   },
+   {
+    "title": "A coefficient-sum identity for Grothendieck polynomials",
+    "pdf_url": "https://arxiv.org/pdf/2612.30690"
+   },
+   {
+    "title": "M-Convexity of Vexillary Grothendieck Polynomials via Bubbling",
+    "pdf_url": "https://arxiv.org/pdf/2306.08597"
+   },
+   {
+    "title": "Geometric Vertex Decomposition, Gröbner Bases, and Frobenius Splittings for Regular Nilpotent Hessenberg Varieties",
+    "pdf_url": "https://arxiv.org/pdf/2207.08573"
+   },
+   {
+    "title": "Some algebraic properties of ASM varieties",
+    "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/47B6375B2EEA9B5F1AB69CFD92ECDA22/S0017089525100840a.pdf/div-class-title-some-algebraic-properties-of-asm-varieties-div.pdf"
+   },
+   {
+    "title": "On the Degree of Grothendieck Polynomials",
+    "pdf_url": "https://alco.centre-mersenne.org/item/10.5802/alco.358.pdf"
+   },
+   {
+    "title": "Algebra and geometry of ASM weak order",
+    "pdf_url": "https://arxiv.org/pdf/2502.19266"
+   },
+   {
+    "title": "The MatrixSchubert package for Macaulay2",
+    "pdf_url": "https://msp.org/jsag/2025/15-1/jsag-v15-n1-p04-s.pdf"
+   },
+   {
+    "title": "Castelnuovo-Mumford regularity of skew-symmetric matrix Schubert varieties",
+    "pdf_url": "https://arxiv.org/pdf/2609.24957"
+   },
+   {
+    "title": "Presentations of the cohomology ring of Hessenberg varieties for the minimal nilpotent orbit in type A",
+    "pdf_url": "https://arxiv.org/pdf/2611.26246"
+   },
+   {
+    "title": "The multiplicity of a singularity in a vexillary Schubert variety",
+    "pdf_url": "https://www.sciencedirect.com/science/article/am/pii/S0001870823005091"
+   },
+   {
+    "title": "Schubert determinantal ideals are Hilbertian",
+    "pdf_url": "https://arxiv.org/pdf/2305.12558"
+   }
+  ]
+ },
+ {
+  "id": "r2",
+  "key": "scholar_search",
+  "params": {
+   "query": "\"generalized inverse valley\" Rajchgot",
+   "scholar_title": "\"generalized inverse valley\" Rajchgot",
+   "count": 20,
+   "year_start": 2025
+  },
+  "papers": []
+ },
+ {
+  "id": "r3",
+  "key": "scholar_search",
+  "params": {
+   "query": "\"Rajchgot\" \"generating functions\" index permutations",
+   "scholar_title": "\"Rajchgot\" \"generating functions\" index permutations",
+   "count": 20,
+   "year_start": 2025
+  },
+  "papers": []
+ }
+]

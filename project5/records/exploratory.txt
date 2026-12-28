@@ -1,0 +1,6 @@
+ax_n1 200 466380  https://arxiv.org/search/?searchtype=all&order=-announced_date_first&size=100&query=%22we+conjecture%22+%22trees%22
+ax_n2 200 502826  https://arxiv.org/search/?searchtype=all&order=-announced_date_first&size=100&query=%22we+conjecture%22+%22polynomial%22+%22graphs%22
+ax_n3 200 467624  https://arxiv.org/search/?searchtype=all&order=-announced_date_first&size=100&query=%22we+conjecture%22+%22permutations%22
+ax_n4 200 241153  https://arxiv.org/search/?searchtype=all&order=-announced_date_first&size=100&query=%22we+conjecture%22+%22extremal%22+%22graphs%22
+ax_n5 200 175298  https://arxiv.org/search/?searchtype=all&order=-announced_date_first&size=100&query=%22we+conjecture%22+%22log-concave%22
+ax_n6 200 147338  https://arxiv.org/search/?searchtype=all&order=-announced_date_first&size=100&query=%22we+conjecture%22+%22unimodal%22

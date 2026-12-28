@@ -1,0 +1,1420 @@
+[
+ {
+  "tag": "ar_v",
+  "http": "200",
+  "bytes": 40663,
+  "url": "https://arxiv.org/abs/2612.03860"
+ },
+ {
+  "tag": "ss_t",
+  "http": "200",
+  "bytes": 441,
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?fields=title,year,externalIds&query=%22total+transmission+irregularity%22",
+  "index_page": [
+   [
+    "78d5d735e4486d41b7067265f2f91d2c72dc25fa",
+    "Equality cases in the path bounds for tree transmissions"
+   ],
+   [
+    "bcd3b715ca3f77b63252a2b6f2909c1d92bef189",
+    "The Hitting Time Asymmetry Index of Graphs"
+   ]
+  ]
+ },
+ {
+  "tag": "gg_t",
+  "http": "200",
+  "bytes": 93262,
+  "url": "https://www.google.com/search?q=%22total+transmission+irregularity%22+path+tree"
+ },
+ {
+  "tag": "zb_t",
+  "http": "200",
+  "bytes": 36272,
+  "url": "https://api.zbmath.org/v1/document/_search?search_string=%22transmission+irregularity%22",
+  "index_page": [
+   [
+    7737626,
+    "New transmission irregular chemical graphs"
+   ],
+   [
+    8104856,
+    "A new measure for transmission irregularity extent of graphs"
+   ],
+   [
+    903280466,
+    "The Hitting Time Asymmetry Index of Graphs"
+   ]
+  ]
+ },
+ {
+  "tag": "ax_t",
+  "http": "200",
+  "bytes": 18898,
+  "url": "https://arxiv.org/search/?searchtype=all&query=%22total+transmission+irregularity%22",
+  "index_page": [
+   [
+    "2612.03860",
+    "The Hitting Time Asymmetry Index of Graphs"
+   ]
+  ]
+ },
+ {
+  "tag": "op_t",
+  "http": "200",
+  "bytes": 107509,
+  "url": "https://api.openaire.eu/search/publications?format=json&title=transmission+irregularity",
+  "index_page": [
+   [
+    "dblp________::ac4a959729293adcb45926e8805cec87",
+    "Unfolding collective AIS transmission behavior for vessel movement modeling on irregular timing data using noise-robust neural networks."
+   ],
+   [
+    "dedup_wf_002::7d330a0038047b5f6e971bcf950f252c",
+    "The scintillation of the radio transmissions from Explorer VII-II. Some properties of the scintillation producing irregularities"
+   ],
+   [
+    "dedup_wf_002::edd987bf4326cce6623047b7f856d01b",
+    "Parabolic transmission problems across irregular layers"
+   ],
+   [
+    "doajarticles::c961ebfcd6406109b3c92ab5fd3c3b73",
+    "Vibration Characteristic Analysis of High-speed Train Gear Transmission System Under Track Irregularity"
+   ],
+   [
+    "doi_________::04a5aa23e2ff92bafb38017f208725b8",
+    "Calculation Method for the Irregular Wind Pressure Segments in Transmission Towers"
+   ],
+   [
+    "doi_________::065e1432e98419b0d0e5a76ef5a38b9d",
+    "Segmentation of Irregular Overlapping Particles in X-Ray Transmission Images: Classical Techniques Exploration"
+   ],
+   [
+    "doi_________::0ddabcde897f48107e562a536c45032c",
+    "Planar Transmission-Line Metamaterials on an Irregular Grid"
+   ],
+   [
+    "doi_________::10047714ffb82071c196d279ebc627fb",
+    "Analysis of Dynamic Error and Wear Cycle Behavior of Kinematic Pair for Planar Flexible Multi-link Transmission System Including Revolute Clearance Joints with Irregular Rough Surfaces"
+   ],
+   [
+    "doi_________::108fd830d2eb5a94d8105d419e438e4b",
+    "Reflection and Transmission of SH Waves in a Piezomagnetic Right-Angle Plane Featuring a Circular Cavity and Irregular Boundaries: a Boundary Element Method Analysis"
+   ],
+   [
+    "doi_________::1c2c5efc6b5e32dccbbf7b9569e13bb0",
+    "The Influence of Structural Irregularity in Dielectric-tube-supported Metal Rod Transmission Line at THz Band"
+   ]
+  ]
+ },
+ {
+  "tag": "ex_h",
+  "http": "429",
+  "bytes": 14,
+  "url": "https://export.arxiv.org/api/query?max_results=40&search_query=all%3A%22hitting+time+asymmetry%22"
+ },
+ {
+  "tag": "db_t",
+  "http": "202",
+  "bytes": 7441,
+  "url": "https://dblp.org/search/publ/api?format=json&q=transmission+irregularity"
+ },
+ {
+  "tag": "cr_t",
+  "http": "200",
+  "bytes": 2248,
+  "url": "https://api.crossref.org/works?rows=15&select=title,DOI,published&query.title=total+transmission+irregularity",
+  "index_page": [
+   [
+    "10.26493/1855-3974.341.bab",
+    "Comparing the irregularity and the total irregularity of graphs"
+   ],
+   [
+    "10.1017/s0004972715000271",
+    "NONREGULAR GRAPHS WITH MINIMAL TOTAL IRREGULARITY"
+   ],
+   [
+    "10.1088/1742-6596/1139/1/012064",
+    "Study on total irregularity of graphs"
+   ],
+   [
+    "10.7151/dmgt.1337",
+    "Total edge irregularity strength of trees"
+   ],
+   [
+    "10.46298/dmtcs.1263",
+    "The total irregularity of a graph"
+   ],
+   [
+    "10.19139/soic-2310-5070-3025",
+    "Local Total Distance Irregularity Labeling of Graph"
+   ],
+   [
+    "10.14445/22315373/ijmtt-v50p522",
+    "Minimum Total Irregularity of Totally Segregated Trees"
+   ],
+   [
+    "10.7151/dmgt.1584",
+    "On total vertex irregularity strength of graphs"
+   ],
+   [
+    "10.1007/s11786-014-0172-2",
+    "Total Edge Irregularity Strength of Toroidal Fullerene"
+   ],
+   [
+    "10.1002/jgt.21748",
+    "Total Vertex Irregularity Strength of Dense Graphs"
+   ],
+   [
+    "10.1088/1742-6596/1218/1/012026",
+    "Total H-irregularity strength of ladder graphs"
+   ],
+   [
+    "10.47443/dml.2026.041",
+    "Modified Total Sigma-Irregularity in Chemical Graphs"
+   ],
+   [
+    "10.1007/s10878-016-0090-0",
+    "Total edge irregularity strength of accordion graphs"
+   ],
+   [
+    "10.3934/math.2023384",
+    "Modular total vertex irregularity strength of graphs"
+   ],
+   [
+    "10.5120/21846-5170",
+    "The Total Irregularity of Some Composite Graphs"
+   ]
+  ]
+ },
+ {
+  "tag": "sx_v",
+  "http": "200",
+  "bytes": 3403,
+  "url": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.03860?fields=title,citations.title,references.title",
+  "index_page": [
+   [
+    "78d5d735e4486d41b7067265f2f91d2c72dc25fa",
+    "Equality cases in the path bounds for tree transmissions"
+   ],
+   [
+    "3d2d598e02ec16a9c01a1217714fd4e4361f0f4d",
+    "Extreme transmission differences and hitting-time asymmetry in trees"
+   ]
+  ]
+ },
+ {
+  "tag": "bx_h",
+  "http": "200",
+  "bytes": 91112,
+  "url": "https://www.bing.com/search?q=%22hitting+time+asymmetry+index%22"
+ },
+ {
+  "tag": "cr_h",
+  "http": "200",
+  "bytes": 2050,
+  "url": "https://api.crossref.org/works?rows=15&select=title,DOI,published&query.title=hitting+time+asymmetry+index",
+  "index_page": [
+   [
+    "10.1007/s10910-025-01767-0",
+    "Hitting time index of trees"
+   ],
+   [
+    "10.3390/appliedmath6060093",
+    "Hitting Time Index for Broom Graphs"
+   ],
+   [
+    "10.4236/ojapps.2025.158164",
+    "On the Hitting Time Index of Graphs"
+   ],
+   [
+    "10.46793/match.94-2.427p",
+    "Some New Results for the Hitting Time Index"
+   ],
+   [
+    "10.3390/math14091508",
+    "On the Hitting Time Index of Broom Graphs"
+   ],
+   [
+    "10.1007/978-1-4614-6336-8_9",
+    "Hitting Time"
+   ],
+   [
+    "10.61091/um129-20",
+    "The hitting time index under one-vertex identification"
+   ],
+   [
+    "10.1016/j.aim.2012.07.029",
+    "The extremal index, hitting time statistics and periodicity"
+   ],
+   [
+    "10.1002/9781119579076.ch4",
+    "Hitting Time Intensity"
+   ],
+   [
+    "10.61091/um129-19",
+    "Edge addition and the hitting time index of trees"
+   ],
+   [
+    "10.1007/978-3-030-70447-6_4",
+    "Hitting Time Distribution"
+   ],
+   [
+    "10.1080/1350486042000190340",
+    "Hitting time and time change"
+   ],
+   [
+    "10.47443/dml.2026.074",
+    "Hitting-Time Index of Trees: Bounds, Relationships, and Exact Formulas"
+   ],
+   [
+    "10.3982/ecta7312",
+    "Mixed Hitting-Time Models"
+   ],
+   [
+    "10.1920/re.ifs.2024.0541",
+    "Mixed hitting-time models"
+   ]
+  ]
+ },
+ {
+  "tag": "ax_h",
+  "http": "200",
+  "bytes": 27571,
+  "url": "https://arxiv.org/search/?searchtype=all&query=%22hitting+time+index%22",
+  "index_page": [
+   [
+    "2612.03860",
+    "The Hitting Time Asymmetry Index of Graphs"
+   ],
+   [
+    "2611.34295",
+    "The hitting time index: bounds, a sharp threshold, the proof of a conjecture and the disproof of another conjecture"
+   ],
+   [
+    "2610.05663",
+    "A Decomposition of the Hitting Time Index Using the Kirchhoff Index and an Asymmetry Term"
+   ]
+  ]
+ },
+ {
+  "tag": "ar_mm",
+  "http": "200",
+  "bytes": 39316,
+  "url": "https://arxiv.org/abs/2610.08599"
+ },
+ {
+  "tag": "sx_mm",
+  "http": "429",
+  "bytes": 174,
+  "url": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2610.08599?fields=title,citations.title"
+ },
+ {
+  "tag": "op_dq",
+  "http": "200",
+  "bytes": 124044,
+  "url": "https://api.openaire.eu/search/publications?format=json&title=distance+signless+Laplacian",
+  "index_page": [
+   [
+    "dblp________::a6717a1620e506a5365eea3ca2121c45",
+    "The (distance) signless Laplacian spectral radii of digraphs with given dichromatic number."
+   ],
+   [
+    "doi_________::1aedf4c61dd195aa101ff59e6bcd6d11",
+    "(Distance) signless Laplacian spectral radius of graphs with fixed fractional matching number"
+   ],
+   [
+    "doi_________::45556e41af83459ed6263f353a1f9ce4",
+    "The Extremal Graph of the Reciprocal Distance Signless Laplacian Matrix"
+   ],
+   [
+    "doi_________::47d000d860a888a2d4bcd5cb20351c8a",
+    "Inequalities for Distance Signless Laplacian Matrix Under Minimum‐Degree Constraints"
+   ],
+   [
+    "doi_________::7c0cb42b5a1e00019c9a0c14181961c3",
+    "On Distance Laplacian (Signless) Eigenvalues of Commuting Graphs of Dihedral and Dicyclic Groups"
+   ],
+   [
+    "doi_________::8d2cfe3521ecc36667ad7a65d6eea7bd",
+    "On the spectral radius of the reciprocal distance signless laplacian matrix"
+   ],
+   [
+    "doi_________::f014783a21669b83ebd2e887a9205e06",
+    "Distance Signless Laplacian Spectral Radius of the Complements of Bicyclic Graphs"
+   ],
+   [
+    "doi_dedup___::00f99caa9b4084b2242901846c8584ab",
+    "A characterization of extremal non-transmission-regular graphs by the distance (signless Laplacian) spectral radius"
+   ],
+   [
+    "doi_dedup___::061dea53546f7f5c37bfa7c0b769caf3",
+    "A note on the distance and distance signless Laplacian spectral radius of complements of trees"
+   ],
+   [
+    "doi_dedup___::06dff37512369e49b0e06f09e9e72e14",
+    "Characterization of extremal graphs from distance signless Laplacian eigenvalues"
+   ]
+  ]
+ },
+ {
+  "tag": "zb_dq",
+  "http": "200",
+  "bytes": 21350,
+  "url": "https://api.zbmath.org/v1/document/_search?search_string=%22distance+signless+Laplacian%22+%22cographs%22",
+  "index_page": [
+   [
+    903201145,
+    "The Distance Laplacian and Distance Signless Laplacian Spectra of $\\mathcal{C}$-Graphs"
+   ],
+   [
+    903241642,
+    "The Spectral Theory of Cographs: A Survey, Organized by Graph Matrix"
+   ],
+   [
+    6868834,
+    "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+   ]
+  ]
+ },
+ {
+  "tag": "ss_dq",
+  "http": "429",
+  "bytes": 174,
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?fields=title,year,externalIds&query=%22distance+signless+Laplacian%22+%22Dilworth%22"
+ },
+ {
+  "tag": "ar_surv",
+  "http": "200",
+  "bytes": 42641,
+  "url": "https://arxiv.org/abs/2611.06981"
+ },
+ {
+  "tag": "ax_mm",
+  "http": "200",
+  "bytes": 15296,
+  "url": "https://arxiv.org/search/?searchtype=all&query=%22Mandal%22+%22Manna%22+%22C-graphs%22",
+  "index_page": []
+ },
+ {
+  "tag": "cr_dq",
+  "http": "200",
+  "bytes": 2694,
+  "url": "https://api.crossref.org/works?rows=15&select=title,DOI,published&query.title=distance+signless+Laplacian+cographs",
+  "index_page": [
+   [
+    "10.3390/math8050792",
+    "On Distance Signless Laplacian Spectral Radius and Distance Signless Laplacian Energy"
+   ],
+   [
+    "10.29235/1561-2430-2020-56-3-310-317",
+    "Analogue of Brauer’s conjecture for the signless Laplacian of cographs"
+   ],
+   [
+    "10.1080/03081087.2021.1996524",
+    "Signless Laplacian energy, distance Laplacian energy and distance signless Laplacian spectrum of unitary addition Cayley graphs"
+   ],
+   [
+    "10.1080/03081087.2018.1491522",
+    "On distance Laplacian and distance signless Laplacian eigenvalues of graphs"
+   ],
+   [
+    "10.1142/s1793830918500350",
+    "On the distance signless Laplacian spectral radius and the distance signless Laplacian energy of graphs"
+   ],
+   [
+    "10.1007/s11464-019-0779-3",
+    "Distance signless Laplacian eigenvalues of graphs"
+   ],
+   [
+    "10.1016/j.dam.2018.01.004",
+    "On (distance) Laplacian energy and (distance) signless Laplacian energy of graphs"
+   ],
+   [
+    "10.22199/issn.0717-6279-2019-04-0056",
+    "New bounds on the distance Laplacian and distance signless Laplacian spectral radii"
+   ],
+   [
+    "10.1007/s11464-021-0986-6",
+    "Distance signless Laplacian spectrum of a graph"
+   ],
+   [
+    "10.1007/s12190-020-01468-8",
+    "On (distance) signless Laplacian spectra of graphs"
+   ],
+   [
+    "10.1007/s13226-023-00373-7",
+    "Reciprocal distance signless Laplacian spread of connected graphs"
+   ],
+   [
+    "10.1016/j.dam.2016.12.030",
+    "Distance and distance signless Laplacian spread of connected graphs"
+   ],
+   [
+    "10.1007/s40840-018-0619-8",
+    "On the Distance Signless Laplacian Spectrum of Graphs"
+   ],
+   [
+    "10.2478/ausm-2021-0028",
+    "On graphs with minimal distance signless Laplacian energy"
+   ],
+   [
+    "10.1016/j.dam.2017.04.036",
+    "The signless Laplacian and distance signless Laplacian spectral radius of digraphs with some given parameters"
+   ]
+  ]
+ },
+ {
+  "tag": "ss_mm",
+  "http": "429",
+  "bytes": 174,
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?fields=title,year,externalIds&query=%22C-graphs%22+%22distance+signless+Laplacian%22"
+ },
+ {
+  "tag": "ax_dq",
+  "http": "200",
+  "bytes": 23784,
+  "url": "https://arxiv.org/search/?searchtype=all&query=%22distance+signless+Laplacian%22+%22cographs%22",
+  "index_page": [
+   [
+    "2611.06981",
+    "The Spectral Theory of Cographs: A Survey, Organized by Graph Matrix"
+   ],
+   [
+    "2610.08599",
+    "The Distance Laplacian and Distance Signless Laplacian Spectra of $\\mathcal{C}$-Graphs"
+   ]
+  ]
+ },
+ {
+  "tag": "sx_surv",
+  "http": "429",
+  "bytes": 174,
+  "url": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2611.06981?fields=title,citations.title"
+ },
+ {
+  "tag": "ax_c",
+  "http": "200",
+  "bytes": 23871,
+  "url": "https://arxiv.org/search/?searchtype=all&query=%22Dilworth+number%22+%22cograph%22",
+  "index_page": [
+   [
+    "2607.10629",
+    "Independent Set Reconfiguration via Dilworth Decompositions"
+   ],
+   [
+    "1803.00246",
+    "Cographs: Eigenvalues and Dilworth Number"
+   ]
+  ]
+ },
+ {
+  "tag": "ax_e",
+  "http": "200",
+  "bytes": 18470,
+  "url": "https://arxiv.org/search/?searchtype=all&query=%22distance+signless+Laplacian%22+%22multiplicities%22",
+  "index_page": [
+   [
+    "2610.13429",
+    "$D^L$, $D^Q$ Spectrum and Eigenvalue-free Interval of Cayley Graphs over Finite Nilpotent Groups"
+   ]
+  ]
+ },
+ {
+  "tag": "dc_2",
+  "http": "200",
+  "bytes": 149,
+  "url": "https://api.datacite.org/dois?page%5Bsize%5D=50&query=%222610.08599%22",
+  "index_page": []
+ },
+ {
+  "tag": "dc_1",
+  "http": "500",
+  "bytes": 806,
+  "url": "https://api.datacite.org/dois?page%5Bsize%5D=50&query=%22distance+signless+Laplacian%22+AND+%28%22C-graphs%22+OR+cograph%2A+OR+Dilworth%29"
+ },
+ {
+  "tag": "op_c",
+  "http": "200",
+  "bytes": 72040,
+  "url": "https://api.openaire.eu/search/publications?format=json&title=cographs+Dilworth",
+  "index_page": [
+   [
+    "doi_dedup___::07c08f68e31a4f58436e03a11db29d7d",
+    "Seidel matrices, Dilworth number and an eigenvalue-free interval for cographs"
+   ],
+   [
+    "doi_dedup___::8f9776d74fbbbf7825ed5ddfa58e3cfd",
+    "Cographs: Eigenvalues and Dilworth number"
+   ],
+   [
+    "od______2659::7e55ce4ae2c035c77174c2ae0bdc72db",
+    "Dilworth Multiplicity Bounds for the Signless Laplacian and Distance Signless Laplacian of C-Graphs, Threshold Graphs, and Cographs"
+   ],
+   [
+    "od______2659::e0fb05414cdda6c8b0bbbf1318d84537",
+    "A Spectral Dichotomy for Dilworth Multiplicity Bounds of the Signless Laplacian and Distance Signless Laplacian on C-Graphs and Cographs"
+   ],
+   [
+    "od______2659::fa1075d3ae11b543a5ddcf275c74412b",
+    "A Spectral Dichotomy for Dilworth Multiplicity Bounds of the Signless Laplacian and Distance Signless Laplacian on C-Graphs and Cographs"
+   ]
+  ]
+ },
+ {
+  "tag": "cr_c",
+  "http": "200",
+  "bytes": 2159,
+  "url": "https://api.crossref.org/works?rows=15&select=title,DOI,published&query.title=cographs+Dilworth+number+eigenvalues",
+  "index_page": [
+   [
+    "10.1016/j.disc.2018.09.016",
+    "Cographs: Eigenvalues and Dilworth number"
+   ],
+   [
+    "10.1016/j.laa.2024.05.022",
+    "Seidel matrices, Dilworth number and an eigenvalue-free interval for cographs"
+   ],
+   [
+    "10.1007/978-3-031-11698-8_5",
+    "Locating Eigenvalues in Cographs"
+   ],
+   [
+    "10.1016/j.dam.2018.02.010",
+    "Multiplicity of eigenvalues of cographs"
+   ],
+   [
+    "10.1080/03081087.2022.2050168",
+    "Laplacian eigenvalues of equivalent cographs"
+   ],
+   [
+    "10.1016/s0167-5060(06)80011-7",
+    "The Dilworth Number"
+   ],
+   [
+    "10.1515/spma-2025-0070",
+    "On the minimum number of distinct eigenvalues of matrices associated with cographs"
+   ],
+   [
+    "10.1016/0012-365x(83)90064-x",
+    "Perfectness and dilworth number"
+   ],
+   [
+    "10.1016/j.dam.2011.04.020",
+    "Edge search number of cographs"
+   ],
+   [
+    "10.1007/bf01193620",
+    "The Dilworth number of subgroup lattices"
+   ],
+   [
+    "10.1016/0166-218x(84)90002-7",
+    "Jump number of dags having Dilworth number 2"
+   ],
+   [
+    "10.1016/0012-365x(85)90040-8",
+    "Split graphs of Dilworth number 2"
+   ],
+   [
+    "10.1016/s0167-5060(08)70334-0",
+    "The Dilworth Number of a Graph"
+   ],
+   [
+    "10.4153/cjm-1977-069-1",
+    "Split Graphs Having Dilworth Number Two"
+   ],
+   [
+    "10.1016/0012-365x(90)90153-9",
+    "A bound for the Dilworth number"
+   ]
+  ]
+ },
+ {
+  "tag": "dc_3",
+  "http": "200",
+  "bytes": 10735,
+  "url": "https://api.datacite.org/dois?page%5Bsize%5D=50&query=%22Mandal%22+AND+%22Manna%22+AND+Dilworth",
+  "index_page": [
+   [
+    "10.5281/zenodo.24637993",
+    "The cograph distance gap and multiplicity questions of Manna, Mandal and Tura: an extension of Dong's answer"
+   ],
+   [
+    "10.5281/zenodo.24637992",
+    "The cograph distance gap and multiplicity questions of Manna, Mandal and Tura: an extension of Dong's answer"
+   ],
+   [
+    "10.5281/zenodo.24566746",
+    "Dilworth Multiplicity Bounds for the Signless Laplacian and Distance Signless Laplacian of C-Graphs and Threshold Graphs"
+   ],
+   [
+    "10.5281/zenodo.24566434",
+    "Disproof of the Dilworth Multiplicity Conjecture for the Distance Signless Laplacian of C-Graphs and a Sharp Bound for Threshold Graphs"
+   ]
+  ]
+ },
+ {
+  "tag": "zb_c",
+  "http": "200",
+  "bytes": 47115,
+  "url": "https://api.zbmath.org/v1/document/_search?search_string=%22cographs%22+%22Dilworth%22",
+  "index_page": [
+   [
+    7092494,
+    "Cographs: eigenvalues and Dilworth number"
+   ],
+   [
+    7309762,
+    "Distance eigenvalues of a cograph and their multiplicities"
+   ],
+   [
+    7901456,
+    "Seidel matrices, Dilworth number and an eigenvalue-free interval for cographs"
+   ],
+   [
+    903101950,
+    "Independent Set Reconfiguration via Dilworth Decompositions"
+   ]
+  ]
+ },
+ {
+  "tag": "ar_dps",
+  "http": "200",
+  "bytes": 38563,
+  "url": "https://arxiv.org/abs/2612.29788"
+ },
+ {
+  "tag": "zb_r1",
+  "http": "502",
+  "bytes": 446,
+  "url": "https://api.zbmath.org/v1/document/_search?search_string=Rajchgot"
+ },
+ {
+  "tag": "op_r1",
+  "http": "200",
+  "bytes": 91384,
+  "url": "https://api.openaire.eu/search/publications?format=json&title=Rajchgot",
+  "index_page": [
+   [
+    "doi_dedup___::3e4d30369a11b52b3132bdb60579ce89",
+    "Reply to Rajchgot                     <i>et al.</i>                     : Combination Nintedanib and Pirfenidone for Treatment of Idiopathic Pulmonary Fibrosis"
+   ],
+   [
+    "doi_dedup___::9dfb360095e6461275d4c3ae14403625",
+    "Cryobiopsy Compared with Surgical Lung Biopsy in ILD: Reply to Maldonado                     <i>et al.</i>                     , Froidure                     <i>et al.</i>                     , Bendstrup                     <i>et al.</i>                     , Agarwal                     <i>et al.</i>                     , Richeldi                     <i>et al.</i>                     , Rajchgot                     <i>et al.</i>                     , and Quadrelli                     <i>et al</i>                     ."
+   ],
+   [
+    "od______4731::0731388d2f5246b7e33f3e516160224e",
+    "Reply to Rajchgot et al"
+   ],
+   [
+    "od_______267::89ec54c421bf1b593eb1b2dc9850b4f9",
+    "Cryobiopsy Compared with Surgical Lung Biopsy in ILD: Reply to Maldonado et al., Froidure et al., Bendstrup et al., Agarwal et al., Richeldi et al., Rajchgot et al., and Quadrelli et al."
+   ],
+   [
+    "pmid_dedup__::4ac386339e3bf1e47906ec6e1bd515a7",
+    "Cryobiopsy Compared with Surgical Lung Biopsy in ILD: Reply to Maldonado et al., Froidure et al., Bendstrup et al., Agarwal et al., Richeldi et al., Rajchgot et al., and Quadrelli et al."
+   ]
+  ]
+ },
+ {
+  "tag": "ax_r1",
+  "http": "200",
+  "bytes": 182158,
+  "url": "https://arxiv.org/search/?searchtype=all&query=Rajchgot",
+  "index_page": [
+   [
+    "2612.29788",
+    "A note on enumerating permutations by their Rajchgot index"
+   ],
+   [
+    "2612.22507",
+    "Applications of geometric vertex decomposition allowing substitution"
+   ],
+   [
+    "2612.03952",
+    "Four formulas for CSM classes of open quiver loci in arbitrary orientation"
+   ],
+   [
+    "2611.26246",
+    "Presentations of the cohomology ring of Hessenberg varieties for the minimal nilpotent orbit in type A"
+   ],
+   [
+    "2605.24511",
+    "Constructing Maximal Bumpless Pipedreams for Double Grothendieck Polynomials"
+   ],
+   [
+    "2509.04364",
+    "Lifting Frobenius splittings through geometric vertex decomposition"
+   ],
+   [
+    "2507.10357",
+    "Multicomplex Configurations: a case study in Gorenstein Liaison"
+   ],
+   [
+    "2503.09888",
+    "Combinatorial proofs of the type A quiver component formulas"
+   ],
+   [
+    "2502.08069",
+    "A note on toric ideals of graphs and Knutson-Miller-Yong decompositions"
+   ],
+   [
+    "2410.06929",
+    "Equivariant geometry of symmetric quiver orbit closures"
+   ],
+   [
+    "2406.19985",
+    "Polarization and Gorenstein liaison"
+   ],
+   [
+    "2405.17645",
+    "Degrees of P-Grothendieck polynomials and regularity of Pfaffian varieties"
+   ],
+   [
+    "2311.08541",
+    "Three invariants of geometrically vertex decomposable ideals"
+   ],
+   [
+    "2306.03006",
+    "Matrix Schubert varieties, binomial ideals, and reduced Gröbner bases"
+   ],
+   [
+    "2305.19335",
+    "Gröbner geometry for regular nilpotent Hessenberg Schubert cells"
+   ],
+   [
+    "2305.12558",
+    "Schubert determinantal ideals are Hilbertian"
+   ],
+   [
+    "2304.10798",
+    "Every type A quiver locus is a Kazhdan-Lusztig variety"
+   ],
+   [
+    "2211.14210",
+    "Hadamard Products and Binomial Ideals"
+   ],
+   [
+    "2211.02471",
+    "The GeometricDecomposability package for Macaulay2"
+   ],
+   [
+    "2209.00119",
+    "On basic double G-links of squarefree monomial ideals"
+   ],
+   [
+    "2207.08573",
+    "Geometric vertex decomposition, Gröbner bases, and Frobenius splittings for regular nilpotent Hessenberg varieties"
+   ],
+   [
+    "2207.06391",
+    "Geometric vertex decomposition and liaison for toric ideals of graphs"
+   ],
+   [
+    "2202.06362",
+    "Castelnuovo-Mumford regularity and Schubert geometry"
+   ],
+   [
+    "2202.03995",
+    "Castelnuovo-Mumford regularity of ladder determinantal varieties and patches of Grassmannian Schubert varieties"
+   ],
+   [
+    "2201.12432",
+    "Vexillary Grothendieck Polynomials via Bumpless Pipe Dreams"
+   ],
+   [
+    "2111.13214",
+    "Toric and tropical Bertini theorems in positive characteristic"
+   ],
+   [
+    "2111.10681",
+    "Castelnuovo-Mumford regularity of matrix Schubert varieties"
+   ],
+   [
+    "2104.09589",
+    "Gröbner bases, symmetric matrices, and type C Kazhdan-Lusztig varieties"
+   ],
+   [
+    "2008.01717",
+    "Diagonal degenerations of matrix Schubert varieties"
+   ],
+   [
+    "2005.14289",
+    "Geometric vertex decomposition and liaison"
+   ],
+   [
+    "1912.04477",
+    "Degrees of symmetric Grothendieck polynomials and Castelnuovo-Mumford regularity"
+   ],
+   [
+    "1901.10014",
+    "Type D quiver representation varieties, double Grassmannians, and symmetric varieties"
+   ],
+   [
+    "1711.10109",
+    "New classes of examples satisfying the three matrix analog of Gerstenhaber's theorem"
+   ],
+   [
+    "1706.02333",
+    "K-polynomials of type A quiver orbit closures and lacing diagrams"
+   ],
+   [
+    "1510.04124",
+    "Matrix Schubert varieties and Gaussian conditional independence models"
+   ],
+   [
+    "1508.02314",
+    "Lower bound cluster algebras: presentations, Cohen-Macaulayness, and normality"
+   ],
+   [
+    "1503.05880",
+    "Three combinatorial formulas for type A quiver polynomials and K-polynomials"
+   ],
+   [
+    "1404.4399",
+    "Singularities of locally acyclic cluster algebras"
+   ],
+   [
+    "1307.6261",
+    "Type A quiver loci and Schubert varieties"
+   ],
+   [
+    "1210.6305",
+    "Compatibly split subvarieties of the Hilbert scheme of points in the plane"
+   ]
+  ]
+ },
+ {
+  "tag": "ss_r1",
+  "http": "429",
+  "bytes": 174,
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?fields=title,year,externalIds&query=Rajchgot"
+ },
+ {
+  "tag": "cr_r1",
+  "http": "200",
+  "bytes": 1073,
+  "url": "https://api.crossref.org/works?rows=15&select=title,DOI,published&query.title=Rajchgot",
+  "index_page": [
+   [
+    "10.1164/rccm.201806-1116le",
+    "Reply to Rajchgot\n                    <i>et al.</i>\n                    : Combination Nintedanib and Pirfenidone for Treatment of Idiopathic Pulmonary Fibrosis"
+   ],
+   [
+    "10.1164/rccm.201906-1252le",
+    "Cryobiopsy Compared with Surgical Lung Biopsy in ILD: Reply to Maldonado\n                    <i>et al.</i>\n                    , Froidure\n                    <i>et al.</i>\n                    , Bendstrup\n                    <i>et al.</i>\n                    , Agarwal\n                    <i>et al.</i>\n                    , Richeldi\n                    <i>et al.</i>\n                    , Rajchgot\n                    <i>et al.</i>\n                    , and Quadrelli\n                    <i>et al</i>\n                    ."
+   ]
+  ]
+ },
+ {
+  "tag": "dc_r1",
+  "http": "200",
+  "bytes": 182093,
+  "url": "https://api.datacite.org/dois?page%5Bsize%5D=50&query=Rajchgot",
+  "index_page": [
+   [
+    "10.48550/arxiv.2612.29788",
+    "A note on enumerating permutations by their Rajchgot index"
+   ],
+   [
+    "10.48550/arxiv.2612.22507",
+    "Applications of geometric vertex decomposition allowing substitution"
+   ],
+   [
+    "10.5281/zenodo.24979870",
+    "Square-free lexicographic initial ideals and geometric vertex decomposability for odd cycles attached at an edge or a triangle in an augmented bipartite core"
+   ],
+   [
+    "10.5281/zenodo.24979871",
+    "Square-free lexicographic initial ideals and geometric vertex decomposability for odd cycles attached at an edge or a triangle in an augmented bipartite core"
+   ],
+   [
+    "10.48550/arxiv.2612.03952",
+    "Four formulas for CSM classes of open quiver loci in arbitrary orientation"
+   ],
+   [
+    "10.48550/arxiv.2611.26246",
+    "Presentations of the cohomology ring of Hessenberg varieties for the minimal nilpotent orbit in type A"
+   ],
+   [
+    "10.48550/arxiv.2502.08069",
+    "A note on toric ideals of graphs and Knutson-Miller-Yong decompositions"
+   ],
+   [
+    "10.71548/13350",
+    "Gröbner Geometry for Hessenberg Varieties"
+   ],
+   [
+    "10.82308/10491",
+    "6-aminonicotinamide-induced cleft lip and embryonic face shape in mice."
+   ],
+   [
+    "10.82308/47512",
+    "Post-impulse depression of sympathetic preganglionic neurones"
+   ],
+   [
+    "10.48550/arxiv.2509.04364",
+    "Lifting Frobenius splittings through geometric vertex decomposition"
+   ],
+   [
+    "10.48550/arxiv.2605.24511",
+    "Constructing Maximal Bumpless Pipedreams for Double Grothendieck Polynomials"
+   ],
+   [
+    "10.71781/16065",
+    "Cultural diversity and toleration"
+   ],
+   [
+    "10.24350/cirm.v.20458203",
+    "Geometric vertex decomposition and F-splitting"
+   ],
+   [
+    "10.48550/arxiv.2305.12558",
+    "Schubert determinantal ideals are Hilbertian"
+   ],
+   [
+    "10.48550/arxiv.2406.19985",
+    "Polarization and Gorenstein liaison"
+   ],
+   [
+    "10.48550/arxiv.2207.06391",
+    "Geometric vertex decomposition and liaison for toric ideals of graphs"
+   ],
+   [
+    "10.48550/arxiv.2507.10357",
+    "Multicomplex Configurations: a case study in Gorenstein Liaison"
+   ],
+   [
+    "10.48550/arxiv.2211.02471",
+    "The GeometricDecomposability package for Macaulay2"
+   ],
+   [
+    "10.48550/arxiv.2111.10681",
+    "Castelnuovo-Mumford regularity of matrix Schubert varieties"
+   ],
+   [
+    "10.48550/arxiv.2209.00119",
+    "On basic double G-links of squarefree monomial ideals"
+   ],
+   [
+    "10.48550/arxiv.1901.10014",
+    "Type D quiver representation varieties, double Grassmannians, and symmetric varieties"
+   ],
+   [
+    "10.48550/arxiv.2211.14210",
+    "Hadamard Products and Binomial Ideals"
+   ],
+   [
+    "10.48550/arxiv.1912.04477",
+    "Degrees of symmetric Grothendieck polynomials and Castelnuovo-Mumford regularity"
+   ],
+   [
+    "10.48550/arxiv.2104.09589",
+    "Gröbner bases, symmetric matrices, and type C Kazhdan-Lusztig varieties"
+   ],
+   [
+    "10.48550/arxiv.1711.10109",
+    "New classes of examples satisfying the three matrix analog of Gerstenhaber's theorem"
+   ],
+   [
+    "10.48550/arxiv.2311.08541",
+    "Three invariants of geometrically vertex decomposable ideals"
+   ],
+   [
+    "10.48550/arxiv.2503.09888",
+    "Combinatorial proofs of the type A quiver component formulas"
+   ],
+   [
+    "10.48550/arxiv.2410.06929",
+    "Equivariant geometry of symmetric quiver orbit closures"
+   ],
+   [
+    "10.48550/arxiv.2405.17645",
+    "Degrees of P-Grothendieck polynomials and regularity of Pfaffian varieties"
+   ],
+   [
+    "10.48550/arxiv.2304.10798",
+    "Every type A quiver locus is a Kazhdan-Lusztig variety"
+   ],
+   [
+    "10.48550/arxiv.2305.19335",
+    "Gröbner geometry for regular nilpotent Hessenberg Schubert cells"
+   ],
+   [
+    "10.48660/20060030",
+    "Type D quiver representation varieties, double Grassmannians, and symmetric varieties"
+   ],
+   [
+    "10.48550/arxiv.2207.08573",
+    "Geometric vertex decomposition, Gröbner bases, and Frobenius splittings for regular nilpotent Hessenberg varieties"
+   ],
+   [
+    "10.48550/arxiv.2005.14289",
+    "Geometric vertex decomposition and liaison"
+   ],
+   [
+    "10.5281/zenodo.8063121",
+    "Circumstances when Asphyxia Occurs, Effects of Asphyxia, Stages of Asphyxia, Situations when Asphyxia takes Place, Asphyxia and Child Birth, Symptoms of Asphyxia, Treatment of Asphyxia and Prevention of Asphyxia"
+   ],
+   [
+    "10.5281/zenodo.8063122",
+    "Circumstances when Asphyxia Occurs, Effects of Asphyxia, Stages of Asphyxia, Situations when Asphyxia takes Place, Asphyxia and Child Birth, Symptoms of Asphyxia, Treatment of Asphyxia and Prevention of Asphyxia"
+   ],
+   [
+    "10.48550/arxiv.2306.03006",
+    "Matrix Schubert varieties, binomial ideals, and reduced Gröbner bases"
+   ],
+   [
+    "10.48550/arxiv.2008.01717",
+    "Diagonal degenerations of matrix Schubert varieties"
+   ],
+   [
+    "10.48550/arxiv.2202.03995",
+    "Castelnuovo-Mumford regularity of ladder determinantal varieties and patches of Grassmannian Schubert varieties"
+   ],
+   [
+    "10.48550/arxiv.2201.12432",
+    "Vexillary Grothendieck Polynomials via Bumpless Pipe Dreams"
+   ],
+   [
+    "10.5451/unibas-ep55626",
+    "Mobile-phone and handheld microscopy for neglected tropical diseases"
+   ],
+   [
+    "10.48550/arxiv.1210.6305",
+    "Compatibly split subvarieties of the Hilbert scheme of points in the plane"
+   ],
+   [
+    "10.48550/arxiv.1307.6261",
+    "Type A quiver loci and Schubert varieties"
+   ],
+   [
+    "10.48550/arxiv.1404.4399",
+    "Singularities of locally acyclic cluster algebras"
+   ],
+   [
+    "10.48550/arxiv.1503.05880",
+    "Three combinatorial formulas for type A quiver polynomials and K-polynomials"
+   ],
+   [
+    "10.48550/arxiv.1508.02314",
+    "Lower bound cluster algebras: presentations, Cohen-Macaulayness, and normality"
+   ],
+   [
+    "10.48550/arxiv.1510.04124",
+    "Matrix Schubert varieties and Gaussian conditional independence models"
+   ],
+   [
+    "10.48550/arxiv.1706.02333",
+    "K-polynomials of type A quiver orbit closures and lacing diagrams"
+   ],
+   [
+    "10.48550/arxiv.2111.13214",
+    "Toric and tropical Bertini theorems in positive characteristic"
+   ]
+  ]
+ },
+ {
+  "tag": "ax_r2",
+  "http": "200",
+  "bytes": 36531,
+  "url": "https://arxiv.org/search/?searchtype=all&query=%22inverse+valley%22",
+  "index_page": [
+   [
+    "2612.29788",
+    "A note on enumerating permutations by their Rajchgot index"
+   ],
+   [
+    "2502.17080",
+    "Theory of Nonlocal Transport from Nonlinear Valley Responses"
+   ],
+   [
+    "2112.02550",
+    "Valley and Valley-like Split-ring Topological Photonic Crystal"
+   ],
+   [
+    "1805.06054",
+    "Direct Observation of Valley Coupled Topological Current in MoS$_2$"
+   ],
+   [
+    "1504.01215",
+    "Anomalous light cones and valley optical selection rules of interlayer excitons in twisted heterobilayers"
+   ]
+  ]
+ },
+ {
+  "tag": "sx_dps",
+  "http": "200",
+  "bytes": 144,
+  "url": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.29788?fields=title,citations.title,citations.externalIds",
+  "index_page": []
+ },
+ {
+  "tag": "dc_r2",
+  "http": "200",
+  "bytes": 149,
+  "url": "https://api.datacite.org/dois?page%5Bsize%5D=50&query=%222612.29788%22",
+  "index_page": []
+ },
+ {
+  "tag": "cr_r2",
+  "http": "200",
+  "bytes": 2085,
+  "url": "https://api.crossref.org/works?rows=15&select=title,DOI,published&query.title=generalized+inverse+valley+permutations",
+  "index_page": [
+   [
+    "10.1016/j.tcs.2012.02.039",
+    "Generalized Schröder permutations"
+   ],
+   [
+    "10.1007/bf03012278",
+    "Minimal generalized permutations"
+   ],
+   [
+    "10.1017/s096354839800354x",
+    "Generalized Stack Permutations"
+   ],
+   [
+    "10.1080/09720529.2005.10698044",
+    "On the generalized permutations"
+   ],
+   [
+    "10.1007/s00453-024-01220-9",
+    "Generalized Coloring of Permutations"
+   ],
+   [
+    "10.1080/02522667.2003.10699587",
+    "On generalized Fibonacci permutations"
+   ],
+   [
+    "10.1587/nolta.13.330",
+    "Design of inverse permutations derived by compositions of permutations"
+   ],
+   [
+    "10.1016/s0019-9958(78)90186-9",
+    "Generalized permutations in convolutional codes"
+   ],
+   [
+    "10.1016/j.aam.2019.01.007",
+    "Pattern avoidance of generalized permutations"
+   ],
+   [
+    "10.1142/s0218196710005960",
+    "INVERSE SEMIGROUPS OF PARTIAL AUTOMATON PERMUTATIONS"
+   ],
+   [
+    "10.1016/j.ejc.2025.104158",
+    "Grothendieck polynomials of inverse fireworks permutations"
+   ],
+   [
+    "10.37236/2692",
+    "Generalized Pattern Frequency in Large Permutations"
+   ],
+   [
+    "10.1016/0743-7315(92)90039-p",
+    "Generalized shuffle permutations on boolean cubes"
+   ],
+   [
+    "10.1007/978-3-642-03711-5_8",
+    "Generalized Inverse"
+   ],
+   [
+    "10.1017/9781316796832.005",
+    "Generalized Inverse"
+   ]
+  ]
+ },
+ {
+  "tag": "dc_r3",
+  "http": "200",
+  "bytes": 3027,
+  "url": "https://api.datacite.org/dois?page%5Bsize%5D=50&query=%22inverse+valley%22+AND+permutation%2A",
+  "index_page": [
+   [
+    "10.48550/arxiv.2612.29788",
+    "A note on enumerating permutations by their Rajchgot index"
+   ]
+  ]
+ },
+ {
+  "tag": "zb_r2",
+  "http": "200",
+  "bytes": 1899,
+  "url": "https://api.zbmath.org/v1/document/_search?search_string=%22inverse+valley%22",
+  "index_page": [
+   [
+    903306363,
+    "A note on enumerating permutations by their Rajchgot index"
+   ]
+  ]
+ },
+ {
+  "tag": "ax_r3",
+  "http": "200",
+  "bytes": 22559,
+  "url": "https://arxiv.org/search/?searchtype=all&query=%22Rajchgot+index%22",
+  "index_page": [
+   [
+    "2612.29788",
+    "A note on enumerating permutations by their Rajchgot index"
+   ],
+   [
+    "2111.10681",
+    "Castelnuovo-Mumford regularity of matrix Schubert varieties"
+   ]
+  ]
+ },
+ {
+  "tag": "zb_r3",
+  "http": "200",
+  "bytes": 21488,
+  "url": "https://api.zbmath.org/v1/document/_search?search_string=%22Rajchgot+index%22",
+  "index_page": [
+   [
+    7882867,
+    "Castelnuovo-Mumford regularity of matrix Schubert varieties"
+   ],
+   [
+    7692138,
+    "Regularity of matrix Schubert varieties"
+   ],
+   [
+    903306363,
+    "A note on enumerating permutations by their Rajchgot index"
+   ]
+  ]
+ },
+ {
+  "tag": "ax_r4",
+  "http": "200",
+  "bytes": 24813,
+  "url": "https://arxiv.org/search/?searchtype=all&query=%22fireworks+permutations%22",
+  "index_page": [
+   [
+    "2508.09107",
+    "Newton polytopes of fireworks Grothendieck polynomials"
+   ],
+   [
+    "2403.12186",
+    "Grothendieck polynomials of inverse fireworks permutations"
+   ],
+   [
+    "2201.09452",
+    "On the support of Grothendieck polynomials"
+   ]
+  ]
+ },
+ {
+  "tag": "zb_r4",
+  "http": "200",
+  "bytes": 25253,
+  "url": "https://api.zbmath.org/v1/document/_search?search_string=%22fireworks+permutations%22",
+  "index_page": [
+   [
+    8058391,
+    "On the support of Grothendieck polynomials"
+   ],
+   [
+    8048357,
+    "Grothendieck polynomials of inverse fireworks permutations"
+   ]
+  ]
+ },
+ {
+  "tag": "dc_r5",
+  "http": "200",
+  "bytes": 6466,
+  "url": "https://api.datacite.org/dois?page%5Bsize%5D=50&query=%22Rajchgot+index%22",
+  "index_page": [
+   [
+    "10.48550/arxiv.2612.29788",
+    "A note on enumerating permutations by their Rajchgot index"
+   ],
+   [
+    "10.48550/arxiv.2111.10681",
+    "Castelnuovo-Mumford regularity of matrix Schubert varieties"
+   ]
+  ]
+ },
+ {
+  "tag": "dc_r4",
+  "http": "200",
+  "bytes": 3034,
+  "url": "https://api.datacite.org/dois?page%5Bsize%5D=50&query=%22Dugan%22+AND+%22Selover%22+AND+permutations",
+  "index_page": [
+   [
+    "10.48550/arxiv.2612.29788",
+    "A note on enumerating permutations by their Rajchgot index"
+   ]
+  ]
+ },
+ {
+  "tag": "mx_r4",
+  "http": "200",
+  "bytes": 2350,
+  "url": "https://api.crossref.org/works?rows=15&select=title,DOI,published&query.bibliographic=Dugan+Park+Selover+Rajchgot+enumeration+permutations",
+  "index_page": [
+   [
+    "10.1017/cbo9780511902499.010",
+    "Enumeration schemes for words avoiding permutations"
+   ],
+   [
+    "10.4134/jkms.2006.43.3.553",
+    "THE ENUMERATION OF DOUBLY ALTERNATING BAXTER PERMUTATIONS"
+   ],
+   [
+    "10.47443/cm.2020.0006",
+    "Enumeration and Wilf-classification of permutations avoiding five patterns of length 4"
+   ],
+   [
+    "10.9734/arjom/2020/v16i830207",
+    "On Hyperoctahedral Enumeration System, Application to Signed Permutations"
+   ],
+   [
+    "10.1007/s00026-007-0315-0",
+    "q-Enumeration of Salié Permutations"
+   ],
+   [
+    "10.37236/301",
+    "Enumeration Schemes for Permutations Avoiding Barred Patterns"
+   ],
+   [
+    "10.1080/00150517.1978.12430326",
+    "Enumeration of Permutations by Sequences"
+   ],
+   [
+    "10.1515/dma.1993.3.3.229",
+    "Modern enumeration theory of permutations with restricted positions"
+   ],
+   [
+    "10.37236/544",
+    "Enumeration of Pin-Permutations"
+   ],
+   [
+    "10.1016/j.disc.2026.115458",
+    "Arrow pattern avoidance in permutations: structure and enumeration"
+   ],
+   [
+    "10.1016/0012-365x(76)90035-2",
+    "Enumeration of pairs of permutations"
+   ],
+   [
+    "10.1016/j.disc.2013.05.010",
+    "Enumeration of permutations by number of alternating runs"
+   ],
+   [
+    "10.1016/j.disc.2024.113952",
+    "On enumeration of pattern-avoiding Fishburn permutations"
+   ],
+   [
+    "10.46298/dmtcs.636",
+    "On the enumeration of d-minimal permutations"
+   ],
+   [
+    "10.1016/j.disc.2012.07.011",
+    "Enumeration formulæ for pattern restricted Stirling permutations"
+   ]
+  ]
+ }
+]
