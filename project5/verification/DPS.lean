@@ -1,1 +1,2 @@
-import DPS.Main
+import DPS.Poles
+import DPS.TailDegree
