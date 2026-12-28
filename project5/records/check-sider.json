@@ -508,5 +508,497 @@
     "pdf_url": "https://arxiv.org/pdf/2611.32571"
    }
   ]
+ },
+ {
+  "id": "m1",
+  "key": "search_open_access_works",
+  "params": {
+   "query": "Rajchgot index",
+   "scholar_title": "Rajchgot index",
+   "per_page": 30,
+   "filters": {
+    "cites": "W7253787063"
+   }
+  },
+  "papers": []
+ },
+ {
+  "id": "m2",
+  "key": "scholar_search",
+  "params": {
+   "query": "inverse valley permutations",
+   "scholar_title": "inverse valley permutations",
+   "count": 40
+  },
+  "papers": [
+   {
+    "title": "Regularity of matrix Schubert varieties",
+    "pdf_url": "https://www.mat.univie.ac.at/~slc/wpapers/FPSAC2022/47.pdf"
+   },
+   {
+    "title": "Castelnuovo-Mumford regularity of matrix Schubert varieties",
+    "pdf_url": "https://www.academia.edu/download/98955945/2111.10681.pdf"
+   },
+   {
+    "title": "Combinatorics of the Delta conjecture at g=−",
+    "pdf_url": "https://anna.vanden.wyngaerd.web.ulb.be/pdfs/Combinatorics%20of%20the%20Delta%20conjecture%20at%20q=-1.pdf"
+   },
+   {
+    "title": "More bijective Catalan combinatorics on permutations and on signed permutations",
+    "pdf_url": "https://www.intlpress.com/api/bgcloud-front/resource/pdf/volume/1805864730583576578-1805864730583576578-d9613e24507b83a95c8208d64049d175.pdf"
+   },
+   {
+    "title": "Inversion and major index polynomials",
+    "pdf_url": "https://www.researchgate.net/profile/Bruce-Sagan/publication/236844219_Inversion_polynomials_for_321-avoiding_permutations/links/5bb62fff92851c7fde2e76ee/Inversion-polynomials-for-321-avoiding-permutations.pdf"
+   },
+   {
+    "title": "The double Eulerian polynomial in terms of inversion tables",
+    "pdf_url": "https://oetm.ch/public_html/ascrowdesides/equi.pdf"
+   },
+   {
+    "title": "Two-row set-valued tableaux: Catalan combinatorics",
+    "pdf_url": "https://www.mat.univie.ac.at/~slc/wpapers/FPSAC2024/80.pdf"
+   },
+   {
+    "title": "Some multivariate polynomials for doubled permutations",
+    "pdf_url": "https://www.aimspress.com/aimspress-data/era/2021/2/PDF/1935-9179_2021_2_1925.pdf"
+   },
+   {
+    "title": "Connections between permutation clusters and generalized Stirling permutations",
+    "pdf_url": "https://www.valpo.edu/college-of-arts-and-sciences/wp-content/uploads/sites/3/2025/07/Troyka.pdf"
+   },
+   {
+    "title": "Ballot-noncrossing partitions",
+    "pdf_url": "http://fpsac2019.fmf.uni-lj.si/resources/Proceedings/29.pdf"
+   },
+   {
+    "title": "Natural permutation classes with arbitrarily large growth oscillations",
+    "pdf_url": "https://www.researchgate.net/profile/Scott-Schubr/publication/418210913_Natural_permutation_classes_with_arbitrarily_large_growth_oscillations/links/6b0331983c744a4a416cb551/Natural-permutation-classes-with-arbitrarily-large-growth-oscillations.pdf"
+   },
+   {
+    "title": "Inversion Sequences and Generating Trees",
+    "pdf_url": "https://pp2017.github.io/assets/pdf/abstracts/talks/simone_rinaldi.pdf"
+   },
+   {
+    "title": "On enumeration sequences generalising Catalan and Baxter numbers",
+    "pdf_url": "https://members.loria.fr/MBouvel/Students/Dissertation_Veronica.pdf"
+   },
+   {
+    "title": "Exponential Riordan arrays and permutation enumeration",
+    "pdf_url": "http://www.kurims.kyoto-u.ac.jp/EMIS/journals/JIS/VOL13/Barry4/barry122.pdf"
+   },
+   {
+    "title": "Elliptic Functions, Continued Fractions and Doubled Permutations.",
+    "pdf_url": "https://algo.inria.fr/flajolet/Publications/FlFr89.pdf"
+   },
+   {
+    "title": "Towards a Combinatorial proof of Gessel's conjecture on two-sided Gamma positivity: A reduction to simple permutations",
+    "pdf_url": "https://www.researchgate.net/profile/Eli-Bagno/publication/321160698_Towards_a_Combinatorial_proof_of_Gessel's_conjecture_on_two-sided_Gamma_positivity_A_reduction_to_simple_permutations/links/5a19b5a3aca272df080d7f35/Towards-a-Combinatorial-proof-of-Gessels-conjecture-on-two-sided-Gamma-positivity-A-reduction-to-simple-permutations.pdf"
+   },
+   {
+    "title": "Cenozoic paleostress and kinematic evolution of the Rukwa-North Malawi rift valley (East African rift system)",
+    "pdf_url": "https://www.academia.edu/download/70059328/Cenozoic_paleostress_and_kinematic_evolu20210921-2459-1vozupb.pdf"
+   },
+   {
+    "title": "Transient dynamics of block coordinate descent in a valley",
+    "pdf_url": "http://math.bme.hu/~balubs/cikkek/ALS_diag_valley.pdf"
+   },
+   {
+    "title": "Continued fractions using a Laguerre digraph interpretation of the Foata-Zeilberger",
+    "pdf_url": "https://escholarship.org/content/qt35r6q8zv/qt35r6q8zv.pdf?v=lg"
+   },
+   {
+    "title": "Ascending runs in permutations and valued Dyck paths.",
+    "pdf_url": "https://www.academia.edu/download/76101243/4a4e07c8575137609e4fde79ddb08b9264e2.pdf"
+   },
+   {
+    "title": "RECHERCHE",
+    "pdf_url": "https://inria.hal.science/inria-00075794/PDF/RR-0758.pdf"
+   },
+   {
+    "title": "1 Problem Statement",
+    "pdf_url": "https://timothychow.net/fair.pdf"
+   },
+   {
+    "title": "Induced representations and spontaneous molecular symmetry breaking",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/3-540-09238-2_23.pdf"
+   },
+   {
+    "title": "Affine Octahedral Projective Symmetry and an Eight-Valley Dirac Orbit on the FCC Lattice",
+    "pdf_url": "https://www.researchgate.net/profile/Fengxiang-Wang-7/publication/416623215_Affine_Octahedral_Projective_Symmetry_and_an_Eight-Valley_Dirac_Orbit_on_the_FCC_Lattice/links/6adacdd6e8a90924a3544901/Affine-Octahedral-Projective-Symmetry-and-an-Eight-Valley-Dirac-Orbit-on-the-FCC-Lattice.pdf"
+   },
+   {
+    "title": "On the quantum inverse scattering problem",
+    "pdf_url": "https://www.academia.edu/download/97246604/9911030.pdf"
+   },
+   {
+    "title": "Pattern avoidance in cyclically ordered structures",
+    "pdf_url": "https://www.math.chalmers.se/Math/Research/Preprints/2003/44.pdf"
+   },
+   {
+    "title": "Improved ensemble training for hidden Markov models using random relative node permutations",
+    "pdf_url": "https://espace.library.uq.edu.au/view/UQ:10981/WDIC2003.pdf#page=91"
+   }
+  ]
+ },
+ {
+  "id": "m3",
+  "key": "scholar_search",
+  "params": {
+   "query": "\"Rajchgot\" \"rational\" permutations",
+   "scholar_title": "\"Rajchgot\" \"rational\" permutations",
+   "count": 25,
+   "year_start": 2024
+  },
+  "papers": [
+   {
+    "title": "Castelnuovo-Mumford regularity of matrix Schubert varieties",
+    "pdf_url": "https://www.academia.edu/download/98955945/2111.10681.pdf"
+   }
+  ]
+ },
+ {
+  "id": "m4",
+  "key": "search_open_access_works",
+  "params": {
+   "query": "Rajchgot fireworks generating functions",
+   "scholar_title": "Rajchgot fireworks generating functions",
+   "per_page": 50,
+   "filters": {}
+  },
+  "papers": [
+   {
+    "title": "A note on enumerating permutations by their Rajchgot index",
+    "pdf_url": "https://arxiv.org/pdf/2612.29788"
+   },
+   {
+    "title": "Degrees of P -Grothendieck polynomials and regularity of Pfaffian varieties",
+    "pdf_url": "https://alco.centre-mersenne.org/item/10.5802/alco.431.pdf"
+   },
+   {
+    "title": "Gröbner crystal structures: a combinatorial approach to equivariant homological invariants",
+    "pdf_url": "https://www.ideals.illinois.edu/items/141096/bitstreams/453933/data.pdf"
+   }
+  ]
+ },
+ {
+  "id": "m5",
+  "key": "search_open_access_works",
+  "params": {
+   "query": "permutation classes rational insertion encoding",
+   "scholar_title": "permutation classes rational insertion encoding",
+   "per_page": 40,
+   "filters": {}
+  },
+  "papers": [
+   {
+    "title": "Finding regular insertion encodings for permutation classes",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0747717111001787/pdf"
+   },
+   {
+    "title": "The Insertion Encoding of Cayley Permutations",
+    "pdf_url": "https://researchonline.ljmu.ac.uk/id/eprint/29483/1/The%20Insertion%20Encoding%20of%20Cayley%20Permutations.pdf"
+   },
+   {
+    "title": "The Insertion Encoding of Permutations",
+    "pdf_url": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v12i1r47/pdf"
+   },
+   {
+    "title": "Permutations Avoiding Bipartite Partially Ordered Patterns Have a Regular Insertion Encoding",
+    "pdf_url": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v31i3p3/pdf"
+   },
+   {
+    "title": "Small permutation classes",
+    "pdf_url": "https://arxiv.org/pdf/0712.4006"
+   },
+   {
+    "title": "Permutation classes",
+    "pdf_url": "https://arxiv.org/pdf/1409.5159"
+   },
+   {
+    "title": "Unconditional lower bounds above 11 for the simple length-5 permutation classes",
+    "pdf_url": "https://hexagonmath.org/pdf/2612.02247"
+   },
+   {
+    "title": "On The Growth Of Permutation Classes",
+    "pdf_url": "https://arxiv.org/pdf/1506.06688"
+   },
+   {
+    "title": "Grid Classes and the Fibonacci Dichotomy for Restricted Permutations",
+    "pdf_url": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v13i1r54/pdf"
+   },
+   {
+    "title": "On the centrosymmetric permutations in a class",
+    "pdf_url": "https://arxiv.org/pdf/1804.03686"
+   },
+   {
+    "title": "On the growth of merges and staircases of permutation classes",
+    "pdf_url": "https://projecteuclid.org/journals/rocky-mountain-journal-of-mathematics/volume-49/issue-2/On-the-growth-of-merges-and-staircases-of-permutation-classes/10.1216/RMJ-2019-49-2-355.pdf"
+   },
+   {
+    "title": "Combinatorial Specifications for Juxtapositions of Permutation Classes",
+    "pdf_url": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v26i4p4/pdf"
+   },
+   {
+    "title": "Enumeration Schemes for Restricted Permutations",
+    "pdf_url": "https://arxiv.org/pdf/math/0510044"
+   },
+   {
+    "title": "The Insertion Encoding of Restricted Growth Functions",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s00026-026-00832-y.pdf"
+   },
+   {
+    "title": "Automatic discovery of structural rules of permutation classes",
+    "pdf_url": "https://www.ams.org/mcom/2019-88-318/S0025-5718-2018-03386-5/S0025-5718-2018-03386-5.pdf"
+   },
+   {
+    "title": "Growth rates of permutation classes: from countable to uncountable",
+    "pdf_url": "https://arxiv.org/pdf/1605.04297"
+   },
+   {
+    "title": "Generating permutations with restricted containers",
+    "pdf_url": "https://arxiv.org/pdf/1510.00269"
+   },
+   {
+    "title": "Growth rates of permutation classes: Categorization up to the uncountability threshold",
+    "pdf_url": "https://arxiv.org/pdf/1605.04289"
+   },
+   {
+    "title": "SIMPLICITY IN RELATIONAL STRUCTURES AND ITS APPLICATION TO PERMUTATION CLASSES",
+    "pdf_url": "https://research-repository.st-andrews.ac.uk/bitstream/10023/431/6/Robert%20Brignall%20PhD%20thesis.pdf"
+   },
+   {
+    "title": "Cyclotomic factorization and fixed-point insertion in colored permutation groups",
+    "pdf_url": "https://arxiv.org/pdf/2611.05848"
+   },
+   {
+    "title": "Enumeration of Pin-Permutations",
+    "pdf_url": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v18i1p57/pdf"
+   },
+   {
+    "title": "Permutation classes need not have proper growth rates",
+    "pdf_url": "https://arxiv.org/pdf/2610.30369"
+   },
+   {
+    "title": "Uncountably many enumerations of well-quasi-ordered permutation classes",
+    "pdf_url": "https://escholarship.org/content/qt4kh7t5t9/qt4kh7t5t9.pdf"
+   },
+   {
+    "title": "On Permutation Classes Defined by Token Passing Networks, Gridding Matrices and Pictures: Three Flavours of Involvement",
+    "pdf_url": "https://research-repository.st-andrews.ac.uk/bitstream/10023/237/1/Stephen%20Waton%20Thesis.pdf"
+   },
+   {
+    "title": "Simple permutations: Decidability and unavoidable substructures",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0304397507007979/pdf"
+   },
+   {
+    "title": "The Insertion-Deletion Distance of Linear Codes under Random Coordinate Permutations",
+    "pdf_url": "https://arxiv.org/pdf/2611.32240"
+   },
+   {
+    "title": "Some open problems on permutation patterns",
+    "pdf_url": "https://arxiv.org/pdf/1210.7320"
+   },
+   {
+    "title": "Permutation orbifolds and holography",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/JHEP03(2015)163.pdf"
+   },
+   {
+    "title": "Permutation branes and linear matrix factorisations",
+    "pdf_url": "https://iopscience.iop.org/article/10.1088/1126-6708/2006/01/087/pdf"
+   },
+   {
+    "title": "The enumeration of permutations avoiding 2143 and 4231",
+    "pdf_url": "https://arxiv.org/pdf/1108.0989"
+   },
+   {
+    "title": "On convex permutations",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0012365X11000197/pdf"
+   },
+   {
+    "title": "(2+2) -free posets, ascent sequences and pattern avoiding permutations",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0097316509001885/pdf"
+   },
+   {
+    "title": "Permutation orientifolds",
+    "pdf_url": "https://iopscience.iop.org/article/10.1088/1126-6708/2007/05/078/pdf"
+   },
+   {
+    "title": "Promotion permutations for tableaux",
+    "pdf_url": "https://escholarship.org/content/qt1jb964jk/qt1jb964jk.pdf"
+   },
+   {
+    "title": "The Enumeration of Maximally Clustered Permutations",
+    "pdf_url": "https://arxiv.org/pdf/0704.3469"
+   },
+   {
+    "title": "On the Stanley–Wilf limit of 4231-avoiding permutations and a conjecture of Arratia",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0196885805000953/pdf"
+   },
+   {
+    "title": "1324-avoiding permutations revisited",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0196885818300150/pdf"
+   },
+   {
+    "title": "A code for square permutations and convex permutominoes",
+    "pdf_url": "https://dmtcs.episciences.org/5842/pdf"
+   }
+  ]
+ },
+ {
+  "id": "m6",
+  "key": "search_open_access_works",
+  "params": {
+   "query": "132 avoiding inversions major index",
+   "scholar_title": "132 avoiding inversions major index",
+   "per_page": 40,
+   "filters": {}
+  },
+  "papers": [
+   {
+    "title": "The sorting index and inversion number on order ideals of permutation groups",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0012365X16301091/pdf"
+   },
+   {
+    "title": "Inversion polynomials for 321-avoiding permutations: addendum",
+    "pdf_url": "https://arxiv.org/pdf/1305.3845"
+   },
+   {
+    "title": "Inversion polynomials for 321-avoiding permutations",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0012365X13003373/pdf"
+   },
+   {
+    "title": "Variations on Descents and Inversions in Permutations",
+    "pdf_url": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v15i1r132/pdf"
+   },
+   {
+    "title": "Major Index Over Descent for Pattern-avoiding Permutations",
+    "pdf_url": "https://arxiv.org/pdf/1707.01200"
+   },
+   {
+    "title": "Inversion Formulae on Permutations Avoiding 321",
+    "pdf_url": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v22i4p28/pdf"
+   },
+   {
+    "title": "Major index distribution over permutation classes",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0196885816300550/pdf"
+   },
+   {
+    "title": "Permutation Statistics and Pattern Avoidance in Involutions",
+    "pdf_url": "https://arxiv.org/pdf/1709.08252"
+   },
+   {
+    "title": "On Inversion Graphs of Permutations",
+    "pdf_url": "https://arxiv.org/pdf/2506.22307"
+   },
+   {
+    "title": "Families of Major Index Distributions: Closed Forms and Unimodality",
+    "pdf_url": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v26i3p58/pdf"
+   },
+   {
+    "title": "Descent-set refinements of two major-index conjectures",
+    "pdf_url": "https://arxiv.org/pdf/2612.10924"
+   },
+   {
+    "title": "Trans-dimensional finite-fault inversion",
+    "pdf_url": "https://academic.oup.com/gji/article-pdf/199/2/735/39578782/gji_199_2_735.pdf"
+   },
+   {
+    "title": "Influence of Leaf Area Index Inversion and the Light Transmittance Mechanism in the Apple Tree Canopy",
+    "pdf_url": "https://www.mdpi.com/1999-4907/15/5/823/pdf?version=1715160446"
+   },
+   {
+    "title": "Retrieval of Seasonal Leaf Area Index from Simulated EnMAP Data through Optimized LUT-Based Inversion of the PROSAIL Model",
+    "pdf_url": "https://www.mdpi.com/2072-4292/7/8/10321/pdf?version=1439378541"
+   },
+   {
+    "title": "Address inversion in southern Italian dialects",
+    "pdf_url": "https://revistes.uab.cat/isogloss/article/download/v8-n4-corr/168-pdf-en"
+   },
+   {
+    "title": "Adaptive Incremental Nonlinear Dynamic Inversion for Attitude Control of Micro Air Vehicles",
+    "pdf_url": "https://repository.tudelft.nl/file/File_b64fe592-4a4a-4504-837c-e41344b36d28"
+   },
+   {
+    "title": "On bijections between 231-avoiding permutations and Dyck paths",
+    "pdf_url": "https://arxiv.org/pdf/0803.3706"
+   },
+   {
+    "title": "Emission rate and chemical state estimation by 4-dimensional variational inversion",
+    "pdf_url": "https://hal.science/hal-00328039/document"
+   },
+   {
+    "title": "Inversion of Leaf Area Index in Citrus Trees Based on Multi-Modal Data Fusion from UAV Platform",
+    "pdf_url": "https://www.mdpi.com/2072-4292/15/14/3523/pdf?version=1689216908"
+   },
+   {
+    "title": "Research on Leaf Area Index Inversion Based on LESS 3D Radiative Transfer Model and Machine Learning Algorithms",
+    "pdf_url": "https://www.mdpi.com/2072-4292/16/19/3627/pdf"
+   },
+   {
+    "title": "Descent sets on 321-avoiding involutions and hook decompositions of partitions",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0097316514001010/pdf"
+   },
+   {
+    "title": "The equidistribution of some Mahonian statistics over permutations avoiding a pattern of length three",
+    "pdf_url": "https://arxiv.org/pdf/2103.10357"
+   },
+   {
+    "title": "Foot Revascularization Avoids Major Amputation in Persons with Diabetes and Ischaemic Foot Ulcers",
+    "pdf_url": "https://www.mdpi.com/2077-0383/10/17/3977/pdf"
+   },
+   {
+    "title": "Estimating the effect of air pollution on road safety using atmospheric temperature inversions",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0095069618301220/pdf"
+   },
+   {
+    "title": "Obergefell , Fisher , and the Inversion of Tiers",
+    "pdf_url": "https://digitalcommons.law.umaryland.edu/context/fac_pubs/article/2593/viewcontent/Obergefell_FINAL.pdf"
+   },
+   {
+    "title": "Improving QGA-ELM Inversion Model of Rice Leaf Area Index Based on UAV Remote Sensing Image",
+    "pdf_url": "https://downloads.hindawi.com/journals/misy/2022/9658966.pdf"
+   },
+   {
+    "title": "Adjoint inversion modeling of Asian dust emission using lidar observations",
+    "pdf_url": "https://acp.copernicus.org/articles/8/2869/2008/acp-8-2869-2008.pdf"
+   },
+   {
+    "title": "Local inversion-symmetry breaking controls the boson peak in glasses and crystals",
+    "pdf_url": "https://arxiv.org/pdf/1601.03879"
+   },
+   {
+    "title": "Recurrent inversion polymorphisms in humans associate with genetic instability and genomic disorders",
+    "pdf_url": "https://www.cell.com/article/S0092867422004640/pdf"
+   },
+   {
+    "title": "Home-Country Effects of Corporate Inversions",
+    "pdf_url": "https://scholarship.law.uci.edu/cgi/viewcontent.cgi?article=1513&context=faculty_scholarship"
+   },
+   {
+    "title": "Racing BIKE: Improved Polynomial Multiplication and Inversion in Hardware",
+    "pdf_url": "https://tches.iacr.org/index.php/TCHES/article/download/9307/8873"
+   },
+   {
+    "title": "Remote Sensing of Seagrass Leaf Area Index and Species: The Capability of a Model Inversion Method Assessed by Sensitivity Analysis and Hyperspectral Data of Florida Bay",
+    "pdf_url": "https://www.frontiersin.org/articles/10.3389/fmars.2017.00362/pdf"
+   },
+   {
+    "title": "Combinatorial Statistics on Pattern-avoiding Permutations",
+    "pdf_url": "https://arxiv.org/pdf/2304.04769"
+   },
+   {
+    "title": "Corporate Inversions and the Unbundling of Regulatory Competition",
+    "pdf_url": "https://scholarship.law.columbia.edu/context/faculty_scholarship/article/2019/viewcontent/Talley___Corporate_Inversions_and_the_Unbundling_of_Regulatory_Competition.pdf"
+   },
+   {
+    "title": "Two refined major-balance identities on 321-avoiding involutions",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0195669815000918/pdf"
+   },
+   {
+    "title": "Pattern avoidance in inversion sequences",
+    "pdf_url": "https://theses.fr/2026LORR0113/document"
+   }
+  ]
  }
 ]

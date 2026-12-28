@@ -1,0 +1,435 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1.04in,headheight=14pt,headsep=16pt]{geometry}
+\usepackage{amsmath,amsthm,amssymb,mathtools,booktabs,microtype}
+\usepackage[dvipsnames]{xcolor}
+\definecolor{ink}{HTML}{144961}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink,
+  pdftitle={The exact denominator for generalized inverse valley permutations},
+  pdfauthor={OpenAI Codex, autonomous research manuscript}]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\textcolor{ink}{Generalized inverse valley permutations}}
+\fancyhead[R]{\small\textcolor{ink}{Rajchgot statistics}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\DeclareMathOperator{\raj}{raj}
+\DeclareMathOperator{\inv}{inv}
+\DeclareMathOperator{\maj}{maj}
+\newcommand{\Ccal}{\mathcal C}
+\newcommand{\Pcal}{\mathcal P}
+\newcommand{\1}{\mathbf 1}
+\newcommand{\UU}{\mathsf U}
+\newcommand{\RR}{\mathsf R}
+\newcommand{\LL}{\mathsf L}
+\newcommand{\DD}{\mathsf D}
+\allowdisplaybreaks[2]
+\setlength{\emergencystretch}{1em}
+\raggedbottom
+\title{\bfseries\color{ink}The exact denominator for generalized\\ inverse valley permutations}
+\author{OpenAI Codex\\[-1pt]\small Autonomous research manuscript, Project 5}
+\date{28 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove Conjecture 5.11 of Dugan, Park and Selover. For fixed nonnegative
+$i,j$, the ordinary generating function for permutations with
+$\raj-\inv=i$ and $\raj-\maj=j$ has reduced denominator
+$(1-2x)^{i+1}(1-x)^j$. We cut the insertion history at its last
+ascent to a nonrecord. A contraction of certain left-to-right minima
+reduces the first part to finitely many permutations, each with at most
+$j$ independently variable strings. In the second part, positive-cost
+descents separate binary strings of free insertions. We give a degree bound
+for the numerator, determine the leading terms at both poles and express
+one of them using integer partitions. The proof is independent of computation.
+\end{abstract}
+
+\section{The conjecture and the result}
+Write $w=w_1\cdots w_n\in S_n$ and let $\ell_s$ be the maximum length
+of a strictly increasing subsequence whose first letter is $w_s$.
+The Rajchgot index, inversion number and major index are
+\[
+ \raj(w)=\sum_{s=1}^n(n-s+1-\ell_s),\qquad
+ \inv(w)=\#\{s<t:w_s>w_t\},\qquad
+ \maj(w)=\sum_{\substack{s<n\\w_s>w_{s+1}}}s.
+\]
+Pechenik, Speyer and Weigandt \cite{PSW} identified $\raj(w)-\inv(w)$
+with the Castelnuovo--Mumford regularity of the matrix Schubert variety
+indexed by $w$. They also developed the relation of $\raj$ to $\maj$.
+Dugan, Park and Selover \cite{DPS} study the joint enumeration for
+\[
+ I(w)=\raj(w)-\inv(w),\qquad J(w)=\raj(w)-\maj(w).
+\]
+The two zero sets consist of the dominant and the fireworks permutations,
+respectively. Their intersection consists of the inverse valley permutations.
+Following \cite[\S5]{DPS}, put
+\[
+ v_{i,j}(n)=\#\{w\in S_n:I(w)=i,\ J(w)=j\},\qquad
+ V_{i,j}(x)=\sum_{n\ge1}v_{i,j}(n)x^n.
+\]
+We exclude the empty permutation here. Throughout, $A=1-2x$ and $B=1-x$.
+
+\begin{theorem}\label{thm:main}
+For all integers $i,j\ge0$ we have
+\[
+ V_{i,j}(x)=\frac{N_{i,j}(x)}{A^{i+1}B^j},\qquad
+ N_{i,j}\in\mathbb Z[x],\qquad
+ \deg N_{i,j}\le 3i+\max(1,3j).
+\]
+The denominator is reduced over $\mathbb Q$. In particular, the polynomial
+in \cite[Conjecture 5.11, (25)]{DPS} can be taken to be
+$h_{i,j}=(-1)^{i+j+1}N_{i,j}$.
+\end{theorem}
+
+Dugan, Park and Selover computed the three cases $(0,1),(1,0),(1,1)$
+and proposed using transfer graphs for general parameters. We use their
+right insertion rule. The main issue is that a future insertion may
+depend on increasing subsequences starting arbitrarily far to its left.
+Our cut separates this dependence from the final part, where only a
+length and a last rank are needed.
+
+\section{Two contributions at each position}
+
+Call $t$ an ascent top if $t>1$ and $w_{t-1}<w_t$, using the position
+to identify the top. For each $s$ let
+\[
+ G_s=\#\{t>s:w_t>w_s\},\quad
+ H_s=\#\{t>s:t\text{ is an ascent top}\},\quad E_s=\ell_s-1 .
+\]
+Subtracting the inversion and major codes from the Rajchgot code gives
+\begin{equation}\label{eq:def}
+ I=\sum_s (G_s-E_s),\qquad J=\sum_s (H_s-E_s).
+\end{equation}
+Indeed, $\maj$ counts each descent at $t$ once for each $s\le t$.
+Both differences are nonnegative, as in \cite[\S3]{PSW}.
+An increasing continuation uses only larger letters and takes at most
+one letter from each strictly decreasing run following the run of $s$.
+The number of such later runs is $H_s$.
+
+Call $s$ a \emph{zero position} if $G_s=H_s=E_s$.
+Call it \emph{marked} if it is also a left-to-right minimum, that is,
+$w_s<w_t$ for every $t<s$.
+
+\begin{lemma}\label{lem:zero}
+A position $s$ is a zero position precisely when the later letters
+larger than $w_s$ occur exactly at the later ascent tops and their
+values are strictly increasing in position order.
+\end{lemma}
+\begin{proof}
+If both differences vanish, a maximum continuation takes every larger
+letter and one letter in each later decreasing run. The unique larger
+letter in such a run must be its first. Conversely, the specified letters
+give a continuation attaining both upper bounds.
+\end{proof}
+
+\subsection*{Right insertions}
+A word of distinct letters is standardized by replacing its letters with
+their ranks. To append a rank $b$ to $w\in S_p$, increase each old letter
+at least $b$ by one and append $b$. Every nonempty permutation has a unique
+history from the singleton by such steps, since removing the last letter
+and standardizing reverses a step.
+
+\begin{lemma}[Right insertion, cf.\ {\cite[Lemmas 5.3 and 5.6]{DPS}}]\label{lem:steps}
+With $l=w_p$, the following are all steps from a nonempty word.
+In the last row $e$ is the number of old letters of rank less than $b$
+whose longest increasing subsequence starting there does not grow.
+\[
+\begin{array}{clcc}
+\toprule
+\text{step}&\text{condition}&\Delta I&\Delta J\\
+\midrule
+\LL & b=1 &0&0\\
+\RR & b=p+1 &0&0\\
+\DD_d & b=d+1\le l,\quad d\ge1 &d&0\\
+\UU_d & l<b=p+1-d,\quad d\ge1 &e&e+d\\
+\bottomrule
+\end{array}
+\]
+\end{lemma}
+\begin{proof}
+For $b\le l$ the step is a descent. Any subsequence using the new
+letter and starting at an old position can replace the new letter
+with the old last one, which is larger and could not already occur
+in that subsequence. No $E_s$ grows. The total increase of the $G_s$
+is $b-1$ and no $H_s$ grows. In an ascent every old $H_s$ grows by one.
+Only the $b-1$ smaller old letters can have $E_s$ increase, by at most
+one, and exactly $b-1-e$ of them do. This gives $(e,e+p+1-b)$.
+For a new maximum all continuations extend. The new position itself
+always contributes zero.
+\end{proof}
+
+Thus $\LL,\RR$ append a minimum and a maximum at zero cost.
+We call $\DD_d$ a paid descent and $\UU_d$ a nonrecord ascent.
+All increments are nonnegative. There are at most $I$ paid descents
+and at most $J$ nonrecord ascents.
+
+\section{The initial part and its contraction}\label{sec:prefix}
+
+Cut the history immediately after its last $\UU$ step, or just after
+the singleton if there is no $\UU$. The standardized word up to this cut
+will be called the prefix. For $j>0$, let $\Pcal_{a,j}$ be all permutations
+$u$ ending with a $\UU$ step and having $(I,J)=(a,j)$, computed on $u$
+itself. Equivalently, $u_{p-1}<u_p<p$ for $p=|u|$, with these two
+statistics. Put $\Pcal_{0,0}=\{1\}$ and $\Pcal_{a,0}=\varnothing$ for $a>0$.
+Write $P_{a,j}=\sum_{u\in\Pcal_{a,j}}x^{|u|}$.
+All markings in this section are determined within the prefix.
+
+\begin{lemma}\label{lem:mark}
+Let $u\in\Pcal_{a,j}$ with $j>0$ and let $t$ be the position of its
+maximum. No position through $t$ is a zero position. After $t$ each
+decreasing run contains at most one contiguous string of marked positions,
+and there are at most $j$ nonempty such strings in total.
+\end{lemma}
+\begin{proof}
+For $s<t$, the maximum at $t$ and the final letter are later ascent
+tops in decreasing value order, contradicting Lemma~\ref{lem:zero}.
+For $s=t$ the final top is smaller than $u_s$.
+After $t$ every ascent is a $\UU$ step. The part after $t$ decomposes
+into successive blocks of zero or more descent steps each followed by
+one $\UU$, since the last step is $\UU$. There are at most $j$ blocks.
+
+Ascent tops cannot be marked. If $s<r$ are marked within a single block
+of descents, each intervening position $v$ is also a left-to-right
+minimum. All subsequent tops exceed $u_s$ and increase. All later
+descent letters through $r$ are smaller than $u_v$, and those after
+$r$ are smaller than $u_r$ by the zero condition at $r$.
+Lemma~\ref{lem:zero} now applies at $v$.
+\end{proof}
+
+\begin{lemma}\label{lem:clone}
+There is a bijection between $\Pcal_{a,j}$ for $j>0$ and the following
+data. Choose a prefix $c\in\Pcal_{a,j}$ with no adjacent marked positions,
+then choose an arbitrary positive length for each of its marks. Replace
+each marked letter by a decreasing string of that length, using consecutive
+values in its place and preserving all comparisons with outside letters.
+\end{lemma}
+\begin{proof}
+First, adjacent marked letters have consecutive values. Every earlier
+letter is larger than the first, and by Lemma~\ref{lem:zero} every later
+letter is either an ascent top above the first or a descent letter below
+the second. This also proves that a whole marked string uses an interval
+of values.
+
+Replacing a marked letter by a decreasing interval leaves all comparisons
+at the boundaries unchanged and introduces no ascent inside the interval.
+Every earlier letter exceeds the entire interval. Thus its count of larger
+letters and maximum continuation length stay unchanged, since it cannot
+use any of these letters. Its number of later tops is unchanged as well.
+For later positions the suffix order is unchanged. Each new letter is a
+left-to-right minimum and satisfies Lemma~\ref{lem:zero}. The minimum
+status of every outside letter is preserved.
+
+The same argument contracts any maximal marked string to one letter,
+using the interval property just proved. The last step remains a
+nonrecord ascent, since the maximum is retained and so is the comparison
+with the final letter. The statistics and all outside markings are
+preserved in both directions. Distinct marked strings have an unmarked
+separator which survives. Consequently the two operations are inverse,
+including when several strings are changed.
+\end{proof}
+
+Denote these reduced prefixes by $\Ccal_{a,j}$, and let $r(c)$ be their
+number of marks. For $j=0$ take the preceding singleton convention also
+for $\Ccal$, with $r(1)=0$ and no expansion.
+\begin{proposition}\label{prop:prefix}
+For $j>0$ and $c\in\Ccal_{a,j}$,
+\[
+ r(c)\le j,\qquad |c|-r(c)\le 2a+2j .
+\]
+In particular, the sets of reduced prefixes are finite and
+\begin{equation}\label{eq:prefix}
+ P_{a,j}(x)=\sum_{c\in\Ccal_{a,j}}\frac{x^{|c|}}{B^{r(c)}} .
+\end{equation}
+For $j>0$, $B^jP_{a,j}\in\mathbb Z[x]$ has degree at most $2a+3j$
+if nonzero.
+\end{proposition}
+\begin{proof}
+There are at most $a+j$ positions with a positive contribution in
+\eqref{eq:def}. A zero position not marked occurs after the maximum
+by Lemma~\ref{lem:mark}, and must be either a paid descent or a
+nonrecord ascent. Together these give at most $a+j$ further positions.
+The bound on $r$ follows from the same lemma. The bijection contributes
+$1/B$ for the extra length at each mark. Multiplication by $B^j$ gives
+the degree bound term by term.
+\end{proof}
+
+\begin{example}
+Consider $8\,4\,3\,5\,2\,1\,6\,7$. Its two marked strings are
+$4\,3$ and $2\,1$. Contracting and standardizing gives
+$6\,2\,3\,1\,4\,5$, with marked letters $2,1$ at positions $2,4$.
+The three ascents have corank one and only the initial maximum contributes
+to $J$. This reduced prefix contributes $x^6/B^2$ to $P_{0,3}$.
+\end{example}
+
+\section{Counting the remaining steps}\label{sec:tail}
+
+Starting from length $p\ge1$ and last rank $b\in[p]$, let $T_{p,b,k}(x)$
+count possible tails with no $\UU$ and with total increase $k$ in $I$.
+The power of $x$ records the number of appended letters. By
+Lemma~\ref{lem:steps}, legality and cost of these steps depend only on
+the current length and last rank. A tail contributes nothing to $J$.
+In particular $T_{p,b,0}=1/A$, counting any word in $\LL$ and $\RR$.
+
+\begin{lemma}\label{lem:tail}
+For $p\ge k+1$ the series $T_{p,b,k}$ is independent of $p$ at each
+fixed valid $b$. Denote this value by $S_{b,k}$, and write
+$S^*_k=S_{k+1,k}$. Then $S_{b,k}=S^*_k$ for $b\ge k+1$.
+For all $p,b,k$ the polynomial
+\[
+ F_{p,b,k}=A^{k+1}T_{p,b,k}\in\mathbb Z[x]
+\]
+has degree at most $2k+\max(0,k+1-p)$ and satisfies
+$F_{p,b,k}(1/2)=4^{-k}$. Moreover $S^*_0(1)=-1$ and
+$S^*_k(1)=0$ for $k>0$.
+\end{lemma}
+\begin{proof}
+First suppose $p\ge k+1$. If $k>0$, choose the cost $d\in[k]$ of the first
+paid descent. The preceding free word can be empty precisely when
+$d<b$. If nonempty it must end with $\RR$, since $\LL$ leaves last
+rank one. Every such word works, since after a record the last rank is
+the current length, at least $k+1$. The nonempty words contribute $x/A$.
+After $\DD_d$ the new last rank is $d+1$ and the length is sufficient
+for the remaining cost $k-d$. Thus induction on $k$ gives independence
+of $p$ and
+\begin{equation}\label{eq:stable}
+ S_{b,0}=\frac1A,\qquad
+ S_{b,k}=x\sum_{d=1}^k
+       \left(\1_{d<b}+\frac{x}{A}\right)S_{d+1,k-d}\quad(k>0).
+\end{equation}
+All the indicators are one for $b\ge k+1$, proving the assertion about
+$S^*_k$. In this case each parenthesis is $B/A$, which gives the
+claimed evaluations at $1$ once polynomiality is established.
+
+Put $F^S_{b,k}=A^{k+1}S_{b,k}$. Its initial value is one, and for $k>0$
+\[
+ F^S_{b,k}=x\sum_{d=1}^k A^{d-1}
+          \bigl(\1_{d<b} A+x\bigr) F^S_{d+1,k-d}.
+\]
+The summands have degree at most $1+(d-1)+1+2(k-d)\le2k$ by induction.
+At $1/2$ only $d=1$ survives, giving a factor of $1/4$ at each stage.
+
+For $p<k+1$ separate the first step, allowing both free steps as well
+as every currently legal paid descent. After normalization,
+\begin{equation}\label{eq:short}
+ F_{p,b,k}=x\left(F_{p+1,1,k}+F_{p+1,p+1,k}
+         +\sum_{d=1}^{\min(k,b-1)} A^dF_{p+1,d+1,k-d}\right).
+\end{equation}
+Induct on $k$ and, at fixed $k$, downwards in $p$ from $k+1$.
+The two free terms, including their factor $x$, have degree at most
+$1+2k+k-p$. Each paid term has degree at most
+$1+d+2(k-d)+\max(0,k-d-p)$, no larger. At $1/2$ only the free
+terms survive and we take the average of two copies of $4^{-k}$.
+All recurrences for the normalized series use integer polynomials.
+\end{proof}
+
+\section{Assembly and exact pole orders}\label{sec:assembly}
+
+For $u\in\Pcal_{a,j}$ set $p=|u|$ and $b=u_p$. When $j>0$ the final
+step has type $\UU_{p-b}$, so $p-b\le j$. For the exceptional singleton
+this inequality holds too. Write $k=i-a$. In particular $p>k+j$
+implies both $p\ge k+1$ and $b\ge k+1$. The exact split is therefore
+\begin{equation}\label{eq:assembly}
+ V_{i,j}=\sum_{a=0}^i\left(
+    P_{a,j}S^*_{k}
+   +\sum_{\substack{u\in\Pcal_{a,j}\\p\le k+j}}
+      x^p\bigl(T_{p,b,k}-S^*_{k}\bigr)\right),\qquad k=i-a.
+\end{equation}
+Indeed, every prefix and allowed tail have a unique concatenated
+history. The last $\UU$ (or its absence) recovers the cut. The inner
+sum corrects exactly the short states where the unrestricted formula
+might fail. Its index set is finite.
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}, polynomial assertion]
+Multiply \eqref{eq:assembly} by $A^{i+1}B^j$. By
+Proposition~\ref{prop:prefix} and Lemma~\ref{lem:tail} each term
+becomes an integer polynomial. For $j>0$ the first product has
+normalized degree at most
+\[
+ a+(2a+3j)+2k\le3i+3j .
+\]
+For $j=0$ the only prefix is the singleton with $a=0$, giving the bound
+$1+2i$. Each inner summand after normalization has degree at most
+\[
+ a+j+p+2k+\max(0,k+1-p)
+ \le a+j+2k+k+\max(j,1)\le 3i+\max(1,3j).
+\]
+This proves the conjectured denominator bound, including integrality.
+\end{proof}
+
+Define the finite quantities
+\[
+ \gamma_j=P_{0,j}(1/2)
+      =\sum_{c\in\Ccal_{0,j}}2^{r(c)-|c|},
+ \qquad
+ C_{i,j}=\#\{c\in\Ccal_{i,j}:r(c)=j\}\quad(j>0).
+\]
+
+\begin{proposition}\label{prop:poles}
+For $i,j\ge0$,
+\[
+ \left.A^{i+1}V_{i,j}\right|_{x=1/2}=4^{-i}\gamma_j>0 .
+ \qquad
+ \left.B^j V_{i,j}\right|_{x=1}=-C_{i,j}<0\quad(j>0).
+\]
+The evaluations are of rational functions after removing the indicated
+possible poles.
+\end{proposition}
+\begin{proof}
+At $1/2$ all the $P_{a,j}$ are regular. With the factor $A^{i+1}$
+only $a=0$ can contribute. Every normalized short correction for $a=0$
+vanishes, since the two normalized tails both give $4^{-i}$.
+For $j=0$ we have $\gamma_0=1/2$. For $j>0$, starting from the singleton
+and repeating $\LL\UU_1$ exactly $j$ times gives a prefix of cost
+$(0,j)$. Indeed the maximum stays first, so every other old starting
+letter can extend a longest subsequence at each $\UU_1$.
+
+At $1$ all tails are regular and the short corrections disappear after
+multiplication by $B^j$ for $j>0$. Only $a=i$ survives by
+Lemma~\ref{lem:tail}, with factor $S^*_0(1)=-1$. Now \eqref{eq:prefix}
+gives the stated count.
+
+To see positivity of $C_{i,j}$, the preceding example for $i=0$ has
+exactly $j$ isolated marks, the $\LL$ steps. For $i>0$, start from $1$,
+take $\RR$ followed by $i$ copies of $\DD_1$, then repeat
+$\LL\UU_1$ exactly $j$ times. Before these pairs the word is
+\[
+ 1,\ i+2,\ i+1,\ \ldots,\ 2 .
+\]
+Every letter except the maximum has a longest subsequence starting
+there that avoids the maximum. For the initial $1$ one may use $1,i+1$.
+The property survives an appended minimum and then a $\UU_1$, since
+the latter extends such a subsequence from each nonmaximum and is
+itself below the maximum. Thus every pair adds exactly $(0,1)$.
+Each appended minimum sees exactly the later $\UU_1$ letters above
+it and these increase. They are the later ascent tops, so each such
+minimum is marked. There are no further marks by Lemma~\ref{lem:mark}
+and the fact that the $\DD_1$ steps are not minima. This is a reduced
+prefix with $j$ marks.
+\end{proof}
+
+Since $A,B$ are relatively prime, Proposition~\ref{prop:poles} completes
+the reduced-denominator assertion of Theorem~\ref{thm:main}.
+
+\begin{corollary}\label{cor:asym}
+For all sufficiently large $n$,
+\[
+ v_{i,j}(n)=2^n R_{i,j}(n)+Q_{i,j}(n)
+\]
+for rational polynomials. The degree of $R_{i,j}$ is $i$ with leading
+coefficient $\gamma_j/(4^i i!)$. For $j>0$ the degree of $Q_{i,j}$
+is $j-1$ with leading coefficient $-C_{i,j}/(j-1)!$. For $j=0$ one can
+take $Q_{i,0}=0$.
+\end{corollary}
+\begin{proof}
+Apply partial fractions over $\mathbb Q$ and use
+$[x^n](1-\lambda x)^{-s}=\lambda^n\binom{n+s-1}{s-1}$ for $s\ge1$.
+The polynomial part vanishes in degrees above $3i+\max(1,3j)$.
+The two leading terms follow from Proposition~\ref{prop:poles}.
+\end{proof}

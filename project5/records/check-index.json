@@ -384,5 +384,301 @@
     "Non-commutative Castelnuovo–Mumford regularity"
    ]
   ]
+ },
+ {
+  "tag": "ax_m1",
+  "http": "200",
+  "bytes": 15277,
+  "url": "https://arxiv.org/search/?searchtype=all&query=%22major+index%22+%22132-avoiding%22",
+  "index_page": []
+ },
+ {
+  "tag": "ax_m2",
+  "http": "200",
+  "bytes": 29039,
+  "url": "https://arxiv.org/search/?searchtype=all&query=%22fireworks%22+%22permutation%22",
+  "index_page": [
+   [
+    "2612.29788",
+    "A note on enumerating permutations by their Rajchgot index"
+   ],
+   [
+    "2508.09107",
+    "Newton polytopes of fireworks Grothendieck polynomials"
+   ],
+   [
+    "2403.12186",
+    "Grothendieck polynomials of inverse fireworks permutations"
+   ],
+   [
+    "2201.09452",
+    "On the support of Grothendieck polynomials"
+   ]
+  ]
+ },
+ {
+  "tag": "cr_m1",
+  "http": "200",
+  "bytes": 2322,
+  "url": "https://api.crossref.org/works?rows=15&select=title,DOI,published&query.title=counting+inversions+major+index+permutation+classes+generating+functions",
+  "index_page": [
+   [
+    "10.1016/j.aam.2016.06.011",
+    "Major index distribution over permutation classes"
+   ],
+   [
+    "10.1007/s00009-025-03046-3",
+    "Generating New Classes of Permutation Polynomials"
+   ],
+   [
+    "10.1016/0020-0190(82)90019-9",
+    "Permutation inversions and multidimensional cumulative distribution functions"
+   ],
+   [
+    "10.1016/j.jalgebra.2004.07.028",
+    "Generating functions for permutation representations"
+   ],
+   [
+    "10.1016/j.disc.2007.05.027",
+    "Descents, inversions, and major indices in permutation groups"
+   ],
+   [
+    "10.1109/ccc.2004.1313844",
+    "Abelian permutation group problems and logspace counting classes"
+   ],
+   [
+    "10.1090/gsm/210/04",
+    "Counting with exponential generating functions"
+   ],
+   [
+    "10.1090/gsm/210/03",
+    "Counting with ordinary generating functions"
+   ],
+   [
+    "10.1016/j.jsc.2007.07.007",
+    "Counting with rational generating functions"
+   ],
+   [
+    "10.1007/s00453-016-0136-9",
+    "Counting and Generating Permutations in Regular Classes"
+   ],
+   [
+    "10.1090/memo/0552",
+    "The major counting of nonintersecting lattice paths and generating functions for tableaux"
+   ],
+   [
+    "10.1007/s00026-012-0150-9",
+    "Generating Functions for Alternating Descents and Alternating Major Index"
+   ],
+   [
+    "10.37236/1638",
+    "On Counting Permutations by Pairs of Congruence Classes of Major Index"
+   ],
+   [
+    "10.1080/0025570x.2004.11953240",
+    "Inversions and Major Index for Permutations"
+   ],
+   [
+    "10.1016/j.ipl.2015.05.003",
+    "Counting inversions adaptively"
+   ]
+  ]
+ },
+ {
+  "tag": "dc_m1",
+  "http": "200",
+  "bytes": 3110,
+  "url": "https://api.datacite.org/dois?page%5Bsize%5D=50&query=%22Rajchgot%22+AND+%28%22rationality%22+OR+%22generating+function%22+OR+%22generating+functions%22+OR+%22denominator%22%29",
+  "index_page": [
+   [
+    "10.48550/arxiv.2612.29788",
+    "A note on enumerating permutations by their Rajchgot index"
+   ]
+  ]
+ },
+ {
+  "tag": "dc_m2",
+  "http": "200",
+  "bytes": 204,
+  "url": "https://api.datacite.org/dois?page%5Bsize%5D=50&query=%22generalized+inverse+valley+permutations%22+OR+%22Rajchgot+indices%22",
+  "index_page": []
+ },
+ {
+  "tag": "zb_m1",
+  "http": "200",
+  "bytes": 1899,
+  "url": "https://api.zbmath.org/v1/document/_search?search_string=%22valley+permutations%22+%22generating+functions%22",
+  "index_page": [
+   [
+    903306363,
+    "A note on enumerating permutations by their Rajchgot index"
+   ]
+  ]
+ },
+ {
+  "tag": "zb_m2",
+  "http": "200",
+  "bytes": 1899,
+  "url": "https://api.zbmath.org/v1/document/_search?search_string=%22Dugan%22+%22Selover%22+%22permutations%22",
+  "index_page": [
+   [
+    903306363,
+    "A note on enumerating permutations by their Rajchgot index"
+   ]
+  ]
+ },
+ {
+  "tag": "ax_m3",
+  "http": "200",
+  "bytes": 24697,
+  "url": "https://arxiv.org/search/?searchtype=all&query=%22insertion+encoding%22+%22rational%22",
+  "index_page": [
+   [
+    "2505.08480",
+    "The insertion encoding of Cayley permutations"
+   ],
+   [
+    "2312.07716",
+    "Permutations avoiding bipartite partially ordered patterns have a regular insertion encoding"
+   ],
+   [
+    "0911.2683",
+    "Finding regular insertion encodings for permutation classes"
+   ]
+  ]
+ },
+ {
+  "tag": "ss_m3",
+  "http": "429",
+  "bytes": 174,
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?fields=title,year,externalIds&query=%22inverse+valley+permutations%22"
+ },
+ {
+  "tag": "ax_m4",
+  "http": "429",
+  "bytes": 0,
+  "url": "https://arxiv.org/search/?searchtype=all&query=%22inversion+number%22+%22major+index%22+%22rational%22"
+ },
+ {
+  "tag": "zb_m3",
+  "http": "200",
+  "bytes": 7869,
+  "url": "https://api.zbmath.org/v1/document/_search?search_string=%22132-avoiding%22+%22major+index%22",
+  "index_page": [
+   [
+    6593968,
+    "The sorting index and inversion number on order ideals of permutation groups"
+   ]
+  ]
+ },
+ {
+  "tag": "sx_m4",
+  "http": "429",
+  "bytes": 174,
+  "url": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.29788?fields=title,citations.title"
+ },
+ {
+  "tag": "dc_m3",
+  "http": "200",
+  "bytes": 13231,
+  "url": "https://api.datacite.org/dois?page%5Bsize%5D=50&query=%22Rajchgot%22+AND+%22permutation%22+AND+%22regularity%22",
+  "index_page": [
+   [
+    "10.48550/arxiv.2612.29788",
+    "A note on enumerating permutations by their Rajchgot index"
+   ],
+   [
+    "10.48550/arxiv.2111.10681",
+    "Castelnuovo-Mumford regularity of matrix Schubert varieties"
+   ],
+   [
+    "10.48550/arxiv.1912.04477",
+    "Degrees of symmetric Grothendieck polynomials and Castelnuovo-Mumford regularity"
+   ],
+   [
+    "10.48550/arxiv.2306.03006",
+    "Matrix Schubert varieties, binomial ideals, and reduced Gröbner bases"
+   ]
+  ]
+ },
+ {
+  "tag": "mx_m2",
+  "http": "200",
+  "bytes": 2633,
+  "url": "https://api.crossref.org/works?rows=15&select=title,DOI,published&query.bibliographic=%22generalized+inverse+valley+permutations%22+%22rational%22",
+  "index_page": [
+   [
+    "10.21136/mb.2003.134038",
+    "Regular, inverse, and completely regular centralizers of permutations"
+   ],
+   [
+    "10.4208/jcm.v21.n2.p157",
+    "On the Generalized Inverse Neville-Type Matrix-Valued Rational Interpolants"
+   ],
+   [
+    "10.1016/s0377-0427(97)86514-4",
+    "Multivariate generalized inverse vector-valued rational interpolants"
+   ],
+   [
+    "10.1007/springerreference_60924",
+    "Generalized Inverse"
+   ],
+   [
+    "10.1587/nolta.13.330",
+    "Design of inverse permutations derived by compositions of permutations"
+   ],
+   [
+    "10.1515/9783110378443-005",
+    "Chapter 2. Generalized Inverse Operators in Banach Spaces"
+   ],
+   [
+    "10.1515/9783110944679.29",
+    "2. GENERALIZED INVERSE OPERATORS IN BANACH SPACES"
+   ],
+   [
+    "10.20944/preprints202601.1746.v1",
+    "A Closed-Form Inverse Laplace Transform of Shifted Quasi-Rational Spectral Functions via Generalized Hypergeometric and Kampé de Fériet Functions"
+   ],
+   [
+    "10.1177/1081286517754131",
+    "Generalized error-minimizing, rational inverse Langevin approximations"
+   ],
+   [
+    "10.1007/s11741-997-0024-2",
+    "Generalized inverse vector valued osculatory rational interpolation and its error formula"
+   ],
+   [
+    "10.1007/s11741-001-0039-z",
+    "Three-dimensional generalized inverse matrix rational interpolation"
+   ],
+   [
+    "10.1016/s0024-3795(99)00036-1",
+    "Thiele-type and Lagrange-type generalized inverse rational interpolation for rectangular complex matrices"
+   ],
+   [
+    "10.1093/hesc/9780199216345.003.0009",
+    "Fitting curves; rational and inverse functions"
+   ],
+   [
+    "10.3390/axioms15020152",
+    "A Closed-Form Inverse Laplace Transform of Shifted Quasi-Rational Spectral Functions via Generalized Hypergeometric and Kampé de Fériet Functions"
+   ],
+   [
+    "10.1007/978-1-4419-9887-3_3",
+    "Generalized Inverse Matrices"
+   ]
+  ]
+ },
+ {
+  "tag": "dc_m4",
+  "http": "200",
+  "bytes": 3018,
+  "url": "https://api.datacite.org/dois?page%5Bsize%5D=50&query=%22Rajchgot%22+AND+%22Dugan%22",
+  "index_page": [
+   [
+    "10.48550/arxiv.2612.29788",
+    "A note on enumerating permutations by their Rajchgot index"
+   ]
+  ]
  }
 ]

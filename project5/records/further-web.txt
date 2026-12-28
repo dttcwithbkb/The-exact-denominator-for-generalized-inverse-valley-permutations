@@ -1,0 +1,11 @@
+dugan 200 145489 https://sites.google.com/view/william-dugan/home
+park 200 129525 https://sites.google.com/view/gayeepark/home
+hexa 200 247278 https://hexagonmath.org/
+fps 200 219213 https://www.mat.univie.ac.at/~slc/wpapers/FPSAC2022/47.pdf
+dresearch 200 140377 https://sites.google.com/view/william-dugan/research
+presearch 200 138081 https://sites.google.com/view/gayeepark/research
+hapi 200 776 https://hexagonmath.org/api/v1
+200 16717 https://hexagonmath.org/search?q=Rajchgot
+200 16759 https://hexagonmath.org/search?q=inverse%20valley
+200 16731 https://hexagonmath.org/search?q=2612.29788
+The three Hexagon searches all displayed "0 works".
