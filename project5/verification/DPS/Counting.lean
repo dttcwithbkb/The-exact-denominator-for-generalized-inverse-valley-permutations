@@ -1,5 +1,10 @@
-import DPS.Normalize
-import DPS.Costs
+module
+
+public import DPS.Normalize
+public import DPS.Costs
+
+@[expose] public section
+
 namespace DPS
 noncomputable section
 open Finset
@@ -88,7 +93,7 @@ theorem P_eq (i j : ℕ) :
     | succ n =>
       rw [PowerSeries.coeff_succ_X_mul,L,PowerSeries.coeff_mk]
       simp [cut_count,PowerSeries.coeff_X]
-      
+
 theorem P_cert (i j : ℕ) :
     ∃ u v, Cert (B^j * P i j 0) (2*i + max 1 (3*j)) u v ∧
       (i = 0 → 0 < u) ∧ (0 < j → 0 < v) := by

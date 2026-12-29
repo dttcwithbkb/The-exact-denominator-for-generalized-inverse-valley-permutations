@@ -1,4 +1,9 @@
-import DPS.Gaps
+module
+
+public import DPS.Gaps
+
+@[expose] public section
+
 namespace DPS
 open List
 variable {u v g : Word} {x c d r t : ℕ}

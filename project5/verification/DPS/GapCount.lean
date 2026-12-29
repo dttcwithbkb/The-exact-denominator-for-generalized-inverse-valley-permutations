@@ -1,4 +1,8 @@
-import DPS.Boundary
+module
+
+public import DPS.Boundary
+
+@[expose] public section
 
 namespace DPS
 noncomputable section

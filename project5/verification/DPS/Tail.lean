@@ -1,4 +1,9 @@
-import DPS.Series
+module
+
+public import DPS.Series
+
+@[expose] public section
+
 namespace DPS
 noncomputable section
 open Finset
@@ -88,7 +93,7 @@ theorem stable_formula {k : ℕ} (hk : 0 < k) (b : ℕ) :
       _ = X * (stable 0 k + star k) + X * (stable 0 k + star k + stabPaid k k) :=
         congrArg₂ (·+·) h0 hs
       _ = _ := by ring
-  rw [step b,mul_left_comm,mul_add,u,add_comm (X * stabPaid k k)] 
+  rw [step b,mul_left_comm,mul_add,u,add_comm (X * stabPaid k k)]
 
 end
 end DPS

@@ -1,4 +1,9 @@
-import DPS.Left
+module
+
+public import DPS.Left
+
+@[expose] public section
+
 namespace DPS
 noncomputable section
 open Finset

@@ -1,4 +1,9 @@
-import DPS.Recurrence
+module
+
+public import DPS.Recurrence
+
+@[expose] public section
+
 namespace DPS
 noncomputable section
 open Finset

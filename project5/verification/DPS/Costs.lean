@@ -1,4 +1,9 @@
-import DPS.Insert
+module
+
+public import DPS.Insert
+
+@[expose] public section
+
 namespace DPS
 variable {w : Word} {d : ℕ}
 

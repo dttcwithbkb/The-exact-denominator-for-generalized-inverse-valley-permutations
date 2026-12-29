@@ -1,5 +1,9 @@
-import DPS.Exit
-import DPS.Layers
+module
+
+public import DPS.Exit
+public import DPS.Layers
+
+@[expose] public section
 
 namespace DPS
 open Finset

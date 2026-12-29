@@ -1,5 +1,9 @@
-import DPS.Parts
-import Mathlib.Data.List.InsertIdx
+module
+
+public import DPS.Parts
+public import Mathlib.Data.List.InsertIdx
+
+@[expose] public section
 
 /-! Standardizing words of arbitrary coranks. A weakly increasing list
 of gaps records the unused values among the ranks of the ordered letters. -/

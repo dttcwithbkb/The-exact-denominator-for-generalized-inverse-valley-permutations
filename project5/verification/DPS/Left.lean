@@ -1,5 +1,9 @@
-import DPS.Code
-import DPS.Series
+module
+
+public import DPS.Code
+public import DPS.Series
+
+@[expose] public section
 
 /-! Count extensions to the left of a suffix ending in an ascent.
 Stop precisely if the final letter is not a record and both budgets are used. -/

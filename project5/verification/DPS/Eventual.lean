@@ -1,4 +1,8 @@
-import DPS.PartialFractions
+module
+
+public import DPS.PartialFractions
+
+@[expose] public section
 
 namespace DPS
 noncomputable section

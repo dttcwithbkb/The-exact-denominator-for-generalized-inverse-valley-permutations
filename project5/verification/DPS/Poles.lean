@@ -1,4 +1,8 @@
-import DPS.CoreSeries
+module
+
+public import DPS.CoreSeries
+
+@[expose] public section
 
 namespace DPS
 noncomputable section

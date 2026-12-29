@@ -1,4 +1,9 @@
-import DPS.Code
+module
+
+public import DPS.Code
+
+@[expose] public section
+
 namespace DPS
 open Finset
 variable {w : Word} {c d n : ℕ}

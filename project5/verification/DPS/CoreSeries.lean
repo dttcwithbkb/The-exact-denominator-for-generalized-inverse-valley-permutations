@@ -1,5 +1,10 @@
-import DPS.Fibers
-import DPS.Main
+module
+
+public import DPS.Fibers
+public import DPS.Main
+
+@[expose] public section
+
 namespace DPS
 noncomputable section
 open Finset

@@ -1,4 +1,9 @@
-import DPS.Counting
+module
+
+public import DPS.Counting
+
+@[expose] public section
+
 namespace DPS
 noncomputable section
 open Finset

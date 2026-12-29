@@ -1,4 +1,9 @@
-import DPS.GapStats
+module
+
+public import DPS.GapStats
+
+@[expose] public section
+
 namespace DPS
 open Finset
 variable {u w : Word} {h i j c a n : ℕ}

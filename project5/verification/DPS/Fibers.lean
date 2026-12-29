@@ -1,4 +1,9 @@
-import DPS.Shrink
+module
+
+public import DPS.Shrink
+
+@[expose] public section
+
 namespace DPS
 noncomputable section
 open Finset

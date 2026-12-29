@@ -1,4 +1,9 @@
-import DPS.Statistics
+module
+
+public import DPS.Statistics
+
+@[expose] public section
+
 namespace DPS
 open List
 

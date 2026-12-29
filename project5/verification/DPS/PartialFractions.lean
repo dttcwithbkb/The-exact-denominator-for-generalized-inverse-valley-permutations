@@ -1,6 +1,10 @@
-import DPS.Poles
-import Mathlib.RingTheory.PowerSeries.WellKnown
-import Mathlib.RingTheory.Polynomial.Pochhammer
+module
+
+public import DPS.Poles
+public import Mathlib.RingTheory.PowerSeries.WellKnown
+public import Mathlib.RingTheory.Polynomial.Pochhammer
+
+@[expose] public section
 
 namespace DPS
 noncomputable section

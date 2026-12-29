@@ -1,5 +1,10 @@
-import DPS.GapCount
-import DPS.PartialFractions
+module
+
+public import DPS.GapCount
+public import DPS.PartialFractions
+
+@[expose] public section
+
 namespace DPS
 noncomputable section
 open Finset PowerSeries

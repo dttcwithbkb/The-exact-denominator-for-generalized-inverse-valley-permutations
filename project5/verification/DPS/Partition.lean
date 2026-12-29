@@ -1,4 +1,9 @@
-import DPS.Euler
+module
+
+public import DPS.Euler
+
+@[expose] public section
+
 namespace DPS
 noncomputable section
 open Finset PowerSeries

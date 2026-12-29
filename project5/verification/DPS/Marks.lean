@@ -1,5 +1,10 @@
-import DPS.Zero
-import DPS.Terminal
+module
+
+public import DPS.Zero
+public import DPS.Terminal
+
+@[expose] public section
+
 namespace DPS
 variable {w : Word} {g a c : ℕ}
 

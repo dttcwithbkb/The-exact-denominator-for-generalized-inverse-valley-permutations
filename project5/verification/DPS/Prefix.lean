@@ -1,4 +1,9 @@
-import DPS.Terminal
+module
+
+public import DPS.Terminal
+
+@[expose] public section
+
 namespace DPS
 noncomputable section
 open Finset

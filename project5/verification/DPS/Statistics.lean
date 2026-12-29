@@ -1,7 +1,11 @@
-import DPS.Code
-import Mathlib.Data.List.OfFn
-import Mathlib.Data.List.Permutation
-import Mathlib.Data.Fintype.BigOperators
+module
+
+public import DPS.Code
+public import Mathlib.Data.List.OfFn
+public import Mathlib.Data.List.Permutation
+public import Mathlib.Data.Fintype.BigOperators
+
+@[expose] public section
 
 /-! Original statistics on one-line notation, independent of the code.
 Indices for majFrom are one-based. In ext the initial letter x is compulsory

@@ -1,4 +1,9 @@
-import DPS.Residue
+module
+
+public import DPS.Residue
+
+@[expose] public section
+
 namespace DPS
 noncomputable section
 open Finset

@@ -1,5 +1,10 @@
-import DPS.Tail
-import DPS.Assembly
+module
+
+public import DPS.Tail
+public import DPS.Assembly
+
+@[expose] public section
+
 namespace DPS
 noncomputable section
 open Finset

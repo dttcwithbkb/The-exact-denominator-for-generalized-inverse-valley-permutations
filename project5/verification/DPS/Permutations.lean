@@ -1,5 +1,10 @@
-import DPS.Statistics
-import DPS.Assembly
+module
+
+public import DPS.Statistics
+public import DPS.Assembly
+
+@[expose] public section
+
 namespace DPS
 open Finset
 abbrev Perm (n : ℕ) := Equiv.Perm (Fin n)

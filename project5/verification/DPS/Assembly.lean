@@ -1,4 +1,9 @@
-import DPS.Short
+module
+
+public import DPS.Short
+
+@[expose] public section
+
 namespace DPS
 noncomputable section
 open Finset

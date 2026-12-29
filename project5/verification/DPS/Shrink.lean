@@ -1,4 +1,9 @@
-import DPS.Marks
+module
+
+public import DPS.Marks
+
+@[expose] public section
+
 namespace DPS
 variable {w v : Word} {g c : ℕ}
 

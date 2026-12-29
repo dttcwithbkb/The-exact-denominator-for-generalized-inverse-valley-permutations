@@ -1,6 +1,10 @@
-import DPS.Permutations
-import Mathlib.Algebra.Polynomial.FieldDivision
-import Mathlib.RingTheory.Coprime.Lemmas
+module
+
+public import DPS.Permutations
+public import Mathlib.Algebra.Polynomial.FieldDivision
+public import Mathlib.RingTheory.Coprime.Lemmas
+
+@[expose] public section
 
 namespace DPS
 noncomputable section
