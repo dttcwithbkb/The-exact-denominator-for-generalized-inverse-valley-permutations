@@ -4,13 +4,15 @@
 
 ## 版本与范围
 
-冻结 [GitHub main 提交 fbf9b643ff4135403ff8cebfdf6c58a5b17e5809](https://github.com/dttcwithbkb/open-conjecture-research/tree/fbf9b643ff4135403ff8cebfdf6c58a5b17e5809/project5)。依据[原论文 LaTeX 源文件](../paper/rajchgot.tex)、[目标](../TARGET.md)、[结果](../RESULT.md)、[研究记录](../PROCESS.md)和[审计记录](../AUDIT.md)。原 [LEAN.md](../LEAN.md) 是形式化设计，未附可编译的 Lean 证明，未指定工具链或 Mathlib 版本。参见[原始文件对象和差异检查](logs/baseline.txt)。本次在独立分支 `lean-verification` 的 `project5/verification/` 新建 Lake 项目，原稿和原研究文件保持不变。
+本次验证以 [main 的冻结提交 fbf9b643ff4135403ff8cebfdf6c58a5b17e5809](https://github.com/dttcwithbkb/open-conjecture-research/tree/fbf9b643ff4135403ff8cebfdf6c58a5b17e5809/project5)为基准，依据[原论文 LaTeX 源文件](../paper/rajchgot.tex)、[目标](../TARGET.md)、[结果](../RESULT.md)、[研究记录](https://github.com/dttcwithbkb/open-conjecture-research/blob/fbf9b643ff4135403ff8cebfdf6c58a5b17e5809/project5/PROCESS.md)和[审计记录](../AUDIT.md)。冻结时的 [LEAN.md](https://github.com/dttcwithbkb/open-conjecture-research/blob/fbf9b643ff4135403ff8cebfdf6c58a5b17e5809/project5/LEAN.md) 仅有设计，未附可编译的 Lean 证明，未指定工具链或 Mathlib 版本。
+
+在 `lean-verification` 分支新建的 [Lake 项目及验证记录](https://github.com/dttcwithbkb/open-conjecture-research/tree/d03c0a907c3c95ca0fb2f27553f3b4e5b1e2fe32/project5/verification)保存在提交 `d03c0a907c3c95ca0fb2f27553f3b4e5b1e2fe32`。[原始文件对象和差异检查](logs/baseline.txt)记录的是整理首页与说明之前的验证阶段。论文 PDF 与 LaTeX 源码保留冻结版本。论文仍待同行审阅，[原创性和优先权](../ORIGINALITY.md)尚待独立确认。
 
 | 状态 | 结论和范围 |
 | --- | --- |
 | 已验证 | 猜想 5.11、定理 1.1、引理 2.1 和 2.2、引理 3.1 和 3.2、命题 3.3、引理 4.1、命题 5.1、推论 5.2、定理 6.1。包括整系数性、次数界、在有理数域上既约、两处主项、最终系数公式及分拆恒等式。例 3.4、式 (1)–(8) 和第 7 节手算公式也已核查。 |
 | 部分验证 | 原文证明过程与形式化证明的逐步对应。若干结论使用独立递推证明。第 6 节的恒等式已证，未单独构造原文逐段遗忘长度的那一个双射。 |
-| 未验证 | 既有 Python 程序、实验运行次数和文献归属，原文引述的外部几何结果及文献版本之间的排印差异。它们均不作为 Lean 假设。 |
+| 未验证 | 既有 Python 和 C++ 程序的实现、实验运行次数和文献归属，原文引述的外部几何结果及文献版本之间的排印差异。它们均不作为 Lean 假设。 |
 | 发现错误 | 在上述已验证的 Project 5 命题中未发现数学错误。原稿第 7 节指出的是所引 DPS 预印本的小参数差异，应与本稿结论分开。 |
 
 ## 数学接口与独立证明路径
@@ -49,7 +51,6 @@
 在装有 Git、Elan、Bash 和 Python 3 的环境中，从仓库根目录运行下列命令。首次获取工具链、依赖和缓存需要网络。
 
 ```bash
-git switch lean-verification
 cd project5/verification
 lake exe cache get
 bash verify.sh
