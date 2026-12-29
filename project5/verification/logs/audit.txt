@@ -1,0 +1,3 @@
+Import closure: 40 modules. Theorems: 292.
+Transitive axioms: ['Classical.choice', 'Quot.sound', 'propext']
+PASS

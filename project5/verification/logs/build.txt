@@ -1,0 +1,52 @@
+$ elan --version
+elan 4.5.0 (36ddaff58 2026-11-30)
+$ lean --version
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+$ lake --version
+Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
+$ git -C .lake/packages/mathlib rev-parse HEAD
+58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+$ python3 audit.py
+Import closure: 40 modules. Theorems: 292.
+$ lake build
+✔ [3233/3313] Built DPS.Code (2.8s)
+✔ [3235/3313] Built DPS.Series (3.3s)
+✔ [3237/3313] Built DPS.Insert (5.8s)
+✔ [3238/3313] Built DPS.Statistics (6.2s)
+✔ [3241/3313] Built DPS.Left (6.0s)
+✔ [3242/3313] Built DPS.Zero (3.6s)
+✔ [3245/3313] Built DPS.Tail (4.9s)
+✔ [3247/3313] Built DPS.Terminal (4.7s)
+✔ [3249/3313] Built DPS.Marks (13s)
+✔ [3251/3313] Built DPS.Shrink (3.5s)
+✔ [3253/3313] Built DPS.Prefix (20s)
+✔ [3255/3313] Built DPS.Fibers (3.7s)
+✔ [3257/3313] Built DPS.Normalize (2.9s)
+✔ [3259/3313] Built DPS.Costs (41s)
+✔ [3261/3313] Built DPS.Counting (1.8s)
+✔ [3263/3313] Built DPS.Recurrence (1.8s)
+✔ [3265/3313] Built DPS.Short (1.4s)
+✔ [3267/3313] Built DPS.Assembly (2.2s)
+✔ [3269/3313] Built DPS.Permutations (2.6s)
+✔ [3271/3313] Built DPS.TailDegree (3.1s)
+✔ [3273/3313] Built DPS.Main (2.1s)
+✔ [3275/3313] Built DPS.Cut (2.7s)
+✔ [3277/3313] Built DPS.Correction (2.3s)
+✔ [3279/3313] Built DPS.CoreSeries (3.5s)
+✔ [3281/3313] Built DPS.Poles (1.5s)
+✔ [3283/3313] Built DPS.Expansion (1.8s)
+✔ [3285/3313] Built DPS.PartialFractions (2.8s)
+✔ [3287/3313] Built DPS.Residue (3.4s)
+✔ [3289/3313] Built DPS.Faithful (3.7s)
+✔ [3291/3313] Built DPS.Eventual (2.0s)
+✔ [3293/3313] Built DPS.Parts (2.4s)
+✔ [3295/3313] Built DPS.Gaps (2.2s)
+✔ [3297/3313] Built DPS.Layers (2.0s)
+✔ [3299/3313] Built DPS.GapStats (1.8s)
+✔ [3301/3313] Built DPS.Exit (1.8s)
+✔ [3303/3313] Built DPS.Boundary (1.5s)
+✔ [3305/3313] Built DPS.GapCount (1.6s)
+✔ [3307/3313] Built DPS.Euler (1.2s)
+✔ [3309/3313] Built DPS.Partition (1.2s)
+✔ [3311/3313] Built DPS (852ms)
+Build completed successfully (3313 jobs).
