@@ -35,11 +35,38 @@ import DPS
 #check DPS.conjecture_5_11
 #check DPS.pole_half
 #check DPS.pole_one
+#check DPS.coeff_after_bound
 #check DPS.coeff_eventual
 #check DPS.euler_limit
 #check DPS.gap_inverse
 #check DPS.partition_formula
 #check DPS.infinity_unit
+#check DPS.example_marks
+#check DPS.example_piece
+#check DPS.missed_encode
+#check DPS.history_exists
+#check DPS.history_bounds
+#check DPS.record_bound
+#check DPS.V_no_U
+#check DPS.V00
+#check DPS.V10
+#check DPS.v10_coeff
+#check DPS.only_132
+#check DPS.raj_eq_inv_iff
+#check DPS.maximum_stats
+#check DPS.maximum_exists
+#check DPS.maximum_unique
+#check DPS.maximum_formula
+#check DPS.ascent_recurrence
+#check DPS.W_h0
+#check DPS.W_h1
+#check DPS.W_12
+#check DPS.W_13
+#check DPS.W_22
+#check DPS.P03
+#check DPS.P04
+#check DPS.V03
+#check DPS.V04
 
 -- DPS.Assembly
 #print axioms DPS.K.weaken
@@ -52,10 +79,26 @@ import DPS
 #print axioms DPS.ranked_step
 #print axioms DPS.code_exact
 
+-- DPS.AvoidSeries
+#print axioms DPS.nonrecord_maximum
+#print axioms DPS.av_zero
+#print axioms DPS.coeff_summand
+#print axioms DPS.earlier_sum
+#print axioms DPS.P_earlier
+#print axioms DPS.maximum_formula
+
 -- DPS.Boundary
 #print axioms DPS.ways_complete
 #print axioms DPS.end_counts
 #print axioms DPS.C_recurrence
+
+-- DPS.Checks
+#print axioms DPS.missed_encode
+#print axioms DPS.step_bounds
+#print axioms DPS.history_exists
+#print axioms DPS.history_bounds
+#print axioms DPS.record_bound
+#print axioms DPS.only_132
 
 -- DPS.Code
 #print axioms DPS.mem_codes
@@ -121,9 +164,11 @@ import DPS
 
 -- DPS.Eventual
 #print axioms DPS.partial_fractions
+#print axioms DPS.bounded_fractions
 #print axioms DPS.overQ_eval
 #print axioms DPS.overQ_coe
 #print axioms DPS.eventual_split
+#print axioms DPS.coeff_after_bound
 #print axioms DPS.coeff_eventual
 
 -- DPS.Exit
@@ -170,6 +215,13 @@ import DPS
 #print axioms DPS.fiber_series
 #print axioms DPS.core_stats
 #print axioms DPS.core_bound
+
+-- DPS.FinalRecord
+#print axioms DPS.av_step
+#print axioms DPS.family_rec
+#print axioms DPS.final_record
+#print axioms DPS.ascent_zero
+#print axioms DPS.ascent_recurrence
 
 -- DPS.GapCount
 #print axioms DPS.mem_gaps
@@ -253,6 +305,18 @@ import DPS
 #print axioms DPS.unmarked_prefix
 #print axioms DPS.prefix_marks
 
+-- DPS.Maximum
+#print axioms DPS.valid_join
+#print axioms DPS.E_join
+#print axioms DPS.E_over
+#print axioms DPS.H_join
+#print axioms DPS.join_stats
+#print axioms DPS.maximum_stats
+#print axioms DPS.maximum_exists
+#print axioms DPS.maximum_unique
+#print axioms DPS.mem_av
+#print axioms DPS.av_sum
+
 -- DPS.Normalize
 #print axioms DPS.left_split
 #print axioms DPS.normalize_left
@@ -265,6 +329,8 @@ import DPS
 #print axioms DPS.basis_coeff
 #print axioms DPS.basis_eval
 #print axioms DPS.break_pole
+#print axioms DPS.lin_degree
+#print axioms DPS.mul_degree_bound
 #print axioms DPS.single_pole
 #print axioms DPS.exact_degree
 
@@ -365,6 +431,15 @@ import DPS
 #print axioms DPS.dup_same
 #print axioms DPS.shrink_spec
 
+-- DPS.Small
+#print axioms DPS.example_marks
+#print axioms DPS.example_piece
+#print axioms DPS.V_no_U
+#print axioms DPS.V_zero_left
+#print axioms DPS.V00
+#print axioms DPS.V10
+#print axioms DPS.v10_coeff
+
 -- DPS.Statistics
 #print axioms DPS.ext_max
 #print axioms DPS.G_cons
@@ -378,6 +453,26 @@ import DPS
 #print axioms DPS.maj_shift
 #print axioms DPS.maj_code
 #print axioms DPS.defect_sum
+
+-- DPS.Table
+#print axioms DPS.av_one
+#print axioms DPS.av_two
+#print axioms DPS.av_three
+#print axioms DPS.earlier_zero
+#print axioms DPS.earlier_one
+#print axioms DPS.earlier_two
+#print axioms DPS.earlier_three
+#print axioms DPS.P03_sum
+#print axioms DPS.P04_sum
+#print axioms DPS.W_h0
+#print axioms DPS.W_h1
+#print axioms DPS.W_12
+#print axioms DPS.W_13
+#print axioms DPS.W_22
+#print axioms DPS.P03
+#print axioms DPS.P04
+#print axioms DPS.V03
+#print axioms DPS.V04
 
 -- DPS.Tail
 #print axioms DPS.T_rec

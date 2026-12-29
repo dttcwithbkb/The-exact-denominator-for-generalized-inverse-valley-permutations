@@ -24,7 +24,10 @@ for name in "word ext raj inv majFrom v V den C gamma fSeries boundarySeries".sp
 for name in """ext_max defect_sum zero_iff step_costs mark_spec before_maximum mark_blocks
 prefix_marks clone_bijection core_bound prefix_series P_cert T_stable T_star stable_formula
 short_norm tail_degree star_one assemble exact_denominator conjecture_5_11 pole_half
-pole_one coeff_eventual euler_limit gap_inverse partition_formula infinity_unit""".split():
+pole_one coeff_after_bound coeff_eventual euler_limit gap_inverse partition_formula infinity_unit
+example_marks example_piece missed_encode history_exists history_bounds record_bound
+V_no_U V00 V10 v10_coeff only_132 raj_eq_inv_iff maximum_stats maximum_exists
+maximum_unique maximum_formula ascent_recurrence W_h0 W_h1 W_12 W_13 W_22 P03 P04 V03 V04""".split():
     audit.append("#check DPS." + name)
 for mod, path in sources.items():
     source = path.read_text()

@@ -28,10 +28,20 @@
 | 定理 1.1 | [Normalize](DPS/Normalize.lean) 的 `normalize_left`、[Assembly](DPS/Assembly.lean) 的 `ranked_step`、`code_exact`、[Main](DPS/Main.lean) 的 `reduced`、`exact_denominator` | 已验证。对任意 $i,j$，同一整系数分子满足次数界和有理系数互素性。 |
 | DPS 猜想 5.11 式 (25) | [Main](DPS/Main.lean) 的 `conjecture_5_11` | 已验证。原符号 $(2x-1)^{i+1}(x-1)^j$，仅有两个自然数参数。 |
 | 命题 5.1 | `C`、`gamma`、`prefix_one`、`prefix_half` 和 [Poles](DPS/Poles.lean) 的 `num_spec`、`pole_numerators`、`pole_half`、`pole_one` | 已验证。去极点值分别为 $4^{-i}\gamma_j>0$ 和 $-C_{i,j}<0$，第二式限定 $j>0$。 |
-| 推论 5.2 | [PartialFractions](DPS/PartialFractions.lean) 的 `basis_eval`、`single_pole`、`exact_degree` 和 [Eventual](DPS/Eventual.lean) 的 `coeff_eventual` | 已验证。两个多项式的次数、首项系数及 $j=0$ 时 $Q=0$ 全部包含。 |
+| 推论 5.2 | [PartialFractions](DPS/PartialFractions.lean) 的 `basis_eval`、`single_pole`、`exact_degree` 和 [Eventual](DPS/Eventual.lean) 的 `bounded_fractions`、`coeff_after_bound`、`coeff_eventual` | 已验证。两个多项式的次数、首项系数及 $j=0$ 时 $Q=0$ 全部包含。显式充分条件为 $n>3i+\max(1,3j)$。 |
 | §6 分拆计数 | [Layers](DPS/Layers.lean) 的 `C_layers`、[Boundary](DPS/Boundary.lean) 的 `C_recurrence`、[Gaps](DPS/Gaps.lean) 的 `decor_exists`、`Decor.unique`、[GapStats](DPS/GapStats.lean) 的 `Decor.stats`、[GapCount](DPS/GapCount.lean) 的 `completion_sum` | 已验证计数递推。使用分层递推和间隙编码独立推导，原稿所述特定双射未另立定理。 |
 | 定理 6.1、式 (6) | [Euler](DPS/Euler.lean) 的 `gap_inverse`、`euler_limit`、`layers_euler` 和 [Partition](DPS/Partition.lean) 的 `fSeries`、`f_zero`、`boundary_term`、`partition_formula`、`infinity_unit` | 已验证。$j\ge1$，$f_0=1$，$D_m$ 取从 1 至 $m$ 的有限乘积，极限按系数稳定定义。 |
 
 ## 补充核算
 
-第 7 节中 $I=0$ 与避免 132 等价，见 [Zero](DPS/Zero.lean) 的 `avoids_iff` 和 `raj_eq_inv_iff`。其余手算特例未计入本次构建记录。
+| 原稿 | 源文件和声明 | 对照结果 |
+| --- | --- | --- |
+| 引理 2.2 的 $e$ 和步数界 | [Checks](DPS/Checks.lean) 的 `unchanged`、`missed_encode`、`step_bounds`、`history_exists`、`history_bounds` | 已验证。把码上的 `missed` 还原为旧位置的最长延续不增长的计数。非空字都有插入历史，付费下降和非纪录上升的次数分别至多为 $I,J$。 |
+| 例 3.4 | [Small](DPS/Small.lean) 的 `example_marks`、`example_piece` | 已验证。$84352167$ 的标记位置为 $2,3,5,6$。压缩为 $623145$，标记位置 $2,4$。统计量为 $(0,3)$，贡献 $x^6/B^2$。 |
+| §7 剪枝 | `step_bounds`、`record_bound`、`core_bound`、`long_fix` | 已验证这些数学界。第一个零码位是最大值，前缀中该位置不超过 $I+J$。实验程序的实现未验。 |
+| §7 零边界与 $(1,0)$ | [Small](DPS/Small.lean) 的 `V_no_U`、`V00`、`V10`、`v10_coeff` 和 [Checks](DPS/Checks.lean) 的 `only_132` | 已验证。$V_{i,0}=xT_{1,1,i}$，$V_{0,0}=x/A$，$V_{1,0}=x^3/A^2$。换元 $n=k+3$，系数为 $(k+1)2^k$。在 $n=3$ 唯一的排列是 $132$，零基记法为 $[0,2,1]$。 |
+| §7 避免 132 | [Zero](DPS/Zero.lean) 的 `Avoid132`、`avoids_iff`、`raj_eq_inv_iff` | 已验证。固定一个位置，右侧所有比它大的字母严格递增。违反该条件即有 132 模式。 |
+| 式 (7) | [Maximum](DPS/Maximum.lean) 的 `maximum_stats`、`maximum_exists`、`maximum_unique`、`av_sum` | 已验证。左段全大于右段时两段的码直接拼接。$uMv$ 的码为 `push u 0 ++ v`，$J$ 的交叉项为 $(\lvert u\rvert+1)H(v)$。 |
+| 式 (8) | [AvoidSeries](DPS/AvoidSeries.lean) 的 `nonrecord_maximum`、`earlier_sum`、`P_earlier`、`maximum_formula` | 已验证。外层下标 $m=t-1$。筛选 $h>0$ 及 $J(u)+(m+1)h\le j$ 后，再使用自然数减法。 |
+| §7 的 $W_{h,r}$ | [FinalRecord](DPS/FinalRecord.lean) 的 `family_rec`、`final_record`、`ascent_recurrence` 和 [Table](DPS/Table.lean) 的 `W_h0`、`W_h1`、`W_12`、`W_13`、`W_22` | 已验证。这里的 $W_{h,r}$ 叫 `ascentSeries h r`，与用于主证明的末秩细分 `W i j t` 区分。 |
+| §7 的 $(0,3),(0,4)$ | `P03_sum`、`P04_sum`、`P03`、`P04`、`V_zero_left`、`V03`、`V04` | 已验证两条前缀式及原稿给出的两条生成函数。两项分子均有因子 $x^5$。 |

@@ -51,34 +51,52 @@ theorem break_pole {a b : ℚ} (hab : a*b = 1) (p : ℚ[X]) :
   refine ⟨-(q*Polynomial.C a),?_⟩
   rw [neg_mul,mul_assoc,hh,mul_neg,neg_neg,mul_comm q,← hq]; ring
 
+theorem lin_degree {b : ℚ} (hb : b ≠ 0) : (lin b).natDegree = 1 := by
+  rw [lin,natDegree_sub_eq_right_of_natDegree_lt (by
+    rw [natDegree_one,natDegree_C_mul_X _ hb]; decide),natDegree_C_mul_X _ hb]
+
+theorem mul_degree_bound (p q : ℚ[X]) (hq : q ≠ 0) : p.natDegree ≤ (p*q).natDegree := by
+  by_cases hp : p = 0
+  · simp [hp]
+  rw [natDegree_mul hp hq]; omega
+
 /-- Degree and top coefficient of the eventually polynomial part of one
 pole. The zero exponent case also covers arbitrary polynomial remainders. -/
 theorem single_pole {a b : ℚ} (hab : a*b = 1) (k : ℕ) (p : ℚ[X]) :
     ∃ Q : ℚ[X], (∀ d ≥ k, Q.coeff d = 0) ∧
       (0 < k → Q.coeff (k-1) = p.eval a / (k-1).factorial) ∧
-      ∃ M : ℕ, ∀ n > M, PowerSeries.coeff n ((p : SQ) * geom b k) =
+      ∀ n > p.natDegree, PowerSeries.coeff n ((p : SQ) * geom b k) =
         b^n * Q.eval (n:ℚ) := by
   induction k generalizing p with
   | zero =>
-    refine ⟨0,by simp,by simp,p.natDegree,?_⟩
+    refine ⟨0,by simp,by simp,?_⟩
     intro n hn
     simp [geom,PowerSeries.invOneSubPow_zero,Polynomial.coeff_coe,
       coeff_eq_zero_of_natDegree_lt hn]
   | succ k ih =>
     obtain ⟨q,hq⟩ := break_pole hab p
-    obtain ⟨Q,hd,_,M,hM⟩ := ih q
-    refine ⟨Polynomial.C (p.eval a / k.factorial) * basis k + Q,?_,?_,M,?_⟩
+    obtain ⟨Q,hd,_,hM⟩ := ih q
+    refine ⟨Polynomial.C (p.eval a / k.factorial) * basis k + Q,?_,?_,?_⟩
     · intro d he
       rw [coeff_add,coeff_C_mul,hd _ (by omega),coeff_eq_zero_of_natDegree_lt
         (show (basis k).natDegree < d by rw [basis_degree]; omega),mul_zero,add_zero]
     · intro _
       rw [Nat.add_sub_cancel,coeff_add,coeff_C_mul,basis_coeff,hd _ le_rfl,mul_one,add_zero]
     · intro n hn
+      have hb : b ≠ 0 := by intro h; simp [h] at hab
+      have hl : lin b ≠ 0 := by
+        intro h
+        have hd := lin_degree hb
+        simp [h] at hd
+      have hh : q.natDegree ≤ p.natDegree := by
+        apply (mul_degree_bound _ _ hl).trans
+        rw [← sub_eq_of_eq_add' hq]
+        exact (natDegree_sub_le ..).trans (by simp)
       have he : (p : SQ) * geom b (k+1) =
           PowerSeries.C (p.eval a) * geom b (k+1) + (q : SQ) * geom b k := by
         conv => lhs; rw [hq]
         rw [Polynomial.coe_add,Polynomial.coe_mul,Polynomial.coe_C,add_mul,mul_assoc,geom_step]
-      rw [he,map_add,hM n hn,PowerSeries.coeff_C_mul,eval_add,eval_mul,eval_C,basis_eval]
+      rw [he,map_add,hM n (by omega),PowerSeries.coeff_C_mul,eval_add,eval_mul,eval_C,basis_eval]
       rw [geom,PowerSeries.coeff_rescale,PowerSeries.invOneSubPow_val_succ_eq_mk_add_choose,
         PowerSeries.coeff_mk]
       have hf : (k.factorial : ℚ) ≠ 0 := by positivity

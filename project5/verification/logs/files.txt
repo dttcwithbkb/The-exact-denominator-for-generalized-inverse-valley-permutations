@@ -1,7 +1,11 @@
 $ lean DPS/Assembly.lean
 PASS DPS/Assembly.lean
+$ lean DPS/AvoidSeries.lean
+PASS DPS/AvoidSeries.lean
 $ lean DPS/Boundary.lean
 PASS DPS/Boundary.lean
+$ lean DPS/Checks.lean
+PASS DPS/Checks.lean
 $ lean DPS/Code.lean
 PASS DPS/Code.lean
 $ lean DPS/CoreSeries.lean
@@ -26,6 +30,8 @@ $ lean DPS/Faithful.lean
 PASS DPS/Faithful.lean
 $ lean DPS/Fibers.lean
 PASS DPS/Fibers.lean
+$ lean DPS/FinalRecord.lean
+PASS DPS/FinalRecord.lean
 $ lean DPS/GapCount.lean
 PASS DPS/GapCount.lean
 $ lean DPS/GapStats.lean
@@ -42,6 +48,8 @@ $ lean DPS/Main.lean
 PASS DPS/Main.lean
 $ lean DPS/Marks.lean
 PASS DPS/Marks.lean
+$ lean DPS/Maximum.lean
+PASS DPS/Maximum.lean
 $ lean DPS/Normalize.lean
 PASS DPS/Normalize.lean
 $ lean DPS/PartialFractions.lean
@@ -66,8 +74,12 @@ $ lean DPS/Short.lean
 PASS DPS/Short.lean
 $ lean DPS/Shrink.lean
 PASS DPS/Shrink.lean
+$ lean DPS/Small.lean
+PASS DPS/Small.lean
 $ lean DPS/Statistics.lean
 PASS DPS/Statistics.lean
+$ lean DPS/Table.lean
+PASS DPS/Table.lean
 $ lean DPS/Tail.lean
 PASS DPS/Tail.lean
 $ lean DPS/TailDegree.lean
