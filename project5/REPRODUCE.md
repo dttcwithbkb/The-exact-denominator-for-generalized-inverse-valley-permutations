@@ -1,4 +1,19 @@
-# 复现实验
+# 复现 Lean 验证与数值实验
+
+## Lean 4 证明
+
+在已安装 Elan、Git、Bash 和 Python 3 的环境中，从仓库根目录执行下列命令。首次获取工具链和依赖需要网络。
+
+```sh
+cd project5/verification
+lake exe cache get
+bash verify.sh
+bash replay.sh
+```
+
+[验证脚本](verification/verify.sh)运行默认构建、公理审计和逐文件检查。[重放脚本](verification/replay.sh)用 Lean 内核复查各模块的编译产物。脚本会更新本地 `verification/logs/` 下的运行记录，耗时和缓存命中情况可能变化。版本、范围和预期结果见[中文验证报告](verification/README.md)。
+
+## 数值实验与论文排版
 
 在 Git 仓库的 `project5` 目录执行。依赖为 Python 3（本次为 3.12.14，全部使用标准库）、GNU Make、C++17 编译器（本次 G++ 14.2.0）。论文使用 pdfLaTeX、latexmk 4.86、Latin Modern 与标准 AMS 宏包等，详见 [导言区](paper/rajchgot.tex)。数学验证全程使用整数或有理数。不要使用关闭断言的 Python 选项。第三方文献缓存不参与实验或排版。
 

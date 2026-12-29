@@ -1,0 +1,499 @@
+def DPS.word : {n : ℕ} → DPS.Perm n → DPS.Word :=
+fun {n} p => List.ofFn fun i => ↑(p i)
+def DPS.ext : DPS.Word → ℕ → ℕ :=
+fun x x_1 => List.brecOn (motive := fun x => ℕ → ℕ) x DPS.ext._f x_1
+def DPS.raj : DPS.Word → ℕ :=
+fun x => List.brecOn x DPS.raj._f
+def DPS.inv : DPS.Word → ℕ :=
+fun x => List.brecOn x DPS.inv._f
+def DPS.majFrom : ℕ → DPS.Word → ℕ :=
+fun x x_1 => List.brecOn (motive := fun x => ℕ → ℕ) x_1 DPS.majFrom._f x
+def DPS.v : ℕ → ℕ → ℕ → ℕ :=
+fun i j n =>
+  if n = 0 then 0
+  else {p | DPS.raj (DPS.word p) - DPS.inv (DPS.word p) = i ∧ DPS.raj (DPS.word p) - DPS.maj (DPS.word p) = j}.card
+def DPS.V : ℕ → ℕ → DPS.S :=
+fun i j => PowerSeries.mk fun n => ↑(DPS.v i j n)
+def DPS.den : ℕ → ℕ → DPS.Poly :=
+fun i j => (1 - 2 * Polynomial.X) ^ (i + 1) * (1 - Polynomial.X) ^ j
+def DPS.C : ℕ → ℕ → ℕ :=
+fun i j => {w ∈ DPS.cores i j | DPS.slots 0 w = j}.card
+def DPS.gamma : ℕ → ℚ :=
+fun j => if j = 0 then 1 / 2 else ∑ w ∈ DPS.cores 0 j, (1 / 2) ^ (List.length w - DPS.slots 0 w)
+def DPS.fSeries : ℕ → DPS.SQ :=
+fun m =>
+  ∑ p,
+    if DPS.raj (DPS.word p) - DPS.maj (DPS.word p) = 0 then
+      PowerSeries.X ^ (DPS.raj (DPS.word p) - DPS.inv (DPS.word p))
+    else 0
+def DPS.boundarySeries : DPS.SQ :=
+PowerSeries.mk fun i =>
+  ∑ m ∈ Finset.range (i + 1), (PowerSeries.coeff i) (PowerSeries.X ^ m * (DPS.fSeries m * DPS.gapSeries m))
+DPS.ext_max (w : DPS.Word) (x : ℕ) :
+  (∃ v, DPS.Continues w x v ∧ List.length v = DPS.ext w x) ∧
+    ∀ (v : DPS.Word), DPS.Continues w x v → List.length v ≤ DPS.ext w x
+DPS.defect_sum {w : DPS.Word} (hw : List.Nodup w) :
+  DPS.I (DPS.encode w) + DPS.inv w = DPS.raj w ∧ DPS.J (DPS.encode w) + DPS.maj w = DPS.raj w
+DPS.zero_iff (x : ℕ) (w : DPS.Word) :
+  DPS.G w x = DPS.ext w x ∧ DPS.H (DPS.encode (x :: w)) = DPS.ext w x ↔
+    DPS.larger x w = DPS.tops x w ∧ List.Pairwise (fun x1 x2 => x1 < x2) (DPS.larger x w)
+DPS.step_costs {w : DPS.Word} {d : ℕ} (hv : DPS.Valid w) (hd : d ≤ List.length w) :
+  DPS.I (DPS.push w d) = DPS.I w + DPS.missed w d ∧
+    (d = 0 → DPS.missed w d = 0) ∧
+      (DPS.last w < d → DPS.missed w d = List.length w - d ∧ DPS.J (DPS.push w d) = DPS.J w) ∧
+        (d ≤ DPS.last w → DPS.J (DPS.push w d) = DPS.J w + DPS.missed w d + d)
+DPS.mark_spec {w : DPS.Word} {g : ℕ} {l : DPS.Word} {x : ℕ} (h : DPS.threshold l (x :: w) g) (hx : x ∉ l) :
+  DPS.mark g (DPS.encode (x :: w)) ↔
+    (∀ y ∈ l, x < y) ∧ DPS.G w x = DPS.ext w x ∧ DPS.H (DPS.encode (x :: w)) = DPS.ext w x
+DPS.before_maximum {x y : ℕ} {u w : DPS.Word} (hc : DPS.rises (DPS.encode (x :: w)) = true) (hs : x :: w = u ++ [y])
+  (hy : y ∉ u) (hm : ∃ a ∈ u, y < a) : ¬(DPS.G w x = DPS.ext w x ∧ DPS.H (DPS.encode (x :: w)) = DPS.ext w x)
+DPS.mark_blocks {c d g : ℕ} {w l : DPS.Word} (h : List.Pairwise (fun x1 x2 => x1 ≤ x2) (c :: (l ++ [d])))
+  (hm : DPS.mark g (c :: (l ++ d :: w))) (he : DPS.mark (DPS.advance g (c :: l)) (d :: w)) :
+  DPS.markedThrough g (c :: l) (d :: w)
+DPS.prefix_marks {w : DPS.Word} (hv : DPS.Valid w) (hu : DPS.rises w = true) (hl : 0 < DPS.last w) :
+  DPS.runs 0 w ≤ DPS.J w ∧ DPS.unmarked 0 w ≤ 2 * DPS.I w + 2 * DPS.J w
+DPS.clone_bijection (i j : ℕ) : Function.Bijective fun p => ⟨DPS.expand 0 (↑p).1 (↑p).2, ⋯⟩
+DPS.core_bound {w : DPS.Word} (hv : DPS.Valid w) (hr : DPS.Reduced 0 w) (hu : DPS.rises w = true)
+  (hl : 0 < DPS.last w) :
+  DPS.slots 0 w ≤ DPS.J w ∧
+    List.length w - DPS.slots 0 w ≤ 2 * DPS.I w + 2 * DPS.J w ∧ List.length w ≤ 2 * DPS.I w + 3 * DPS.J w
+DPS.prefix_series (i j : ℕ) (hj : 0 < j) : DPS.P i j 0 = ∑ v ∈ DPS.cores i j, DPS.fiber 0 v
+DPS.P_cert (i j : ℕ) :
+  ∃ u v, DPS.Cert (DPS.B ^ j * DPS.P i j 0) (2 * i + max 1 (3 * j)) u v ∧ (i = 0 → 0 < u) ∧ (0 < j → 0 < v)
+DPS.T_stable {p k : ℕ} (hp : k < p) (b : ℕ) : DPS.T p b k = DPS.stable b k
+DPS.T_star {p b k : ℕ} (hp : k < p) (hb : k ≤ b) : DPS.T p b k = DPS.star k
+DPS.stable_formula {k : ℕ} (hk : 0 < k) (b : ℕ) :
+  DPS.A * DPS.stable b k = DPS.X * (DPS.A * DPS.stabPaid b k + DPS.X * DPS.stabPaid k k)
+DPS.short_norm {k : ℕ} (hk : 0 < k) (p b : ℕ) :
+  DPS.F p b k =
+    DPS.X *
+      (DPS.F (p + 1) 0 k + DPS.F (p + 1) p k +
+        ∑ d ∈ Finset.range k, if d < b then DPS.A ^ (d + 1) * DPS.F (p + 1) (d + 1) (k - (d + 1)) else 0)
+DPS.tail_degree (k p b : ℕ) : ∃ v, DPS.Cert (DPS.F p b k) (2 * k + (k + 1 - p)) (DPS.value k) v
+DPS.star_one (k : ℕ) : DPS.Cert (DPS.A ^ (k + 1) * DPS.star k) (2 * k) (DPS.value k) (if k = 0 then 1 else 0)
+DPS.assemble (i j : ℕ) : DPS.V i j = ∑ a ∈ Finset.range (i + 1), DPS.adjusted a j (i - a)
+DPS.exact_denominator (i j : ℕ) :
+  ∃ p,
+    ↑(DPS.den i j) * DPS.V i j = ↑p ∧
+      Polynomial.natDegree p ≤ 3 * i + max 1 (3 * j) ∧
+        IsCoprime (Polynomial.map (Int.castRingHom ℚ) p) (Polynomial.map (Int.castRingHom ℚ) (DPS.den i j)) ∧
+          0 < (DPS.atQ (1 / 2)) p ∧ (0 < j → 0 < (-1) ^ i * (DPS.atQ 1) p)
+DPS.conjecture_5_11 (i j : ℕ) : ∃ h, ↑((2 * Polynomial.X - 1) ^ (i + 1) * (Polynomial.X - 1) ^ j) * DPS.V i j = ↑h
+DPS.pole_half (i j : ℕ) :
+  (DPS.atQ (1 / 2)) (DPS.num i j) / (1 - 1 / 2) ^ j = (1 / 4) ^ i * DPS.gamma j ∧ 0 < (1 / 4) ^ i * DPS.gamma j
+DPS.pole_one (i j : ℕ) (hj : 0 < j) : (DPS.atQ 1) (DPS.num i j) / (1 - 2) ^ (i + 1) = -↑(DPS.C i j) ∧ 0 < DPS.C i j
+DPS.coeff_after_bound (i j : ℕ) :
+  ∃ R Q,
+    R.natDegree = i ∧
+      R.leadingCoeff = DPS.gamma j / (4 ^ i * ↑i.factorial) ∧
+        (j = 0 → Q = 0) ∧
+          (0 < j → Q.natDegree = j - 1 ∧ Q.leadingCoeff = -↑(DPS.C i j) / ↑(j - 1).factorial) ∧
+            ∀ n > 3 * i + max 1 (3 * j), ↑(DPS.v i j n) = 2 ^ n * Polynomial.eval (↑n) R + Polynomial.eval (↑n) Q
+DPS.coeff_eventual (i j : ℕ) :
+  ∃ R Q,
+    R.natDegree = i ∧
+      R.leadingCoeff = DPS.gamma j / (4 ^ i * ↑i.factorial) ∧
+        (j = 0 → Q = 0) ∧
+          (0 < j → Q.natDegree = j - 1 ∧ Q.leadingCoeff = -↑(DPS.C i j) / ↑(j - 1).factorial) ∧
+            ∃ M, ∀ n > M, ↑(DPS.v i j n) = 2 ^ n * Polynomial.eval (↑n) R + Polynomial.eval (↑n) Q
+DPS.euler_limit {i m : ℕ} (h : i ≤ m) : (PowerSeries.coeff i) DPS.infinity = (PowerSeries.coeff i) (DPS.euler m)
+DPS.gap_inverse (m : ℕ) : DPS.euler m * DPS.gapSeries m = 1
+DPS.partition_formula (j : ℕ) (hj : 1 ≤ j) : DPS.infinity ^ (j - 1) * DPS.coreSeries j = DPS.boundarySeries
+DPS.infinity_unit : IsUnit DPS.infinity
+DPS.example_marks :
+  have w := DPS.encode [8, 4, 3, 5, 2, 1, 6, 7];
+  have u := DPS.encode [6, 2, 3, 1, 4, 5];
+  DPS.markedList 0 w = [false, true, true, false, true, true, false, false] ∧
+    DPS.shrink 0 w = u ∧
+      DPS.markedList 0 u = [false, true, false, true, false, false] ∧
+        DPS.expand 0 u [1, 1] = w ∧
+          DPS.slots 0 u = 2 ∧ DPS.I u = 0 ∧ DPS.J u = 3 ∧ DPS.H u = 3 ∧ DPS.last u = 1 ∧ DPS.rises u = true
+DPS.example_piece :
+  have u := DPS.encode [6, 2, 3, 1, 4, 5];
+  u ∈ DPS.cores 0 3 ∧ DPS.B ^ 2 * DPS.fiber 0 u = DPS.X ^ 6
+DPS.missed_encode {w : DPS.Word} {y : ℕ} (hy : y ∉ w) : DPS.missed (DPS.encode w) (DPS.G w y) = DPS.unchanged y w
+DPS.history_exists {w : DPS.Word} (hv : DPS.Valid w) (hn : w ≠ []) : ∃ a b, DPS.History w a b
+DPS.history_bounds {w : DPS.Word} {a b : ℕ} (h : DPS.History w a b) : DPS.Valid w ∧ a ≤ DPS.I w ∧ b ≤ DPS.J w
+DPS.record_bound {v : DPS.Word} (u : DPS.Word) (hv : v ≠ []) (hr : DPS.rises (u ++ 0 :: v) = true) :
+  List.length u + 1 ≤ DPS.I (u ++ 0 :: v) + DPS.J (u ++ 0 :: v)
+DPS.V_no_U (i : ℕ) : DPS.V i 0 = DPS.X * DPS.T 1 0 i
+DPS.V00 : DPS.A * DPS.V 0 0 = DPS.X
+DPS.V10 : DPS.A ^ 2 * DPS.V 1 0 = DPS.X ^ 3
+DPS.v10_coeff (n : ℕ) : DPS.v 1 0 (n + 3) = (n + 1) * 2 ^ n
+DPS.only_132 (p : DPS.Perm 3) :
+  DPS.raj (DPS.word p) - DPS.inv (DPS.word p) = 1 ∧ DPS.raj (DPS.word p) - DPS.maj (DPS.word p) = 0 ↔
+    DPS.word p = [0, 2, 1]
+DPS.raj_eq_inv_iff {w : DPS.Word} (hw : List.Nodup w) : DPS.raj w = DPS.inv w ↔ DPS.Avoid132 w
+DPS.maximum_stats {u : DPS.Word} (hu : DPS.Valid u) (v : DPS.Word) :
+  DPS.I (DPS.push u 0 ++ v) = DPS.I u + DPS.I v ∧
+    DPS.J (DPS.push u 0 ++ v) = DPS.J u + DPS.J v + (List.length u + 1) * DPS.H v ∧
+      DPS.H (DPS.push u 0 ++ v) = (DPS.H u + if u = [] then 0 else 1) + DPS.H v
+DPS.maximum_exists {w : DPS.Word} (hw : DPS.Valid w) (hn : w ≠ []) (hi : DPS.I w = 0) :
+  ∃ u v, DPS.Valid u ∧ DPS.Valid v ∧ w = DPS.push u 0 ++ v
+DPS.maximum_unique {u v x y : DPS.Word} (h : DPS.push u 0 ++ v = DPS.push x 0 ++ y) : u = x ∧ v = y
+DPS.maximum_formula {j : ℕ} (hj : 0 < j) :
+  DPS.P 0 j 0 =
+    ∑ m ∈ Finset.range j, DPS.X ^ (m + 1) * ∑ u ∈ DPS.av m, ∑ h ∈ Finset.range (j + 1), DPS.summand (fun x => 1) j m u h
+DPS.ascent_recurrence (h r : ℕ) :
+  DPS.B * DPS.ascentSeries (h + 1) r =
+    DPS.B * DPS.Nseries (DPS.selectH (h + 1)) r + DPS.X * (DPS.ascentSeries h r + if h = 0 ∧ r = 0 then DPS.X else 0)
+DPS.W_h0 (h : ℕ) : DPS.B ^ (h + 1) * DPS.ascentSeries (h + 1) 0 = DPS.X ^ (h + 2)
+DPS.W_h1 (h : ℕ) : DPS.B ^ (h + 1) * DPS.ascentSeries (h + 1) 1 = DPS.X ^ (h + 3)
+DPS.W_12 : DPS.B * DPS.ascentSeries 1 2 = DPS.X ^ 4
+DPS.W_13 : DPS.B * DPS.ascentSeries 1 3 = DPS.X ^ 5
+DPS.W_22 : DPS.B ^ 2 * DPS.ascentSeries 2 2 = 2 * DPS.X ^ 4
+DPS.P03 : DPS.B ^ 3 * DPS.P 0 3 0 = DPS.X ^ 5 * (4 * DPS.B ^ 2 + DPS.B + 1)
+DPS.P04 :
+  DPS.B ^ 4 * DPS.P 0 4 0 = 8 * DPS.X ^ 6 * DPS.B ^ 3 + 3 * DPS.X ^ 5 * DPS.B ^ 2 + DPS.X ^ 6 * DPS.B + DPS.X ^ 6
+DPS.V03 : (2 * DPS.X - 1) * (DPS.X - 1) ^ 3 * DPS.V 0 3 = DPS.X ^ 5 * (4 * DPS.X ^ 2 - 9 * DPS.X + 6)
+DPS.V04 :
+  (2 * DPS.X - 1) * (DPS.X - 1) ^ 4 * DPS.V 0 4 =
+    DPS.X ^ 5 * (2 * DPS.X - 3) * (4 * DPS.X ^ 3 - 6 * DPS.X ^ 2 + 2 * DPS.X + 1)
+'DPS.K.weaken' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.K.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.K.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.K.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.K.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.paid_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.main_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.ranked_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.code_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.nonrecord_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.av_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.coeff_summand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.earlier_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.P_earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.maximum_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.ways_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.end_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.C_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.missed_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.step_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.history_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.history_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.record_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.only_132' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.mem_codes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.sum_codes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.first_cons' does not depend on any axioms
+'DPS.E_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.E_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.E_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.E_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.E_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.rises_cons' depends on axioms: [propext]
+'DPS.last_cons' depends on axioms: [propext]
+'DPS.last_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.mem_cores' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.shrink_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.prefix_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.core_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.prefix_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.atQ_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.prefix_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.prefix_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.prefix_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.long_fix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.fix_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.adjusted_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.block_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.bump_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.cut_take' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.E_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.step_costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.coeff_enum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.budget_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.budget_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.cut_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.P_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.P_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.carry_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.carry_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.sum_carry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.cut_count_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.euler_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.euler_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.gap_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.piles_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.piles_euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.infinity_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.layers_euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.partial_fractions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.bounded_fractions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.overQ_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.overQ_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.eventual_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.coeff_after_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.coeff_eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.extend_nil' does not depend on any axioms
+'DPS.extend_cons' does not depend on any axioms
+'DPS.E_len' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.extend_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.extend_E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.extend_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.extend_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.mem_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.sum_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.cost_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.digit_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.complete_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.expand_len' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.expand_repeat' does not depend on any axioms
+'DPS.shrink_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.valid_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.shrink_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.expand_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.expand_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.clone_bijection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.G_append' depends on axioms: [propext]
+'DPS.push_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.last_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.rises_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.down_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.rank_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.before_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.height_flat' depends on axioms: [propext]
+'DPS.mark_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.shrink_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.join_fiber' depends on axioms: [propext]
+'DPS.shrink_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.fiber_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.fiber_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.fiber_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.core_stats' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.core_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.av_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.family_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.final_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.ascent_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.ascent_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.mem_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.mem_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.decor_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.completion_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.completion_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.raise_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.gap_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.aligned_ins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.aligned_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Decor.opt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Decor.cmp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Decor.stats' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.sorted_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.sorted_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Decor.spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.decor_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Decor.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Decor.dress_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.dress_decor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.length_push' depends on axioms: [propext]
+'DPS.push_ne' depends on axioms: [propext]
+'DPS.rest_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.valid_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.last_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.pop_cons' does not depend on any axioms
+'DPS.pop_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.push_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.sum_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.step_cmp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.rises_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.H_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.layer_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.unsaturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.C_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.left_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.h_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.fits_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.ways_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.left_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.top_fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.good_prev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.good_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.bad_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.canon_E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.coe_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.coe_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.coprime_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.exact_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.conjecture_5_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.threshold_nil' depends on axioms: [propext, Quot.sound]
+'DPS.threshold_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.canon_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.mark_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.q_good' does not depend on any axioms
+'DPS.q_bad' does not depend on any axioms
+'DPS.rise_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.good_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.q_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.mark_good' does not depend on any axioms
+'DPS.q_inc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.mark_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.run_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.unmarked_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.unmarked_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.prefix_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.valid_join' depends on axioms: [propext]
+'DPS.E_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.E_over' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.H_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.join_stats' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.maximum_stats' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.maximum_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.maximum_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.mem_av' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.av_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.left_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.normalize_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.prefix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.geom_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.geom_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.basis_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.basis_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.basis_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.break_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.lin_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.mul_degree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.single_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.exact_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.f_codes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.f_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.boundary_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.boundary_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.partition_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.infinity_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.piles_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.piles_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.has_except' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.first_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.residue_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.length_word' depends on axioms: [propext, Quot.sound]
+'DPS.nodup_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.mem_word' depends on axioms: [propext, Quot.sound]
+'DPS.encode_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.code_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.card_codes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.all_codes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.V_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.num_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.pole_numerators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.pole_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.pole_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.good_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.bad_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.pick_info' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.record_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.descent_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.noncut_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.W_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.V_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Has.read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Has.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Has.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Has.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Has.xmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Has.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Has.higher' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.pos_has' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.higher_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.higher_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.good_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.residue_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Cert.weaken' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Cert.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Cert.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Cert.x' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Cert.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Cert.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Cert.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Cert.pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Cert.denA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Cert.denB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Cert.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Cert.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Pos.weaken' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Pos.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Pos.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Pos.xmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Pos.raise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Pos.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.Pos.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.cut_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.short_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.short_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.split_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.split_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.dup_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.first_join' does not depend on any axioms
+'DPS.join_ne' depends on axioms: [propext]
+'DPS.shrink_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.shrink_id' does not depend on any axioms
+'DPS.Same.trans' does not depend on any axioms
+'DPS.Same.cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.dup_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.shrink_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.example_marks' does not depend on any axioms
+'DPS.example_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.V_no_U' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.V_zero_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.V00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.V10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.v10_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.ext_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.G_cons' depends on axioms: [propext]
+'DPS.G_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.G_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.G_compl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.length_encode' depends on axioms: [propext]
+'DPS.valid_encode' depends on axioms: [propext]
+'DPS.ext_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.H_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.maj_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.maj_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.defect_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.av_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.av_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.av_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.earlier_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.earlier_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.earlier_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.earlier_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.P03_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.P04_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.W_h0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.W_h1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.W_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.W_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.W_22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.P03' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.P04' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.V03' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.V04' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.T_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.T_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.T_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.T_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.stable_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.T_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.stable_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.stable_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.short_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.weight_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.stable_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.tail_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.star_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.canon_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.canon_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.canon_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.exit_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.tops_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.ext_eq_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.larger_sub_tops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.avoids_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DPS.raj_eq_inv_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

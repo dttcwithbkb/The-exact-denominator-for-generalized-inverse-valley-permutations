@@ -1,6 +1,12 @@
-# Lean 4 / Mathlib 独立验证设计
+# Lean 4 / Mathlib 验证与初始设计
 
-本文给出形式化规格和引理依赖图。没有已通过内核的 Lean 证明。标识符为建议命名，数学式和类型示意不依赖某一 Mathlib 版本。仓库中的程序和输出不进入公理或证明依赖。
+**猜想 5.11 和论文定理 1.1 已通过 Lean 4 验证。** [完整源码](verification/DPS/)由 [DPS.lean](verification/DPS.lean) 导入。[Main.lean](verification/DPS/Main.lean) 中的 `DPS.conjecture_5_11` 对应式 (25)，`DPS.exact_denominator` 还给出次数界和互素性。
+
+实际证明和下列设计在部分步骤上采用了不同方法。请按[数学命题对应表](verification/CORRESPONDENCE.md)查找声明，按[验证报告](verification/README.md)复现构建。可直接查看[编译日志](verification/logs/build.txt)、[公理检查记录](verification/logs/axioms.txt)和[内核重放记录](verification/logs/replay.txt)。
+
+## 原始设计的阅读说明
+
+下文保留[验证前的设计](https://github.com/dttcwithbkb/open-conjecture-research/blob/fbf9b643ff4135403ff8cebfdf6c58a5b17e5809/project5/LEAN.md)中的规格和引理依赖图。标识符为建议命名，数学式和类型示意不依赖某一 Mathlib 版本。仓库中的实验程序和输出不进入公理或证明依赖。
 
 ## A　固定外部接口
 

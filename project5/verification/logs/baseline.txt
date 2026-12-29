@@ -1,0 +1,13 @@
+$ git ls-remote origin refs/heads/main
+fbf9b643ff4135403ff8cebfdf6c58a5b17e5809	refs/heads/main
+$ git ls-tree -r fbf9b643ff4135403ff8cebfdf6c58a5b17e5809 -- project5/paper/rajchgot.tex project5/TARGET.md project5/RESULT.md project5/PROCESS.md project5/AUDIT.md project5/LEAN.md
+100644 blob 671d3458a7d46247de8d83279d04543e5ae5ff7a	project5/AUDIT.md
+100644 blob f03f3f166886ac5bbce68a24bc66dab9688ed95b	project5/LEAN.md
+100644 blob df4798f2b22eda2fd1dff0237f47cda8858b405a	project5/PROCESS.md
+100644 blob 62fd4a2f3c5b4683e2c415476f9dae8410ec0ddc	project5/RESULT.md
+100644 blob 9c169dd1d977f201430e7685e44a3a54c602b563	project5/TARGET.md
+100644 blob 2b8e567c372f36d624bcf44d199f6574e6ceded9	project5/paper/rajchgot.tex
+$ git ls-tree -r --name-only fbf9b643ff4135403ff8cebfdf6c58a5b17e5809 -- project5 | grep -E '([.]lean$|/lean-toolchain$|/lakefile[.]toml$|/lake-manifest[.]json$)'
+(no matching files)
+$ git diff --exit-code fbf9b643ff4135403ff8cebfdf6c58a5b17e5809 -- . ':(exclude)project5/verification/**'
+exit 0
